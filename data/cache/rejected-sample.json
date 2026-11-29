@@ -163,6 +163,15 @@
 			]
 		},
 		{
+			"kept": "Cursor x Build Days Frankfurt x Goethe AI - Dec. 4",
+			"merged": "Cursor x Build Days Frankfurt - Dec. 4",
+			"date": "2026-12-04",
+			"sources": [
+				"luma-frankfurt",
+				"hackevents-ai"
+			]
+		},
+		{
 			"kept": "AI Coding Summit Berlin",
 			"merged": "AI Coding Summit - Berlin Edition",
 			"date": "2026-12-04",
