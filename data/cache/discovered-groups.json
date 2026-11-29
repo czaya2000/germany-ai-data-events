@@ -1287,6 +1287,83 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-11-27"
+		},
+		"nurnberg-aws-user-group": {
+			"firstSeen": "2026-11-29",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"identibeer": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"the-test-tribe-berlin": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"empowered-in-tech": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"dortmund-ai-beavers": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"wpmeetup-frankfurt": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"it-stammtisch-darmstadt": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"aws-munich": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"bitcoin-munich": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"angular-ruhr": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
+		},
+		"green-software-hamburg": {
+			"firstSeen": "2026-11-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-11-29"
 		}
 	}
 }

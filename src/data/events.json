@@ -22,28 +22,6 @@
     "blurb_de": "Dreitägiger Hackathon auf der Koelnmesse in Köln zu echten Herausforderungen, mit einem Preispool von 4.500 Euro. Teams und Einzelpersonen können teilnehmen."
   },
   {
-    "id": "nca-vibe-coding-deutschlandtour-munchen-nca-zu-gast-bei-visi-munich-2026",
-    "title": "NCA Vibe Coding Deutschlandtour München – NCA zu Gast bei Visionbites",
-    "date": "2026-11-24",
-    "endDate": "2026-11-25",
-    "time": "18:00",
-    "city": "Munich",
-    "venue": "Pappenheimstraße 3, Pappenheimstraße 3, 80335 München-Maxvorstadt, Germany",
-    "format": "Meetup",
-    "topics": [
-      "Vibe coding",
-      "AI coding"
-    ],
-    "organiser": "Never Code Alone",
-    "cost": "Free",
-    "url": "https://www.meetup.com/meetup-group-pnulfhzz/events/316977181/",
-    "source": "Meetup",
-    "blurb": "Evening of German-language talks on vibe coding at visionbites in Munich, limited to 25 people, with registration via Meetup.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Evening of German-language talks on vibe coding at visionbites in Munich, limited to 25 people, with registration via Meetup.",
-    "blurb_de": "Abend mit deutschsprachigen Vorträgen zu Vibe Coding bei visionbites in München. Begrenzt auf 25 Personen, Anmeldung über Meetup."
-  },
-  {
     "id": "sps-2026-nuremberg-2026",
     "title": "SPS 2026",
     "date": "2026-11-24",
@@ -63,261 +41,6 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Nuremberg trade fair on industrial AI, software-defined industry, networked production and automation, 24 to 26 November 2026.",
     "blurb_de": "Messe in Nürnberg zu industrieller KI, softwaredefinierter Industrie, vernetzter Produktion und Automatisierung, 24. bis 26. November 2026."
-  },
-  {
-    "id": "online-intro-to-self-hosting-your-ai-agents-options-tips-tri-online-de-2026",
-    "title": "[ Online ] Intro to Self hosting your AI agents. Options, tips & tricks.",
-    "date": "2026-11-25",
-    "time": "19:00–21:00",
-    "city": "Online (DE)",
-    "venue": "Berlin",
-    "format": "Webinar",
-    "topics": [
-      "Self-hosted AI agents",
-      "Local LLMs"
-    ],
-    "organiser": "OpenMates Meetup Group",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/openmates-meetup-group/events/316153468/",
-    "source": "Meetup",
-    "blurb": "Online introduction to self-hosting AI agents on your own server, using external inference APIs or local models through Ollama.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Online introduction to self-hosting AI agents on your own server, using external inference APIs or local models through Ollama.",
-    "blurb_de": "Online-Einführung in das Selbsthosting von KI-Agenten auf dem eigenen Server, mit externen Inferenz-APIs oder lokalen Modellen über Ollama."
-  },
-  {
-    "id": "workshop-wissensmanagement-mit-generativer-ki-warendorf-2026",
-    "title": "// Workshop „Wissensmanagement mit generativer KI“",
-    "date": "2026-11-25",
-    "time": "08:30–12:30",
-    "city": "Warendorf",
-    "venue": "L.B. Bohle Maschinen und Verfahren GmbH, Industriestr. 18, Ennigerloh, 59320",
-    "format": "Workshop",
-    "topics": [
-      "Knowledge management",
-      "Generative AI"
-    ],
-    "organiser": "GFW Warendorf",
-    "cost": "Not listed",
-    "url": "https://gfw-waf.de/veranstaltungen/workshop-wissensmanagement-mit-generativer-ki/",
-    "source": "GFW Warendorf",
-    "blurb": "Workshop on knowledge management with generative AI, now fully booked; a waiting list is available through the organiser.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Workshop on knowledge management with generative AI, now fully booked; a waiting list is available through the organiser.",
-    "blurb_de": "Workshop zu Wissensmanagement mit generativer KI, derzeit ausgebucht. Eine Warteliste gibt es über den Veranstalter."
-  },
-  {
-    "id": "agentic-analytics-builders-night-designing-data-products-in--berlin-2026",
-    "title": "Agentic Analytics Builders' Night: Designing data products in the age of AI",
-    "date": "2026-11-25",
-    "time": "18:00–21:30",
-    "city": "Berlin",
-    "venue": "Berlin",
-    "format": "Meetup",
-    "topics": [
-      "Analytics",
-      "Data products",
-      "AI"
-    ],
-    "organiser": "Gemma Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/zajdu5nt",
-    "source": "Luma",
-    "blurb": "Builders' night in Berlin on designing data products in the age of AI, applying product design practices to analytics.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Builders' night in Berlin on designing data products in the age of AI, applying product design practices to analytics.",
-    "blurb_de": "Builders' Night in Berlin zum Entwerfen von Datenprodukten im KI-Zeitalter, mit Produktdesign-Methoden angewandt auf Analytics."
-  },
-  {
-    "id": "ai-breakfast-moat-or-myth-the-real-value-of-data-in-the-age--berlin-2026",
-    "title": "AI Breakfast: Moat or Myth? The Real Value of Data in the Age of AI",
-    "date": "2026-11-25",
-    "time": "09:00–11:00",
-    "city": "Berlin",
-    "venue": "Berlin",
-    "format": "Networking",
-    "topics": [
-      "AI and data",
-      "Data value"
-    ],
-    "organiser": "Merantix Capital",
-    "cost": "Not listed",
-    "url": "https://luma.com/5fbknhx1",
-    "source": "hackevents.net",
-    "blurb": "Berlin AI Breakfast networking event on whether data is a lasting competitive advantage in the age of AI.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Berlin AI Breakfast networking event on whether data is a lasting competitive advantage in the age of AI.",
-    "blurb_de": "AI-Breakfast in Berlin zum Netzwerken: Ist Daten ein dauerhafter Wettbewerbsvorteil im Zeitalter der KI?"
-  },
-  {
-    "id": "ai-tinkerers-dusseldorf-second-meetup-ai-week-dusseldorf-2026",
-    "title": "AI Tinkerers Düsseldorf — Second Meetup (AI Week)",
-    "date": "2026-11-25",
-    "time": "18:00–20:00",
-    "city": "Düsseldorf",
-    "venue": "STARTPLATZ Dusseldorf, Dusseldorf",
-    "format": "Meetup",
-    "topics": [
-      "AI projects",
-      "Live demos"
-    ],
-    "organiser": "AI Tinkerers",
-    "cost": "Free",
-    "url": "https://www.startplatz.de/event/ai-tinkerers-duesseldorf-second-meetup-2026-11-25/",
-    "source": "aieventlist.ai",
-    "blurb": "Second AI Tinkerers meetup in Düsseldorf, part of AI Week, where developers demo running AI projects live, followed by networking.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Second AI Tinkerers meetup in Düsseldorf, part of AI Week, where developers demo running AI projects live, followed by networking.",
-    "blurb_de": "Zweites AI-Tinkerers-Meetup in Düsseldorf im Rahmen der AI Week. Entwickelnde zeigen laufende KI-Projekte live, danach Networking."
-  },
-  {
-    "id": "ai-var-meetup-november-2026-edition-berlin-2026",
-    "title": "AI+var meetup - November 2026 edition",
-    "date": "2026-11-25",
-    "time": "18:30–20:30",
-    "city": "Berlin",
-    "venue": "Sewanstraße 43, Bezirk Lichtenberg",
-    "format": "Meetup",
-    "topics": [
-      "AI",
-      "Community"
-    ],
-    "organiser": "Personal",
-    "cost": "Not listed",
-    "url": "https://luma.com/3sk55phg",
-    "source": "Luma",
-    "blurb": "A Berlin AI meetup on 25 November 2026, hosted by Stefan Miteski.",
-    "blurb_en": "A Berlin AI meetup on 25 November 2026, hosted by Stefan Miteski.",
-    "blurb_de": "Ein AI-Meetup in Berlin am 25. November 2026, gehostet von Stefan Miteski.",
-    "firstSeen": "2026-11-22"
-  },
-  {
-    "id": "azure-dus-53-80-vertraulich-9-intern-1-offentlich-und-10-wei-dusseldorf-2026",
-    "title": "Azure DUS#53: 80 % vertraulich, 9 % intern, 1 % öffentlich und 10 % weiß keiner",
-    "date": "2026-11-25",
-    "time": "18:30–20:30",
-    "city": "Düsseldorf",
-    "venue": "SThree, Dusseldorf",
-    "format": "Meetup",
-    "topics": [
-      "Data governance",
-      "Microsoft Purview",
-      "AI and company data"
-    ],
-    "organiser": "Azure Düsseldorf Meetup",
-    "cost": "Free",
-    "url": "https://www.meetup.com/azure-dusseldorf-meetup/events/316421605/",
-    "source": "Meetup",
-    "blurb": "Azure Düsseldorf meetup session on keeping company data safe when using AI, covering Microsoft Purview and data loss prevention.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Azure Düsseldorf meetup session on keeping company data safe when using AI, covering Microsoft Purview and data loss prevention.",
-    "blurb_de": "Azure-Düsseldorf-Meetup zum sicheren Umgang mit Unternehmensdaten bei KI-Nutzung, mit Microsoft Purview und Data Loss Prevention."
-  },
-  {
-    "id": "codebar-workshop-build-an-ai-agent-for-job-search-munich-2026",
-    "title": "Codebar Workshop: Build An AI Agent For Job Search",
-    "date": "2026-11-25",
-    "time": "19:30–22:00",
-    "city": "Munich",
-    "venue": "Schellingstraße 3, Schellingstraße 3, 80799 München",
-    "format": "Workshop",
-    "topics": [
-      "AI agents",
-      "Job search"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.com/e/codebar-workshop-build-an-ai-agent-for-job-search-tickets-2004882005047",
-    "source": "Brainberg",
-    "blurb": "Free beginner workshop by codebar Munich on building an AI agent for job search, on 25 November; all backgrounds welcome.",
-    "blurb_en": "Free beginner workshop by codebar Munich on building an AI agent for job search, on 25 November; all backgrounds welcome.",
-    "blurb_de": "Kostenloser Einsteiger-Workshop von codebar München zum Bau eines KI-Agenten für die Jobsuche, am 25. November, offen für alle Hintergründe.",
-    "firstSeen": "2026-11-23"
-  },
-  {
-    "id": "data-literacy-empirisch-informierte-ki-ethik-karlsruhe-2026",
-    "title": "Data Literacy: Empirisch informierte KI-Ethik",
-    "date": "2026-11-25",
-    "time": "15:45–17:15",
-    "city": "Karlsruhe",
-    "venue": "Geb. 50.28 InformatiKOM II, R 010 (SR 2)",
-    "format": "Meetup",
-    "topics": [
-      "AI ethics",
-      "Data literacy"
-    ],
-    "organiser": "KIT",
-    "cost": "Not listed",
-    "url": "https://www.kit.edu/kit/veranstaltungskalender.php/event/63011#calendar_top",
-    "source": "kit",
-    "blurb": "Lecture on empirically informed questions of AI ethics, covering machine ethics and human-machine interaction, in the KIT Data Literacy lecture series.",
-    "blurb_en": "Lecture on empirically informed questions of AI ethics, covering machine ethics and human-machine interaction, in the KIT Data Literacy lecture series.",
-    "blurb_de": "Vortrag zu empirisch fundierten Fragen der KI-Ethik, unter anderem zu Maschinenethik und Mensch-Maschine-Interaktion, in der Ringvorlesung Data Literacy am KIT.",
-    "firstSeen": "2026-11-25"
-  },
-  {
-    "id": "foresight-s-ai-salon-engineer-ai-safety-workshop-berlin-2026",
-    "title": "Foresight’s AI Salon | Engineer AI safety workshop",
-    "date": "2026-11-25",
-    "time": "18:00–21:00",
-    "city": "Berlin",
-    "venue": "Berlin",
-    "format": "Workshop",
-    "topics": [
-      "AI safety",
-      "Agent safety engineering"
-    ],
-    "organiser": "Lydia La Roux",
-    "cost": "Not listed",
-    "url": "https://luma.com/foresight-safety-workshop",
-    "source": "hackevents.net",
-    "blurb": "Salon-style workshop on engineering AI agent safety as a system property that is built, tested and verified.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Salon-style workshop on engineering AI agent safety as a system property that is built, tested and verified.",
-    "blurb_de": "Workshop im Salon-Format zur Entwicklung der Sicherheit von KI-Agenten als Systemeigenschaft, die gebaut, getestet und verifiziert wird."
-  },
-  {
-    "id": "introduction-to-ai-safety-talk-with-safe-ai-germany-kaisersl-kaiserslautern-2026",
-    "title": "Introduction to AI Safety: Talk with Safe AI Germany (Kaiserslautern)",
-    "date": "2026-11-25",
-    "time": "15:30–18:30",
-    "city": "Kaiserslautern",
-    "venue": "German Research Center for Artificial Intelligence, Kaiserslautern",
-    "format": "Meetup",
-    "topics": [
-      "AI safety",
-      "AI risk"
-    ],
-    "organiser": "Priyabant Sandulu",
-    "cost": "Not listed",
-    "url": "https://luma.com/ecqov39q",
-    "source": "hackevents.net",
-    "blurb": "Talk introducing AI safety, covering how fast AI is progressing, the risks of advanced AI, main research directions and ways to get involved.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Talk introducing AI safety, covering how fast AI is progressing, the risks of advanced AI, main research directions and ways to get involved.",
-    "blurb_de": "Vortrag zur Einführung in KI-Sicherheit: wie schnell sich KI entwickelt, Risiken fortgeschrittener KI, wichtige Forschungsrichtungen und Möglichkeiten zum Mitmachen."
-  },
-  {
-    "id": "knowledge-management-fur-mensch-und-ki-munster-2026",
-    "title": "Knowledge Management für Mensch und KI",
-    "date": "2026-11-25",
-    "time": "18:00–20:00",
-    "city": "Münster",
-    "venue": "codecentric AG @ Dock14, Am Mittelhafen 14",
-    "format": "Meetup",
-    "topics": [
-      "Knowledge management",
-      "AI agents",
-      "Project documentation"
-    ],
-    "organiser": "tech & talk Münster",
-    "cost": "Free",
-    "url": "https://www.meetup.com/tech-talk-muenster/events/317267410/",
-    "source": "Meetup",
-    "blurb": "Meetup on managing project knowledge from Jira, Confluence and wikis so that both people and AI agents can use it, using a simple convention-based system.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Meetup on managing project knowledge from Jira, Confluence and wikis so that both people and AI agents can use it, using a simple convention-based system.",
-    "blurb_de": "Meetup zur Verwaltung von Projektwissen aus Jira, Confluence und Wikis, damit Menschen und KI-Agenten es nutzen können, mit einem einfachen konventionsbasierten System."
   },
   {
     "id": "konkis26-weareopen-frankfurt-2026",
@@ -341,111 +64,6 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Conference of the AI Service Centers under the theme WE ARE OPEN, with presentations and workshops on AI services for projects and applications.",
     "blurb_de": "Konferenz der KI-Service-Zentren unter dem Motto WE ARE OPEN, mit Vorträgen und Workshops zu KI-Diensten für Projekte und Anwendungen."
-  },
-  {
-    "id": "lunch-talk-yubao-tang-generative-retrieval-foundations-tensi-berlin-2026",
-    "title": "Lunch Talk: Yubao Tang \"Generative Retrieval: Foundations, Tensions, and Opportunities\"",
-    "date": "2026-11-25",
-    "time": "12:00–13:00",
-    "city": "Berlin",
-    "venue": "BIFOLD, Franklinstr 28/29, 10587 Berlin, 7th floor, Room 701",
-    "format": "Meetup",
-    "topics": [
-      "Generative AI",
-      "Information retrieval"
-    ],
-    "organiser": "BIFOLD",
-    "cost": "Not listed",
-    "url": "https://www.bifold.berlin/news-events/events/view/event-details/lunch-talk-yubao-tang-generative-retrieval-foundations-tensions-and-opportunities",
-    "source": "bifold",
-    "blurb": "A BIFOLD lunch talk in Berlin by Yubao Tang on generative retrieval and its foundations, tensions and opportunities.",
-    "blurb_en": "A BIFOLD lunch talk in Berlin by Yubao Tang on generative retrieval and its foundations, tensions and opportunities.",
-    "blurb_de": "Mittagsvortrag bei BIFOLD in Berlin von Yubao Tang über generative Retrieval-Verfahren, ihre Grundlagen, Spannungen und Chancen.",
-    "firstSeen": "2026-11-24"
-  },
-  {
-    "id": "n8n-ai-automation-meetup-rheinmain-november-wiesbaden-2026",
-    "title": "n8n & AI Automation Meetup RheinMain November",
-    "date": "2026-11-25",
-    "time": "19:00–22:00",
-    "city": "Wiesbaden",
-    "venue": "AOE Solutions GmbH, Kirchgasse 6, 65185 Wiesbaden",
-    "format": "Meetup",
-    "topics": [
-      "n8n",
-      "AI automation"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.de/e/n8n-ai-automation-meetup-rheinmain-november-tickets-2003758486573",
-    "source": "Brainberg",
-    "blurb": "Meetup for the n8n and AI automation community in the Rhine-Main region, held in November.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Meetup for the n8n and AI automation community in the Rhine-Main region, held in November.",
-    "blurb_de": "Meetup der n8n- und KI-Automatisierungs-Community in der Region Rhein-Main, im November."
-  },
-  {
-    "id": "owasp-frankfurt-chapter-meetup-78-secure-by-design-for-ai-co-frankfurt-2026",
-    "title": "OWASP Frankfurt Chapter Meetup #78 - Secure by Design for AI Coding Workshop",
-    "date": "2026-11-25",
-    "time": "18:00–21:00",
-    "city": "Frankfurt",
-    "venue": "Beehive Frankfurt City, Frankfurt",
-    "format": "Workshop",
-    "topics": [
-      "AI coding security",
-      "Secure by design",
-      "Application security"
-    ],
-    "organiser": "OWASP Frankfurt",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/owasp-frankfurt/events/317202777/",
-    "source": "Meetup",
-    "blurb": "OWASP Frankfurt chapter meetup #78 with a workshop on secure-by-design practices for AI coding; registration is required on the OWASP website.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "OWASP Frankfurt chapter meetup #78 with a workshop on secure-by-design practices for AI coding; registration is required on the OWASP website.",
-    "blurb_de": "OWASP-Frankfurt-Chapter-Meetup Nr. 78 mit einem Workshop zu Secure by Design beim KI-gestützten Programmieren. Anmeldung erforderlich über die OWASP-Website."
-  },
-  {
-    "id": "pydata-nov-25th-2026-meetup-hamburg-2026",
-    "title": "PyData Nov 25th 2026 Meetup",
-    "date": "2026-11-25",
-    "time": "18:00–21:00",
-    "city": "Hamburg",
-    "venue": "Große Bleichen 23-27, 20354 Hamburg, Hamburg",
-    "format": "Meetup",
-    "topics": [
-      "Metadata as infrastructure",
-      "Data engineering"
-    ],
-    "organiser": "PyData Hamburg",
-    "cost": "Free",
-    "url": "https://www.meetup.com/pydata-hamburg/events/317281931/",
-    "source": "Meetup",
-    "blurb": "PyData Hamburg meetup with two talks, the first on metadata as infrastructure, followed by networking and pizza.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "PyData Hamburg meetup with two talks, the first on metadata as infrastructure, followed by networking and pizza.",
-    "blurb_de": "PyData-Hamburg-Meetup mit zwei Vorträgen, der erste über Metadaten als Infrastruktur, danach Networking und Pizza."
-  },
-  {
-    "id": "what-the-ai-wie-ki-als-superpower-agenturen-verandert-munich-2026",
-    "title": "What the AI?! — Wie KI als Superpower Agenturen verändert",
-    "date": "2026-11-25",
-    "city": "Munich",
-    "venue": "MH5 Rooftop, Atelierstraße 10, 81671 München",
-    "format": "Meetup",
-    "topics": [
-      "Generative AI",
-      "AI in agencies"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://aieventlist.ai/events/genai-wednesday-what-the-ai-muenchen-2026-11/",
-    "source": "aieventlist.ai",
-    "blurb": "Free evening meetup in the GenAI Wednesday Munich series, with a keynote on how AI changes agency work, followed by snacks and networking.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Free evening meetup in the GenAI Wednesday Munich series, with a keynote on how AI changes agency work, followed by snacks and networking.",
-    "blurb_de": "Kostenloses Meetup im Rahmen der GenAI Wednesday München: Keynote darüber, wie KI die Agenturarbeit verändert, danach Snacks und Networking."
   },
   {
     "id": "16-ki-in-scheibchen-wie-aus-komplexen-aufgaben-klare-ablaufe-leipzig-2026",
@@ -1955,6 +1573,28 @@
     "firstSeen": "2026-11-26"
   },
   {
+    "id": "15th-berlin-meetup-ai-is-writing-more-code-who-is-making-sur-berlin-2026",
+    "title": "15th Berlin Meetup | AI Is Writing More Code. Who Is Making Sure It Works?",
+    "date": "2026-12-02",
+    "time": "18:00–20:00",
+    "city": "Berlin",
+    "venue": "Kastanienallee 82, Kastanienallee 82, 10435 Berlin-Bezirk Pankow, Germany",
+    "format": "Meetup",
+    "topics": [
+      "AI coding agents",
+      "Software quality",
+      "Testing"
+    ],
+    "organiser": "The Test Tribe Berlin",
+    "cost": "Free",
+    "url": "https://www.meetup.com/the-test-tribe-berlin/events/317450403/",
+    "source": "Meetup",
+    "blurb": "Berlin meetup by The Test Tribe on how to make sure AI-written code actually works and who is responsible for its quality.",
+    "blurb_en": "Berlin meetup by The Test Tribe on how to make sure AI-written code actually works and who is responsible for its quality.",
+    "blurb_de": "Meetup in Berlin von The Test Tribe darüber, wie sich sicherstellen lässt, dass von KI geschriebener Code funktioniert, und wer dafür verantwortlich ist.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "7th-frankfurt-meetup-prompts-are-not-controls-governing-agen-frankfurt-2026",
     "title": "7th Frankfurt Meetup – Prompts Are Not Controls: Governing Agentic QA",
     "date": "2026-12-02",
@@ -2667,6 +2307,25 @@
     "blurb_de": "Ein Fireside-Chat in Berlin darüber, ob Organisationen die Grundlagen schaffen, damit KI intelligent, kontextbezogen und handlungsfähig wird."
   },
   {
+    "id": "career-service-ki-case-workshop-mit-audi-lmu-munich-2026",
+    "title": "Career Service: KI Case Workshop mit AUDI/ LMU",
+    "date": "2026-12-04",
+    "city": "Munich",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Case workshop"
+    ],
+    "organiser": "LMU Munich",
+    "cost": "Not listed",
+    "url": "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/career-service-ki-case-workshop-mit-audi-lmu-270cc08c.html",
+    "source": "LMU Munich",
+    "blurb": "Case workshop on applied AI with Audi at LMU Munich, part of the AI & I seminar series from the university career service.",
+    "blurb_en": "Case workshop on applied AI with Audi at LMU Munich, part of the AI & I seminar series from the university career service.",
+    "blurb_de": "Case-Workshop zu angewandter KI mit Audi an der LMU München, Teil der Seminarreihe AI & I des Career Service.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "ellis-sites-neurips-fest-2026-unit-heidelberg-heidelberg-2026",
     "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Heidelberg",
     "date": "2026-12-04",
@@ -3165,6 +2824,27 @@
     "blurb_de": "Ein Online-Seminar zu den Anforderungen von AI Act und MDR an KI in der Medizintechnik, einschließlich der Konformitätsbewertung."
   },
   {
+    "id": "mobile-ai-meet-up-berlin-2026",
+    "title": "Mobile & AI meet-up",
+    "date": "2026-12-09",
+    "time": "18:00–21:00",
+    "city": "Berlin",
+    "venue": "Hedwig-Wachenheim-Straße 7, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "Mobile development",
+      "AI"
+    ],
+    "organiser": "Software Mansion events",
+    "cost": "Not listed",
+    "url": "https://luma.com/qsev3dz9",
+    "source": "Luma",
+    "blurb": "Mobile and AI meet-up in Berlin hosted by Software Mansion.",
+    "blurb_en": "Mobile and AI meet-up in Berlin hosted by Software Mansion.",
+    "blurb_de": "Treffen zu Mobile und KI in Berlin, ausgerichtet von Software Mansion.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "munich-claude-code-build-day-munich-2026",
     "title": "Munich | Claude Code Build Day",
     "date": "2026-12-09",
@@ -3248,6 +2928,26 @@
     "blurb_de": "Eine zweitägige virtuelle Konferenz für Data Scientists und Data Engineers mit Keynotes, Vorträgen und Lightning Talks."
   },
   {
+    "id": "agent-evals-building-agents-that-get-better-over-time-berlin-2026",
+    "title": "Agent Evals: Building Agents That Get Better Over Time",
+    "date": "2026-12-10",
+    "time": "09:00–10:30",
+    "city": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Evaluation"
+    ],
+    "organiser": "Gradient Descending",
+    "cost": "Not listed",
+    "url": "https://luma.com/i41lunp3",
+    "source": "Luma",
+    "blurb": "Berlin event by Gradient Descending on how to evaluate AI agents so that they get better over time.",
+    "blurb_en": "Berlin event by Gradient Descending on how to evaluate AI agents so that they get better over time.",
+    "blurb_de": "Veranstaltung in Berlin von Gradient Descending zur Bewertung von KI-Agenten, damit sie mit der Zeit besser werden.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "agents-dragons-workshop-once-upon-agentic-ai-munster-2026",
     "title": "Agents & Dragons Workshop: Once Upon Agentic AI",
     "date": "2026-12-10",
@@ -3329,6 +3029,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A virtual meetup with talks on AI, machine learning and computer vision, including a session on evaluating model performance across image slices.",
     "blurb_de": "Ein virtuelles Meetup mit Vorträgen zu KI, maschinellem Lernen und Computer Vision, unter anderem zur Bewertung der Modellleistung über verschiedene Bildausschnitte hinweg."
+  },
+  {
+    "id": "how-ai-can-liberate-and-elevate-us-betabreakfast-w-laurent-b-hamburg-2026",
+    "title": "How AI can liberate and elevate us | betabreakfast w/Laurent Burdin",
+    "date": "2026-12-10",
+    "time": "10:00–11:30",
+    "city": "Hamburg",
+    "venue": "betahaus | Schanze, Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "AI and work",
+      "Productivity"
+    ],
+    "organiser": "betahaus Hamburg",
+    "cost": "Not listed",
+    "url": "https://luma.com/rih4l4c3",
+    "source": "hackevents.net",
+    "blurb": "Breakfast talk at betahaus Hamburg by Laurent Burdin on how AI could give people back time in their working week.",
+    "blurb_en": "Breakfast talk at betahaus Hamburg by Laurent Burdin on how AI could give people back time in their working week.",
+    "blurb_de": "Frühstücksgespräch im betahaus Hamburg mit Laurent Burdin darüber, wie KI Menschen Zeit in der Arbeitswoche zurückgeben könnte.",
+    "firstSeen": "2026-11-29"
   },
   {
     "id": "issue-rein-pull-request-raus-ein-net-erp-gebaut-von-einem-ki-karlsruhe-2026",
@@ -3562,6 +3283,28 @@
     "blurb_de": "Ein Women-in-Data-Science-Tag an der LMU in München zu KI in der Gesellschaft, Unsicherheit beim maschinellen Lernen und Karrieren in der Datenwissenschaft."
   },
   {
+    "id": "ai-beavers-christmas-party-hamburg-2026",
+    "title": "AI BEAVERS christmas party",
+    "date": "2026-12-12",
+    "endDate": "2026-12-13",
+    "time": "18:00",
+    "city": "Hamburg",
+    "venue": "House of AI Hamburg, Hamburg",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Networking"
+    ],
+    "organiser": "AI BEAVERS",
+    "cost": "Not listed",
+    "url": "https://luma.com/m7f9qg3k",
+    "source": "hackevents.net",
+    "blurb": "Christmas party for the AI BEAVERS community in Hamburg with drinks, food and music and no talks.",
+    "blurb_en": "Christmas party for the AI BEAVERS community in Hamburg with drinks, food and music and no talks.",
+    "blurb_de": "Weihnachtsfeier der Community AI BEAVERS in Hamburg mit Glühwein, Essen und Musik, ohne Vorträge.",
+    "firstSeen": "2026-11-29"
+  },
+  {
     "id": "agentic-coding-studio-hamburg-2026-2026-12-13",
     "title": "agentic coding studio",
     "date": "2026-12-13",
@@ -3725,6 +3468,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A talk by Ida Momennejad, Principal Researcher at Microsoft, on the algorithmic geometry of flexible cognition in brains and AI, followed by networking.",
     "blurb_de": "Ein Vortrag von Ida Momennejad, Principal Researcher bei Microsoft, über die algorithmische Geometrie flexibler Kognition in Gehirnen und KI, danach Networking."
+  },
+  {
+    "id": "ai-women-circle-holiday-edition-hamburg-2026",
+    "title": "AI.WOMEN Circle - Holiday Edition",
+    "date": "2026-12-15",
+    "time": "18:00–21:00",
+    "city": "Hamburg",
+    "venue": "Hamburg",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Women in AI"
+    ],
+    "organiser": "AI.GROUP|AI.HAMBURG",
+    "cost": "Not listed",
+    "url": "https://luma.com/1ydyzs3c",
+    "source": "hackevents.net",
+    "blurb": "Holiday edition of the AI.WOMEN Circle in Hamburg, an evening of exchange for women working with AI or starting in the field.",
+    "blurb_en": "Holiday edition of the AI.WOMEN Circle in Hamburg, an evening of exchange for women working with AI or starting in the field.",
+    "blurb_de": "Feiertagsausgabe des AI.WOMEN Circle in Hamburg, ein Abend zum Austausch für Frauen, die mit KI arbeiten oder neu einsteigen.",
+    "firstSeen": "2026-11-29"
   },
   {
     "id": "claude-meetup-dezember-frankfurt-2026",
@@ -4721,6 +4485,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Executive dinner in Hamburg for around 20 executives to discuss what the AI year 2027 means for business.",
     "blurb_de": "Business-Dinner in Hamburg für rund 20 Führungskräfte, um zu besprechen, was das KI-Jahr 2027 für Unternehmen bedeutet."
+  },
+  {
+    "id": "future-of-hr-ai-automation-hamburg-2027",
+    "title": "Future of HR: AI & Automation",
+    "date": "2027-02-03",
+    "time": "17:00–21:00",
+    "city": "Hamburg",
+    "venue": "Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "AI in HR",
+      "Automation"
+    ],
+    "organiser": "ChefTreff",
+    "cost": "Not listed",
+    "url": "https://luma.com/rqrv488l",
+    "source": "hackevents.net",
+    "blurb": "Hamburg event by ChefTreff on AI and automation in HR.",
+    "blurb_en": "Hamburg event by ChefTreff on AI and automation in HR.",
+    "blurb_de": "Veranstaltung in Hamburg von ChefTreff zu KI und Automatisierung im Personalwesen.",
+    "firstSeen": "2026-11-29"
   },
   {
     "id": "feb-10-physical-ai-meetup-robot-brains-and-models-online-de-2027",
