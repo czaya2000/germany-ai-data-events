@@ -2,8 +2,8 @@
 
 - Date: 2026-11-30 (window 120 days), mode: daily
 - Feed sources: 258/258 reachable (100%), 6 disabled
-- Totals: fetched 2262, in-window German 1018, after keyword filter 507, after dedupe 317, known 314, new 3, sent to Claude 3, deferred by cap 0
-- Ledger: 1214 entries, 9 pruned
+- Totals: fetched 2273, in-window German 1028, after keyword filter 514, after dedupe 321, known 318, new 3, sent to Claude 3, deferred by cap 0
+- Ledger: 1227 entries, 0 pruned
 
 ## Per source (feed)
 
@@ -11,270 +11,270 @@ Columns: fetched = items parsed and normalised; in-window DE = passed country, w
 
 | source | trust | fetched | in-window DE | kept | dedupe | primary | errors | ms | status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| agentconfs | curated | 608 | 12 | 12 | 12 | 8 | 0 | 220 | ok |
-| brainberg | noisy | 302 | 221 | 78 | 75 | 15 | 0 | 3795 | ok |
-| hackevents-ai | noisy | 200 | 170 | 138 | 135 | 81 | 0 | 741 | ok |
-| aieventlist-europe | curated | 159 | 18 | 18 | 18 | 8 | 0 | 1217 | ok |
-| confstech | noisy | 138 | 2 | 0 | 0 | 0 | 0 | 1264 | ok |
-| deutschlandki | curated | 55 | 15 | 15 | 15 | 15 | 0 | 358 | ok |
-| hackevents-data | noisy | 49 | 39 | 32 | 32 | 8 | 0 | 478 | ok |
-| luma-berlin | noisy | 41 | 41 | 6 | 6 | 6 | 0 | 334 | ok |
-| bwcon | noisy | 22 | 13 | 5 | 5 | 5 | 0 | 782 | ok |
-| lmu | noisy | 20 | 15 | 1 | 1 | 1 | 0 | 918 | ok |
-| luma-munich | noisy | 19 | 19 | 3 | 3 | 3 | 0 | 764 | ok |
-| devevents | noisy | 18 | 0 | 0 | 0 | 0 | 0 | 888 | ok |
-| aieventlist-berlin | curated | 17 | 7 | 7 | 7 | 3 | 0 | 1593 | ok |
-| luma-hamburg | noisy | 15 | 15 | 2 | 2 | 2 | 0 | 1398 | ok |
-| aieventlist-munich | curated | 11 | 8 | 8 | 8 | 5 | 0 | 1825 | ok |
-| meetup:ai-beavers | noisy | 10 | 10 | 10 | 10 | 10 | 0 | 8212 | ok |
-| caiml | curated | 10 | 0 | 0 | 0 | 0 | 0 | 719 | ok |
-| meetup:jug-bb | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 4132 | ok |
-| meetup:silicon-allee-events | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8562 | ok |
-| meetup:stuttgart-industrie-4-0-und-iot-meetup | noisy | 10 | 4 | 1 | 1 | 1 | 0 | 8173 | ok |
-| meetup:heidelberg-makers-meetup | noisy | 10 | 10 | 0 | 0 | 0 | 0 | 8369 | ok |
-| meetup:game-developers-berlin | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8278 | ok |
-| meetup:unternehmer-startups-meetup-rosenheim | noisy | 10 | 10 | 0 | 0 | 0 | 0 | 8052 | ok |
-| meetup:uxchange | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8168 | ok |
-| meetup:rosenheim-bitcoin-stammtisch | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8111 | ok |
-| meetup:java-user-group-hannover | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 7975 | ok |
-| meetup:leipzig-wordpress-meetup | noisy | 10 | 4 | 1 | 1 | 1 | 0 | 8018 | ok |
-| meetup:bitcoinkarlsruhe | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8181 | ok |
-| meetup:softwerkskammer-luebeck | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8157 | ok |
-| meetup:kubernetes-meetup-bielefeld | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8019 | ok |
-| meetup:wpmeetup-stuttgart | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 7989 | ok |
-| meetup:chiemseebitcoinandblockchainmeetup | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8415 | ok |
-| meetup:gamedevmuc | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8057 | ok |
-| meetup:berlin-wordpress-meetup | noisy | 10 | 3 | 0 | 0 | 0 | 0 | 7957 | ok |
-| meetup:makercube | noisy | 10 | 10 | 0 | 0 | 0 | 0 | 8241 | ok |
-| meetup:rust-berlin | noisy | 10 | 9 | 9 | 9 | 9 | 0 | 8127 | ok |
-| meetup:aibuildersclub | noisy | 10 | 10 | 10 | 10 | 10 | 0 | 8540 | ok |
-| meetup:leipzig-python-user-group | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 8007 | ok |
-| meetup:pycologne | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 8257 | ok |
-| meetup:freifunk-oberhausen | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8356 | ok |
-| meetup:dresdenjs-io-javascript-user-group | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8146 | ok |
-| meetup:lalug-landshuter-linux-user-group-stammtisch | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 7885 | ok |
-| meetup:emerging-tech-rhein-main-community | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8351 | ok |
-| meetup:hamburg-c-net-meetup | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8081 | ok |
-| meetup:lorawan-leipzig-usergroup | noisy | 10 | 10 | 10 | 4 | 4 | 0 | 8047 | ok |
-| meetup:it-agile-community-events | noisy | 10 | 9 | 1 | 1 | 1 | 0 | 8078 | ok |
-| meetup:it-stammtisch-darmstadt | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 7936 | ok |
-| meetup:decentralized-trust-ruhrgebiet | noisy | 9 | 9 | 3 | 3 | 3 | 0 | 8346 | ok |
-| meetup:munchen-ai-machine-learning-and-computer-vision-meetup | curated | 8 | 8 | 7 | 7 | 7 | 0 | 4943 | ok |
-| meetup:betreute-intelligenz | curated | 8 | 4 | 4 | 4 | 4 | 0 | 8122 | ok |
-| luma-frankfurt | noisy | 8 | 8 | 3 | 3 | 2 | 0 | 1987 | ok |
-| meetup:bliss-speaker-series | curated | 7 | 7 | 7 | 7 | 7 | 0 | 8185 | ok |
-| meetup:pirateskills | curated | 7 | 4 | 4 | 4 | 4 | 0 | 8154 | ok |
-| meetup:ibm-developers | noisy | 7 | 7 | 7 | 2 | 0 | 0 | 8151 | ok |
-| meetup:muenster-macht-agil | noisy | 7 | 7 | 0 | 0 | 0 | 0 | 8110 | ok |
-| aieventlist-frankfurt | curated | 5 | 2 | 2 | 2 | 1 | 0 | 2737 | ok |
-| gfw-warendorf | curated | 5 | 5 | 3 | 3 | 3 | 0 | 1439 | ok |
-| mcml | curated | 4 | 4 | 3 | 3 | 3 | 0 | 881 | ok |
-| hessian-ai | curated | 4 | 4 | 3 | 3 | 3 | 0 | 760 | ok |
-| meetup:berlin-software-engineering-leadership-meetup-group | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 8020 | ok |
-| meetup:startup-factory-boost-network | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 8337 | ok |
-| meetup:hannover-unity-meetup | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 8077 | ok |
-| meetup:code-for-munster | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 7993 | ok |
-| meetup:spawnpoint | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 7761 | ok |
-| meetup:liberating-structures-user-group-rhein-main | noisy | 3 | 1 | 0 | 0 | 0 | 0 | 8035 | ok |
-| meetup:gdg-nuremberg | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 8009 | ok |
-| meetup:gamedevtreff-ruhrpott | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 7940 | ok |
-| meetup:it-security-kassel | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 8168 | ok |
-| meetup:wpmeetup-frankfurt | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 8016 | ok |
-| meetup:bitcoin-munich | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 7938 | ok |
-| meetup:pydata-berlin | curated | 2 | 2 | 2 | 2 | 2 | 0 | 455 | ok |
-| meetup:ibmpoweraiberlin | curated | 2 | 2 | 2 | 2 | 2 | 0 | 5276 | ok |
-| meetup:maikers-ai-community | curated | 2 | 2 | 2 | 2 | 2 | 0 | 7951 | ok |
-| meetup:ai-nights-nurnberg | curated | 2 | 2 | 2 | 2 | 2 | 0 | 8055 | ok |
-| meetup:prompting-lab | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8037 | ok |
-| aieventlist-hamburg | curated | 2 | 1 | 1 | 1 | 1 | 0 | 3739 | ok |
-| aieventlist-stuttgart | curated | 2 | 2 | 2 | 2 | 2 | 0 | 4991 | ok |
-| meetup:big-data-developers-in-berlin | noisy | 2 | 2 | 2 | 2 | 0 | 0 | 8001 | ok |
-| meetup:ibmpoweraifrankfurt | noisy | 2 | 2 | 2 | 2 | 0 | 0 | 8004 | ok |
-| meetup:big-data-developers-in-munich | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8030 | ok |
-| meetup:ibm-powerai-dusseldorf | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8039 | ok |
-| meetup:jug-hamburg | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 7592 | ok |
-| meetup:main-valley | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 7911 | ok |
-| meetup:digital-craftsmanship-nordoberpfalz | noisy | 2 | 1 | 1 | 1 | 1 | 0 | 7769 | ok |
-| meetup:node-code-frankfurt | noisy | 2 | 2 | 0 | 0 | 0 | 0 | 7966 | ok |
-| meetup:azure-serverless-koln | noisy | 2 | 2 | 0 | 0 | 0 | 0 | 8240 | ok |
-| meetup:the-test-tribe-frankfurt-meetup | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8095 | ok |
-| meetup:ksug-in | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8045 | ok |
-| meetup:berlinawsug | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 8033 | ok |
-| meetup:cologne-js | noisy | 2 | 2 | 0 | 0 | 0 | 0 | 7758 | ok |
-| meetup:webwirtschaft | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 7524 | ok |
-| meetup:graphdb-dach | noisy | 2 | 2 | 2 | 2 | 1 | 0 | 7722 | ok |
-| meetup:nurnberg-aws-user-group | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 8051 | ok |
-| meetup:the-test-tribe-berlin | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8019 | ok |
-| meetup:dortmund-ai-beavers | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 7990 | ok |
-| meetup:pydata-hamburg | curated | 1 | 1 | 1 | 1 | 0 | 0 | 1201 | ok |
-| meetup:ai-professionals-munich | curated | 1 | 1 | 1 | 1 | 0 | 0 | 2259 | ok |
-| meetup:ai-agenten-frankfurt | curated | 1 | 1 | 1 | 1 | 1 | 0 | 8004 | ok |
-| meetup:clickhouse-meetup-munich | curated | 1 | 1 | 1 | 1 | 1 | 0 | 8011 | ok |
-| meetup:berlinai | curated | 1 | 1 | 1 | 1 | 1 | 0 | 7941 | ok |
-| meetup:agentic-ai-frankfurt | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7857 | ok |
-| meetup:bonner-ki-meetup | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8012 | ok |
-| meetup:ai-school-leipzig | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7959 | ok |
-| meetup:ai-cloud-innovation-karlsruhe | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8137 | ok |
-| meetup:kassel-data-science-meetup | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8033 | ok |
-| meetup:artificial-intelligence-meetup-frankfurt | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8075 | ok |
-| meetup:heidelberg-knowledge-graph-ai-hub | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8049 | ok |
-| meetup:munich-snowflake-data-cloud-meetup-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7981 | ok |
-| meetup:beads-berlin-ecosystem-for-analytics-and-data-systems | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8006 | ok |
-| meetup:pass-microsoft-data-platform-usergroup-rheinland | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7751 | ok |
-| meetup:awsughh | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8027 | ok |
-| meetup:ai-transformation-camp | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7943 | ok |
-| aieventlist-cologne | curated | 1 | 1 | 1 | 1 | 0 | 0 | 4352 | ok |
-| meetup:pydata-munchen | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 673 | ok |
-| meetup:cybercologne-meetup-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7872 | ok |
-| meetup:azure-bonn-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8078 | ok |
-| meetup:gdg-munich | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7921 | ok |
-| meetup:net-user-group-karlsruhe | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8012 | ok |
-| meetup:isaqb-software-architektur-meetup-gruppe-fur-interessierte | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8008 | ok |
-| meetup:pass-usergroup-rhein-main | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8021 | ok |
-| meetup:hamburger-indie-treff | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7959 | ok |
-| meetup:give-a-go | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7912 | ok |
-| meetup:padagility | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7959 | ok |
-| meetup:berlindroid | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8059 | ok |
-| meetup:berlinbanktechnights | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8027 | ok |
-| meetup:frontend-meetup-freiburg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8002 | ok |
-| meetup:opentechschool-leipzig | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8154 | ok |
-| meetup:rewe-digital-events-cologne | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8181 | ok |
-| meetup:hannover-python-meetup | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8110 | ok |
-| meetup:godot-stammtisch-karlsruhe | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7841 | ok |
-| meetup:tech-talk-karlsruhe | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7733 | ok |
-| meetup:berlin-amazon-web-services-meetup-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8219 | ok |
-| meetup:hackergarten-stuttgart | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7811 | ok |
-| meetup:leaddev-meetup-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8174 | ok |
-| meetup:audio-developer-meetup-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7866 | ok |
-| meetup:opencoffeeclub_hamburg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7975 | ok |
-| meetup:robot-framework-usergroup-munsterland | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7725 | ok |
-| meetup:main-kinzig-nerds | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7748 | ok |
-| meetup:rust-rhein-main | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7946 | ok |
-| meetup:quality-engineering-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8023 | ok |
-| meetup:do-dotnet | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8023 | ok |
-| meetup:bergisches-entwicklerforum | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8386 | ok |
-| meetup:cto-roundtable-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7883 | ok |
-| meetup:tubingen-postgresql-meetup-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7658 | ok |
-| meetup:42-shades-of-it | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7945 | ok |
-| meetup:devops-freiburg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7995 | ok |
-| meetup:afterwork-meetup-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7861 | ok |
-| meetup:react-berlin-meetup | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8113 | ok |
-| meetup:webmontag-kassel | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7971 | ok |
-| meetup:hannovr | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8095 | ok |
-| meetup:cybersecurity-stuttgart | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8040 | ok |
-| meetup:aws-user-group-bodensee | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7982 | ok |
-| meetup:erfurt-wordpress-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8051 | ok |
-| meetup:cyberforum-e-v-karlsruhe-hightech-unternehmer-netzwerk | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7778 | ok |
-| meetup:auditing-ai-beyond-the-prompt | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8082 | ok |
-| meetup:dortmund-aws-user-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7984 | ok |
-| meetup:aws-usergroup-munsterland | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7999 | ok |
-| meetup:digitalhubms | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7892 | ok |
-| meetup:phpug-rhein-neckar | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7997 | ok |
-| meetup:codecentric-dortmund-tech-talk | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7913 | ok |
-| meetup:docker-black-forest | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7891 | ok |
-| meetup:ddd-muc | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8020 | ok |
-| meetup:php-usergroup-dresden | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8005 | ok |
-| meetup:aachen-maker-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7981 | ok |
-| meetup:ccdd-conciso-coding-dojo-dortmund | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7842 | ok |
-| meetup:rethinking-ai-at-work | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7714 | ok |
-| meetup:software-technology-meetup-pforzheim | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8005 | ok |
-| meetup:gdg-hannover | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7953 | ok |
-| meetup:bonn-bitcoin-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8110 | ok |
-| meetup:scrumtisch-bonn | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8065 | ok |
-| meetup:domain-driven-design-rhein-main | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8144 | ok |
-| meetup:claude-meetup-frankfurt | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7907 | ok |
-| meetup:global-ai-munich | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8131 | ok |
-| meetup:bass-hb | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8166 | ok |
-| meetup:gamecreatorscologne | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7909 | ok |
-| meetup:health-ai-munich | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7693 | ok |
-| meetup:ki-klub-werder-havel | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7926 | ok |
-| meetup:obi-tech-talks | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8106 | ok |
-| meetup:big-data-and-ai-saxony | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7797 | ok |
-| meetup:purple-elbe | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7734 | ok |
-| meetup:hamburg-powershell-user-group | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7848 | ok |
-| meetup:azure-dev-munich | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 7861 | ok |
-| meetup:aws-user-group-mannheim | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8020 | ok |
-| meetup:aws-usergroup-stuttgart | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7992 | ok |
-| meetup:wordpress-meetup-dortmund | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7996 | ok |
-| meetup:c-user-gruppe-aachen | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7999 | ok |
-| meetup:rustcologne | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8032 | ok |
-| meetup:dusseldorf-wordpress-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7997 | ok |
-| meetup:tech-kalinen-muensterland | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7945 | ok |
-| meetup:identibeer-karlsruhe | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7993 | ok |
-| meetup:grafana-friends-nuremberg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7993 | ok |
-| meetup:identibeer | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7852 | ok |
-| meetup:empowered-in-tech | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7881 | ok |
-| meetup:aws-munich | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8018 | ok |
-| meetup:angular-ruhr | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8021 | ok |
-| meetup:green-software-hamburg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7984 | ok |
-| meetup:munich-datageeks | curated | 0 | 0 | 0 | 0 | 0 | 0 | 3191 | empty |
-| meetup:data-ai-meetup-koln | curated | 0 | 0 | 0 | 0 | 0 | 0 | 6145 | empty |
-| meetup:data-visualization-meetup-hamburg | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7183 | empty |
-| meetup:berlin-computer-vision-group | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7723 | empty |
-| meetup:berlin-women-in-machine-learning-and-data-science | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7984 | empty |
-| meetup:kaggle-berlin | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7917 | empty |
-| meetup:data-science-and-ai-frankfurt | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7976 | empty |
-| meetup:applydata-munich | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7232 | empty |
-| meetup:hamburg-data-science-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8034 | empty |
-| meetup:ai-agents-munich | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7887 | empty |
-| meetup:sovereign-ai-meetup-ulm | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7884 | empty |
-| meetup:fra_aws | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8427 | empty |
+| agentconfs | curated | 606 | 12 | 12 | 12 | 8 | 0 | 272 | ok |
+| brainberg | noisy | 302 | 221 | 78 | 75 | 15 | 0 | 4285 | ok |
+| hackevents-ai | noisy | 207 | 177 | 143 | 140 | 82 | 0 | 460 | ok |
+| aieventlist-europe | curated | 161 | 18 | 18 | 18 | 8 | 0 | 1139 | ok |
+| confstech | noisy | 138 | 2 | 0 | 0 | 0 | 0 | 1075 | ok |
+| deutschlandki | curated | 55 | 15 | 15 | 15 | 15 | 0 | 484 | ok |
+| hackevents-data | noisy | 49 | 39 | 32 | 32 | 9 | 0 | 810 | ok |
+| luma-berlin | noisy | 41 | 41 | 6 | 6 | 6 | 0 | 108 | ok |
+| bwcon | noisy | 22 | 13 | 5 | 5 | 5 | 0 | 825 | ok |
+| luma-munich | noisy | 20 | 20 | 3 | 3 | 3 | 0 | 969 | ok |
+| lmu | noisy | 20 | 15 | 1 | 1 | 1 | 0 | 1031 | ok |
+| devevents | noisy | 20 | 0 | 0 | 0 | 0 | 0 | 335 | ok |
+| aieventlist-berlin | curated | 17 | 7 | 7 | 7 | 3 | 0 | 1494 | ok |
+| luma-hamburg | noisy | 14 | 14 | 2 | 2 | 2 | 0 | 1116 | ok |
+| aieventlist-munich | curated | 11 | 8 | 8 | 8 | 5 | 0 | 1887 | ok |
+| meetup:ai-beavers | noisy | 10 | 10 | 10 | 10 | 10 | 0 | 8061 | ok |
+| caiml | curated | 10 | 0 | 0 | 0 | 0 | 0 | 784 | ok |
+| meetup:jug-bb | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 4081 | ok |
+| meetup:silicon-allee-events | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8465 | ok |
+| meetup:stuttgart-industrie-4-0-und-iot-meetup | noisy | 10 | 4 | 1 | 1 | 1 | 0 | 8110 | ok |
+| meetup:heidelberg-makers-meetup | noisy | 10 | 10 | 0 | 0 | 0 | 0 | 7900 | ok |
+| meetup:game-developers-berlin | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8296 | ok |
+| meetup:unternehmer-startups-meetup-rosenheim | noisy | 10 | 10 | 0 | 0 | 0 | 0 | 8198 | ok |
+| meetup:uxchange | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8158 | ok |
+| meetup:rosenheim-bitcoin-stammtisch | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 7963 | ok |
+| meetup:java-user-group-hannover | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 8130 | ok |
+| meetup:leipzig-wordpress-meetup | noisy | 10 | 4 | 1 | 1 | 1 | 0 | 8234 | ok |
+| meetup:bitcoinkarlsruhe | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8152 | ok |
+| meetup:softwerkskammer-luebeck | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8110 | ok |
+| meetup:kubernetes-meetup-bielefeld | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8047 | ok |
+| meetup:wpmeetup-stuttgart | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 7834 | ok |
+| meetup:chiemseebitcoinandblockchainmeetup | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8368 | ok |
+| meetup:gamedevmuc | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8184 | ok |
+| meetup:berlin-wordpress-meetup | noisy | 10 | 3 | 0 | 0 | 0 | 0 | 8167 | ok |
+| meetup:makercube | noisy | 10 | 10 | 0 | 0 | 0 | 0 | 8033 | ok |
+| meetup:rust-berlin | noisy | 10 | 9 | 9 | 9 | 9 | 0 | 8131 | ok |
+| meetup:aibuildersclub | noisy | 10 | 10 | 10 | 10 | 10 | 0 | 8410 | ok |
+| meetup:leipzig-python-user-group | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 8009 | ok |
+| meetup:pycologne | noisy | 10 | 4 | 4 | 4 | 4 | 0 | 8096 | ok |
+| meetup:freifunk-oberhausen | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8100 | ok |
+| meetup:dresdenjs-io-javascript-user-group | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 7978 | ok |
+| meetup:lalug-landshuter-linux-user-group-stammtisch | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8048 | ok |
+| meetup:emerging-tech-rhein-main-community | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8439 | ok |
+| meetup:hamburg-c-net-meetup | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 8225 | ok |
+| meetup:lorawan-leipzig-usergroup | noisy | 10 | 10 | 10 | 4 | 4 | 0 | 8118 | ok |
+| meetup:it-agile-community-events | noisy | 10 | 10 | 1 | 1 | 1 | 0 | 7873 | ok |
+| meetup:it-stammtisch-darmstadt | noisy | 10 | 4 | 0 | 0 | 0 | 0 | 7979 | ok |
+| meetup:decentralized-trust-ruhrgebiet | noisy | 9 | 9 | 3 | 3 | 3 | 0 | 8215 | ok |
+| meetup:munchen-ai-machine-learning-and-computer-vision-meetup | curated | 8 | 8 | 7 | 7 | 7 | 0 | 4611 | ok |
+| meetup:betreute-intelligenz | curated | 8 | 4 | 4 | 4 | 4 | 0 | 8252 | ok |
+| luma-frankfurt | noisy | 8 | 8 | 3 | 3 | 2 | 0 | 1981 | ok |
+| meetup:bliss-speaker-series | curated | 7 | 7 | 7 | 7 | 7 | 0 | 8232 | ok |
+| meetup:pirateskills | curated | 7 | 4 | 4 | 4 | 4 | 0 | 8253 | ok |
+| meetup:ibm-developers | noisy | 7 | 7 | 7 | 2 | 0 | 0 | 8367 | ok |
+| meetup:muenster-macht-agil | noisy | 7 | 7 | 0 | 0 | 0 | 0 | 8334 | ok |
+| aieventlist-frankfurt | curated | 5 | 2 | 2 | 2 | 1 | 0 | 2863 | ok |
+| gfw-warendorf | curated | 5 | 5 | 3 | 3 | 3 | 0 | 1351 | ok |
+| mcml | curated | 4 | 4 | 3 | 3 | 3 | 0 | 683 | ok |
+| hessian-ai | curated | 4 | 4 | 3 | 3 | 3 | 0 | 1154 | ok |
+| meetup:berlin-software-engineering-leadership-meetup-group | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 7986 | ok |
+| meetup:startup-factory-boost-network | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 8125 | ok |
+| meetup:hannover-unity-meetup | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 8104 | ok |
+| meetup:code-for-munster | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 8007 | ok |
+| meetup:spawnpoint | noisy | 4 | 4 | 0 | 0 | 0 | 0 | 7852 | ok |
+| meetup:prompting-lab | noisy | 3 | 3 | 3 | 3 | 3 | 0 | 8109 | ok |
+| meetup:liberating-structures-user-group-rhein-main | noisy | 3 | 1 | 0 | 0 | 0 | 0 | 8117 | ok |
+| meetup:gdg-nuremberg | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 7965 | ok |
+| meetup:gamedevtreff-ruhrpott | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 7902 | ok |
+| meetup:it-security-kassel | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 8066 | ok |
+| meetup:graphdb-dach | noisy | 3 | 3 | 3 | 3 | 2 | 0 | 7490 | ok |
+| meetup:wpmeetup-frankfurt | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 7961 | ok |
+| meetup:bitcoin-munich | noisy | 3 | 3 | 0 | 0 | 0 | 0 | 8203 | ok |
+| meetup:pydata-berlin | curated | 2 | 2 | 2 | 2 | 2 | 0 | 280 | ok |
+| meetup:ibmpoweraiberlin | curated | 2 | 2 | 2 | 2 | 2 | 0 | 5218 | ok |
+| meetup:maikers-ai-community | curated | 2 | 2 | 2 | 2 | 2 | 0 | 8020 | ok |
+| meetup:ai-nights-nurnberg | curated | 2 | 2 | 2 | 2 | 2 | 0 | 8060 | ok |
+| aieventlist-hamburg | curated | 2 | 1 | 1 | 1 | 1 | 0 | 3694 | ok |
+| aieventlist-stuttgart | curated | 2 | 2 | 2 | 2 | 2 | 0 | 5046 | ok |
+| meetup:big-data-developers-in-berlin | noisy | 2 | 2 | 2 | 2 | 0 | 0 | 7974 | ok |
+| meetup:ibmpoweraifrankfurt | noisy | 2 | 2 | 2 | 2 | 0 | 0 | 8082 | ok |
+| meetup:big-data-developers-in-munich | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 7886 | ok |
+| meetup:ibm-powerai-dusseldorf | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8037 | ok |
+| meetup:jug-hamburg | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 7607 | ok |
+| meetup:main-valley | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 7826 | ok |
+| meetup:digital-craftsmanship-nordoberpfalz | noisy | 2 | 1 | 1 | 1 | 1 | 0 | 7735 | ok |
+| meetup:node-code-frankfurt | noisy | 2 | 2 | 0 | 0 | 0 | 0 | 7878 | ok |
+| meetup:azure-serverless-koln | noisy | 2 | 2 | 0 | 0 | 0 | 0 | 8046 | ok |
+| meetup:the-test-tribe-frankfurt-meetup | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8104 | ok |
+| meetup:ksug-in | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8044 | ok |
+| meetup:berlinawsug | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 7990 | ok |
+| meetup:cologne-js | noisy | 2 | 2 | 0 | 0 | 0 | 0 | 7927 | ok |
+| meetup:webwirtschaft | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 7798 | ok |
+| meetup:nurnberg-aws-user-group | noisy | 2 | 2 | 1 | 1 | 1 | 0 | 7997 | ok |
+| meetup:the-test-tribe-berlin | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 8037 | ok |
+| meetup:dortmund-ai-beavers | noisy | 2 | 2 | 2 | 2 | 2 | 0 | 7988 | ok |
+| meetup:pydata-hamburg | curated | 1 | 1 | 1 | 1 | 0 | 0 | 1218 | ok |
+| meetup:ai-professionals-munich | curated | 1 | 1 | 1 | 1 | 0 | 0 | 2156 | ok |
+| meetup:ai-agenten-frankfurt | curated | 1 | 1 | 1 | 1 | 1 | 0 | 8055 | ok |
+| meetup:clickhouse-meetup-munich | curated | 1 | 1 | 1 | 1 | 1 | 0 | 8079 | ok |
+| meetup:berlinai | curated | 1 | 1 | 1 | 1 | 1 | 0 | 8064 | ok |
+| meetup:agentic-ai-frankfurt | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7807 | ok |
+| meetup:bonner-ki-meetup | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7956 | ok |
+| meetup:ai-school-leipzig | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7987 | ok |
+| meetup:ai-cloud-innovation-karlsruhe | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8006 | ok |
+| meetup:kassel-data-science-meetup | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7854 | ok |
+| meetup:artificial-intelligence-meetup-frankfurt | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7790 | ok |
+| meetup:heidelberg-knowledge-graph-ai-hub | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7936 | ok |
+| meetup:munich-snowflake-data-cloud-meetup-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7976 | ok |
+| meetup:beads-berlin-ecosystem-for-analytics-and-data-systems | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8213 | ok |
+| meetup:pass-microsoft-data-platform-usergroup-rheinland | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7780 | ok |
+| meetup:awsughh | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8034 | ok |
+| meetup:ai-transformation-camp | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7987 | ok |
+| aieventlist-cologne | curated | 1 | 1 | 1 | 1 | 0 | 0 | 4371 | ok |
+| meetup:pydata-munchen | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 605 | ok |
+| meetup:cybercologne-meetup-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7992 | ok |
+| meetup:azure-bonn-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8065 | ok |
+| meetup:gdg-munich | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8007 | ok |
+| meetup:net-user-group-karlsruhe | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8155 | ok |
+| meetup:isaqb-software-architektur-meetup-gruppe-fur-interessierte | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8297 | ok |
+| meetup:pass-usergroup-rhein-main | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7772 | ok |
+| meetup:hamburger-indie-treff | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8024 | ok |
+| meetup:give-a-go | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7837 | ok |
+| meetup:padagility | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7900 | ok |
+| meetup:berlindroid | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7971 | ok |
+| meetup:berlinbanktechnights | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7965 | ok |
+| meetup:frontend-meetup-freiburg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7916 | ok |
+| meetup:opentechschool-leipzig | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8011 | ok |
+| meetup:rewe-digital-events-cologne | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8081 | ok |
+| meetup:hannover-python-meetup | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8024 | ok |
+| meetup:godot-stammtisch-karlsruhe | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8010 | ok |
+| meetup:tech-talk-karlsruhe | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7885 | ok |
+| meetup:berlin-amazon-web-services-meetup-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7938 | ok |
+| meetup:hackergarten-stuttgart | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8026 | ok |
+| meetup:leaddev-meetup-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8034 | ok |
+| meetup:audio-developer-meetup-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7930 | ok |
+| meetup:opencoffeeclub_hamburg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7972 | ok |
+| meetup:robot-framework-usergroup-munsterland | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8079 | ok |
+| meetup:main-kinzig-nerds | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8029 | ok |
+| meetup:rust-rhein-main | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7840 | ok |
+| meetup:quality-engineering-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7962 | ok |
+| meetup:do-dotnet | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8331 | ok |
+| meetup:bergisches-entwicklerforum | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7979 | ok |
+| meetup:cto-roundtable-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7919 | ok |
+| meetup:tubingen-postgresql-meetup-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7888 | ok |
+| meetup:42-shades-of-it | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7969 | ok |
+| meetup:devops-freiburg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7780 | ok |
+| meetup:afterwork-meetup-berlin | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7987 | ok |
+| meetup:react-berlin-meetup | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8059 | ok |
+| meetup:webmontag-kassel | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7982 | ok |
+| meetup:hannovr | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8317 | ok |
+| meetup:cybersecurity-stuttgart | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7892 | ok |
+| meetup:aws-user-group-bodensee | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7946 | ok |
+| meetup:erfurt-wordpress-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7901 | ok |
+| meetup:cyberforum-e-v-karlsruhe-hightech-unternehmer-netzwerk | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7964 | ok |
+| meetup:auditing-ai-beyond-the-prompt | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8012 | ok |
+| meetup:dortmund-aws-user-group | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7941 | ok |
+| meetup:aws-usergroup-munsterland | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8123 | ok |
+| meetup:digitalhubms | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7931 | ok |
+| meetup:phpug-rhein-neckar | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8015 | ok |
+| meetup:codecentric-dortmund-tech-talk | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8014 | ok |
+| meetup:docker-black-forest | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7807 | ok |
+| meetup:ddd-muc | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7914 | ok |
+| meetup:php-usergroup-dresden | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7971 | ok |
+| meetup:aachen-maker-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8017 | ok |
+| meetup:ccdd-conciso-coding-dojo-dortmund | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7910 | ok |
+| meetup:rethinking-ai-at-work | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7472 | ok |
+| meetup:software-technology-meetup-pforzheim | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7769 | ok |
+| meetup:gdg-hannover | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7924 | ok |
+| meetup:bonn-bitcoin-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8104 | ok |
+| meetup:scrumtisch-bonn | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8059 | ok |
+| meetup:domain-driven-design-rhein-main | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8148 | ok |
+| meetup:claude-meetup-frankfurt | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7952 | ok |
+| meetup:global-ai-munich | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8030 | ok |
+| meetup:bass-hb | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7989 | ok |
+| meetup:gamecreatorscologne | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7923 | ok |
+| meetup:health-ai-munich | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7982 | ok |
+| meetup:ki-klub-werder-havel | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7873 | ok |
+| meetup:obi-tech-talks | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8069 | ok |
+| meetup:big-data-and-ai-saxony | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 8166 | ok |
+| meetup:purple-elbe | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7875 | ok |
+| meetup:hamburg-powershell-user-group | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7954 | ok |
+| meetup:azure-dev-munich | noisy | 1 | 1 | 1 | 1 | 0 | 0 | 7998 | ok |
+| meetup:aws-user-group-mannheim | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7974 | ok |
+| meetup:aws-usergroup-stuttgart | noisy | 1 | 1 | 1 | 1 | 1 | 0 | 7962 | ok |
+| meetup:wordpress-meetup-dortmund | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7850 | ok |
+| meetup:c-user-gruppe-aachen | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7964 | ok |
+| meetup:rustcologne | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7896 | ok |
+| meetup:dusseldorf-wordpress-meetup | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7980 | ok |
+| meetup:tech-kalinen-muensterland | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8047 | ok |
+| meetup:identibeer-karlsruhe | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8022 | ok |
+| meetup:grafana-friends-nuremberg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7960 | ok |
+| meetup:identibeer | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8046 | ok |
+| meetup:empowered-in-tech | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7928 | ok |
+| meetup:aws-munich | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 8053 | ok |
+| meetup:angular-ruhr | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7949 | ok |
+| meetup:green-software-hamburg | noisy | 1 | 1 | 0 | 0 | 0 | 0 | 7952 | ok |
+| meetup:munich-datageeks | curated | 0 | 0 | 0 | 0 | 0 | 0 | 3326 | empty |
+| meetup:data-ai-meetup-koln | curated | 0 | 0 | 0 | 0 | 0 | 0 | 6174 | empty |
+| meetup:data-visualization-meetup-hamburg | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7173 | empty |
+| meetup:berlin-computer-vision-group | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7870 | empty |
+| meetup:berlin-women-in-machine-learning-and-data-science | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7946 | empty |
+| meetup:kaggle-berlin | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8142 | empty |
+| meetup:data-science-and-ai-frankfurt | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7836 | empty |
+| meetup:applydata-munich | curated | 0 | 0 | 0 | 0 | 0 | 0 | 7535 | empty |
+| meetup:hamburg-data-science-meetup | curated | 0 | 0 | 0 | 0 | 0 | 0 | 8040 | empty |
+| meetup:ai-agents-munich | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8015 | empty |
+| meetup:sovereign-ai-meetup-ulm | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7821 | empty |
+| meetup:fra_aws | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7943 | empty |
 | eventbrite-berlin | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite answers HTTP 405 from GitHub Actions IPs and 429 locally, even with an honest User-Agent and 2 s spacing; not bypassing the block. Re-enable after checking again. |
 | eventbrite-munich | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite answers HTTP 405 from GitHub Actions IPs and 429 locally, even with an honest User-Agent and 2 s spacing; not bypassing the block. Re-enable after checking again. |
 | eventbrite-cologne | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite answers HTTP 405 from GitHub Actions IPs and 429 locally, even with an honest User-Agent and 2 s spacing; not bypassing the block. Re-enable after checking again. |
 | eventbrite-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite answers HTTP 405 from GitHub Actions IPs and 429 locally, even with an honest User-Agent and 2 s spacing; not bypassing the block. Re-enable after checking again. |
 | eventbrite-hamburg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite answers HTTP 405 from GitHub Actions IPs and 429 locally, even with an honest User-Agent and 2 s spacing; not bypassing the block. Re-enable after checking again. |
 | eventbrite-stuttgart | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | disabled: Eventbrite answers HTTP 405 from GitHub Actions IPs and 429 locally, even with an honest User-Agent and 2 s spacing; not bypassing the block. Re-enable after checking again. |
-| startupcity-hamburg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 732 | empty |
-| meetup:grafana-friends-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 1432 | empty |
-| meetup:producttank-nuernberg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 2443 | empty |
-| meetup:tech-talk-stuttgart | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 3196 | empty |
-| meetup:owasp-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4543 | empty |
-| meetup:wtm-berlin | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5441 | empty |
-| meetup:producttank-munich | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6009 | empty |
-| meetup:azure-dusseldorf-meetup | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6112 | empty |
-| meetup:openmates-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7124 | empty |
-| meetup:inovex-meetup-erlangen | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7417 | empty |
-| meetup:django-cologne | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7835 | empty |
-| meetup:mannheim-java-usergroup | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7965 | empty |
-| meetup:bochum-meetup-and-explore-the-community-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7906 | empty |
-| meetup:google-developers-group-munster | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7696 | empty |
-| meetup:wpmeetup-potsdam | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7961 | empty |
-| meetup:checkmk-munich-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8029 | empty |
-| meetup:devtalk-tk | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7591 | empty |
-| meetup:womentechmakershamburg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8052 | empty |
-| meetup:meetup-group-pnulfhzz | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8013 | empty |
-| meetup:prodot-insights | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7894 | empty |
-| meetup:cloud-native-munster | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8017 | empty |
-| meetup:meetup-group-igafblfy | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8113 | empty |
-| meetup:meetup-group-tfyvuydp | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7890 | empty |
-| meetup:cloud-native-night | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7929 | empty |
-| meetup:leipzig-golang | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7927 | empty |
-| meetup:nordic-coding | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7976 | empty |
-| meetup:rust-dortmund | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7983 | empty |
-| meetup:jug-nurnberg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7864 | empty |
-| meetup:le-software-craft-community | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8025 | empty |
-| meetup:tech-talk-muenster | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8052 | empty |
-| meetup:opensource-ruhr | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7986 | empty |
-| meetup:scrum-user-group-karlsruhe | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7881 | empty |
-| meetup:berlincplusplus | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7980 | empty |
-| meetup:llvm-social-darmstadt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8027 | empty |
-| meetup:lean-coffee-karlsruhe-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7958 | empty |
-| meetup:aws-user-group-bergstrasse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7992 | empty |
-| meetup:modern-work-munster | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7993 | empty |
-| meetup:leaddev-meetup-munich | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8152 | empty |
-| meetup:gemeinsam-mit-ki-koeln | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8022 | empty |
-| meetup:php-user-group-stuttgart | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7997 | empty |
-| meetup:elixir-ruhr-dev | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7932 | empty |
-| meetup:owasp-cologne-chapter | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7907 | empty |
-| meetup:lean-agile-sh | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8047 | empty |
-| meetup:bochum-network-security-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8210 | empty |
-| meetup:tech-meetup-sauerland | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7964 | empty |
-| meetup:hack-the-box-meetup-leipzig-de | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7953 | empty |
-| meetup:owasp-augsburg-chapter | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7778 | empty |
-| meetup:tech-n-talk-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7957 | empty |
-| meetup:ai-knowledge-worker-meetup-leipzig | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7852 | empty |
-| meetup:frankfurt-ai-safety | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8061 | empty |
+| startupcity-hamburg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 999 | empty |
+| meetup:grafana-friends-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 1532 | empty |
+| meetup:producttank-nuernberg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 2301 | empty |
+| meetup:tech-talk-stuttgart | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 3050 | empty |
+| meetup:owasp-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 4928 | empty |
+| meetup:wtm-berlin | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 5288 | empty |
+| meetup:producttank-munich | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6184 | empty |
+| meetup:azure-dusseldorf-meetup | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 6319 | empty |
+| meetup:openmates-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7002 | empty |
+| meetup:inovex-meetup-erlangen | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7370 | empty |
+| meetup:django-cologne | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7879 | empty |
+| meetup:mannheim-java-usergroup | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7900 | empty |
+| meetup:bochum-meetup-and-explore-the-community-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7890 | empty |
+| meetup:google-developers-group-munster | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8084 | empty |
+| meetup:wpmeetup-potsdam | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8042 | empty |
+| meetup:checkmk-munich-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7974 | empty |
+| meetup:devtalk-tk | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7803 | empty |
+| meetup:womentechmakershamburg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7964 | empty |
+| meetup:meetup-group-pnulfhzz | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7804 | empty |
+| meetup:prodot-insights | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7922 | empty |
+| meetup:cloud-native-munster | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7996 | empty |
+| meetup:meetup-group-igafblfy | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7946 | empty |
+| meetup:meetup-group-tfyvuydp | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8038 | empty |
+| meetup:cloud-native-night | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8020 | empty |
+| meetup:leipzig-golang | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8214 | empty |
+| meetup:nordic-coding | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8039 | empty |
+| meetup:rust-dortmund | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8053 | empty |
+| meetup:jug-nurnberg | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8122 | empty |
+| meetup:le-software-craft-community | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7975 | empty |
+| meetup:tech-talk-muenster | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7820 | empty |
+| meetup:opensource-ruhr | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7962 | empty |
+| meetup:scrum-user-group-karlsruhe | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7792 | empty |
+| meetup:berlincplusplus | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7892 | empty |
+| meetup:llvm-social-darmstadt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7993 | empty |
+| meetup:lean-coffee-karlsruhe-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8338 | empty |
+| meetup:aws-user-group-bergstrasse | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7988 | empty |
+| meetup:modern-work-munster | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7996 | empty |
+| meetup:leaddev-meetup-munich | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8183 | empty |
+| meetup:gemeinsam-mit-ki-koeln | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8000 | empty |
+| meetup:php-user-group-stuttgart | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7635 | empty |
+| meetup:elixir-ruhr-dev | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7936 | empty |
+| meetup:owasp-cologne-chapter | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7668 | empty |
+| meetup:lean-agile-sh | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8099 | empty |
+| meetup:bochum-network-security-meetup-group | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7975 | empty |
+| meetup:tech-meetup-sauerland | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8000 | empty |
+| meetup:hack-the-box-meetup-leipzig-de | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7918 | empty |
+| meetup:owasp-augsburg-chapter | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7891 | empty |
+| meetup:tech-n-talk-frankfurt | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7988 | empty |
+| meetup:ai-knowledge-worker-meetup-leipzig | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 8064 | empty |
+| meetup:frankfurt-ai-safety | noisy | 0 | 0 | 0 | 0 | 0 | 0 | 7884 | empty |
 
 ## Scrape sources
 
@@ -310,21 +310,21 @@ Columns: fetched = items parsed and normalised; in-window DE = passed country, w
 | scrape:aitinkerers-hamburg | not due |  |  | slot day 4 |
 | scrape:ki-verband-events | deferred |  |  | cap of 4 pages per run |
 | scrape:bitkom | deferred |  |  | cap of 4 pages per run |
-| scrape:allai | ready | 20405 | 36 |  |
+| scrape:allai | ready | 20476 | 36 |  |
 | scrape:frankeundschwarz | ready | 32000 | 809 |  |
 | scrape:eventseye | deferred |  |  | work/ size budget (150 KB) reached |
-| scrape:conferenceindex | ready | 14134 | 65 |  |
+| scrape:conferenceindex | unchanged | 14134 | 65 | page text hash unchanged |
 
 ## Per city (after dedupe)
 
 | city group | clusters | known | new |
 | --- | --- | --- | --- |
-| Berlin | 84 | 84 | 0 |
+| Berlin | 85 | 84 | 1 |
 | Other Germany | 67 | 67 | 0 |
 | Munich | 41 | 41 | 0 |
-| Hamburg | 39 | 37 | 2 |
-| Unknown | 34 | 34 | 0 |
-| Frankfurt | 19 | 18 | 1 |
+| Hamburg | 39 | 39 | 0 |
+| Unknown | 37 | 35 | 2 |
+| Frankfurt | 19 | 19 | 0 |
 | Cologne | 18 | 18 | 0 |
 | Stuttgart | 8 | 8 | 0 |
 | Online (DE) | 7 | 7 | 0 |
@@ -335,9 +335,9 @@ Places inside "Other Germany" (after dedupe): Leipzig 15, Nuremberg 11, Dortmund
 
 | reason | count |
 | --- | --- |
-| country | 825 |
-| keyword | 511 |
-| window | 415 |
+| country | 829 |
+| keyword | 514 |
+| window | 412 |
 | long | 4 |
 
 ## 10 largest dedupe clusters

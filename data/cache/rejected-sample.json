@@ -163,15 +163,6 @@
 			]
 		},
 		{
-			"kept": "Cursor x Build Days Frankfurt x Goethe AI - Dec. 4",
-			"merged": "Cursor x Build Days Frankfurt - Dec. 4",
-			"date": "2026-12-04",
-			"sources": [
-				"luma-frankfurt",
-				"hackevents-ai"
-			]
-		},
-		{
 			"kept": "AI Coding Summit Berlin",
 			"merged": "AI Coding Summit - Berlin Edition",
 			"date": "2026-12-04",
@@ -187,6 +178,15 @@
 			"sources": [
 				"meetup:maikers-ai-community",
 				"brainberg"
+			]
+		},
+		{
+			"kept": "DevOpsCon Munich 2026",
+			"merged": "DevOpsCon München",
+			"date": "2026-11-30",
+			"sources": [
+				"agentconfs",
+				"hackevents-ai"
 			]
 		},
 		{

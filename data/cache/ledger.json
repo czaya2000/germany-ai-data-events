@@ -2232,7 +2232,8 @@
 			"lastSeen": "2026-11-30",
 			"end": "2026-12-04",
 			"sources": [
-				"agentconfs"
+				"agentconfs",
+				"hackevents-ai"
 			],
 			"missingDays": 0
 		},
@@ -14328,7 +14329,8 @@
 			"lastSeen": "2026-11-30",
 			"end": "2026-12-02",
 			"sources": [
-				"meetup:artificial-intelligence-meetup-frankfurt"
+				"meetup:artificial-intelligence-meetup-frankfurt",
+				"hackevents-ai"
 			],
 			"missingDays": 0
 		},
@@ -14350,7 +14352,8 @@
 			"lastSeen": "2026-11-30",
 			"end": "2026-12-17",
 			"sources": [
-				"meetup:jug-hamburg"
+				"meetup:jug-hamburg",
+				"hackevents-ai"
 			],
 			"missingDays": 0
 		},
@@ -14372,7 +14375,8 @@
 			"lastSeen": "2026-11-30",
 			"end": "2026-12-04",
 			"sources": [
-				"meetup:jug-hamburg"
+				"meetup:jug-hamburg",
+				"hackevents-ai"
 			],
 			"missingDays": 0
 		},
@@ -14384,6 +14388,168 @@
 			"end": "2026-12-04",
 			"sources": [
 				"meetup:jug-hamburg"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/ai-christmas-beats-with-ai-rhein-main-e-v-ds2yvk9p": {
+			"decision": "accepted",
+			"eventId": "ai-christmas-beats-with-ai-rhein-main-e-v-frankfurt-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-02",
+			"sources": [
+				"meetup:artificial-intelligence-meetup-frankfurt",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:data demos festive cheer christmas|2026-12-10": {
+			"decision": "accepted",
+			"eventId": "tbd-combination-of-several-sessions-konigswinter-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-10",
+			"sources": [
+				"meetup:pass-microsoft-data-platform-usergroup-rheinland",
+				"hackevents-data",
+				"brainberg"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/special-day-software-entwicklung-3wscfsa8": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-04",
+			"sources": [
+				"meetup:jug-hamburg",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/wie-ich-agentische-softwareentwicklung-lieben-lernte-2ruik2lf": {
+			"decision": "accepted",
+			"eventId": "wie-ich-agentische-softwareentwicklung-lieben-lernte-hamburg-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-17",
+			"sources": [
+				"meetup:jug-hamburg",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/cursor-x-build-days-frankfurt-x-goethe-ai-dec-4-1us1gnn4": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-04",
+			"sources": [
+				"hackevents-ai",
+				"luma-frankfurt"
+			],
+			"missingDays": 0
+		},
+		"u:devopscon.io/muenchen": {
+			"decision": "accepted",
+			"eventId": "devopscon-munich-2026-munich-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-04",
+			"sources": [
+				"agentconfs",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/devopscon-m-nchen-er7idn8o": {
+			"decision": "accepted",
+			"eventId": "devopscon-munich-2026-munich-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-04",
+			"sources": [
+				"agentconfs",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/graphdb-dach/events/317641348": {
+			"decision": "accepted",
+			"eventId": "neo4j-live-undo-for-ai-agents-what-happens-when-the-approval-online-de-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-10",
+			"sources": [
+				"meetup:graphdb-dach"
+			],
+			"missingDays": 0
+		},
+		"t:neo4j live undo ai agents what happens when approval was wrong|2026-12-10": {
+			"decision": "accepted",
+			"eventId": "neo4j-live-undo-for-ai-agents-what-happens-when-the-approval-online-de-2026",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-10",
+			"sources": [
+				"meetup:graphdb-dach"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/berlin-software-engineering-leadership-meetup-group/events/317628162": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-27",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/sunday-tech-coffee-meetup-kv87p9im": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-27",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:sunday tech coffee|2026-12-27": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2026-12-27",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/prompting-lab/events/317641365": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2027-01-15",
+			"sources": [
+				"meetup:prompting-lab"
+			],
+			"missingDays": 0
+		},
+		"t:prompting lab vom ki laien zum nerd eine journey letzten drei jahre|2027-01-15": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-11-30",
+			"lastSeen": "2026-11-30",
+			"end": "2027-01-15",
+			"sources": [
+				"meetup:prompting-lab"
 			],
 			"missingDays": 0
 		}
