@@ -1,78 +1,6 @@
 {
 	"dedupeMerges": [
 		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Berlin",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"meetup:big-data-developers-in-berlin"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Frankfurt & Online",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"meetup:ibmpoweraifrankfurt"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Ehningen",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"meetup:ibm-developers"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Wien",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"meetup:ibm-developers"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Zürich",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"meetup:ibm-developers"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Cologne",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"meetup:ibm-developers"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Frankfurt",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"meetup:ibm-developers"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Berlin",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"meetup:ibm-developers"
-			]
-		},
-		{
 			"kept": "AI hackathon @ reply",
 			"merged": "AI Hackathon",
 			"date": "2026-12-07",
@@ -127,38 +55,11 @@
 			]
 		},
 		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Berlin",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"hackevents-ai"
-			]
-		},
-		{
 			"kept": "AI Series: UCL - Robert McCarthy",
 			"merged": "BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety - Robert McCarthy",
 			"date": "2027-01-12",
 			"sources": [
 				"meetup:bliss-speaker-series",
-				"hackevents-ai"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Berlin & Online",
-			"merged": "IBM Bob Coding Watch Party in Berlin",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibmpoweraiberlin",
-				"hackevents-data"
-			]
-		},
-		{
-			"kept": "IBM Bob Coding Watch Party in Köln & Online",
-			"merged": "Bob DACH Community Gathering & Coding Watch Party Cologne",
-			"date": "2026-12-01",
-			"sources": [
-				"meetup:ibm-powerai-dusseldorf",
 				"hackevents-ai"
 			]
 		},
@@ -235,6 +136,15 @@
 			]
 		},
 		{
+			"kept": "#12 - Quo Vadis AI School Leipzig?",
+			"merged": "AI School Leipzig #12",
+			"date": "2026-12-17",
+			"sources": [
+				"meetup:ai-school-leipzig",
+				"aieventlist-europe"
+			]
+		},
+		{
 			"kept": "React Day Berlin - Build apps, not walls (for the AI era)",
 			"merged": "React Day Berlin 2026",
 			"date": "2026-12-04",
@@ -266,7 +176,7 @@
 			"merged": "DevFest Munich 2026 — Munich Innovates: AI, Cloud & Beyond",
 			"date": "2026-12-05",
 			"sources": [
-				"meetup:gdg-munich",
+				"hackevents-ai",
 				"aieventlist-munich"
 			]
 		},
@@ -293,7 +203,7 @@
 			"merged": "DevFest Munich 2026 — Munich Innovates: AI, Cloud & Beyond",
 			"date": "2026-12-05",
 			"sources": [
-				"meetup:gdg-munich",
+				"hackevents-ai",
 				"aieventlist-europe"
 			]
 		},
@@ -331,15 +241,6 @@
 			"sources": [
 				"meetup:berlinai",
 				"aieventlist-berlin"
-			]
-		},
-		{
-			"kept": "Bob DACH Community Gathering & Coding Watch Party Frankfurt",
-			"merged": "IBM Bob Coding Watch Party in Frankfurt & Online",
-			"date": "2026-12-01",
-			"sources": [
-				"hackevents-ai",
-				"hackevents-ai"
 			]
 		},
 		{

@@ -1364,6 +1364,62 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-11-29"
+		},
+		"microsoft-data-ai-berlin": {
+			"firstSeen": "2026-12-02",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"elixir-hamburg": {
+			"firstSeen": "2026-12-02",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"startupdorf": {
+			"firstSeen": "2026-12-02",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"ladies-that-ux-dusseldorf": {
+			"firstSeen": "2026-12-02",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"exchange-user-group-owl": {
+			"firstSeen": "2026-12-02",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"applydata-berlin": {
+			"firstSeen": "2026-12-02",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"munich-typo3-user-group": {
+			"firstSeen": "2026-12-02",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
+		},
+		"women-in-big-data-nrw": {
+			"firstSeen": "2026-12-02",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-02"
 		}
 	}
 }

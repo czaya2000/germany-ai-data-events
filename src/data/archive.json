@@ -1479,6 +1479,28 @@
     "blurb_de": "Praxisorientierte Build Night in Berlin: Teilnehmende programmieren gemeinsam mit Claude eine echte Platine und verbinden sie mit einem drahtlosen Netzwerk."
   },
   {
+    "id": "dach-ai-data-analytics-insights-summit-2026-munich-2026",
+    "title": "DACH AI, Data Analytics & Insights Summit 2026",
+    "date": "2026-11-26",
+    "endDate": "2026-11-27",
+    "city": "Munich",
+    "venue": "Leonardo Hotel Munich City East, Carl-Wery-Straße 39, 81739 München",
+    "format": "Conference",
+    "topics": [
+      "Data governance",
+      "Agentic AI",
+      "Business intelligence"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/dach-ai-data-analytics-insights-summit-munich-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "Two-day B2B summit in Munich on data, analytics and AI, covering data governance, agentic AI, data products and business intelligence.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Two-day B2B summit in Munich on data, analytics and AI, covering data governance, agentic AI, data products and business intelligence.",
+    "blurb_de": "Zweitägiger B2B-Gipfel in München zu Daten, Analytics und KI, mit Themen wie Data Governance, agentischer KI, Datenprodukten und Business Intelligence."
+  },
+  {
     "id": "die-grune-couch-mediatech-meets-die-zukunft-der-content-crea-potsdam-2026",
     "title": "Die Grüne Couch. MediaTech meets... Die Zukunft der Content-Creation mit AI",
     "date": "2026-11-26",
@@ -1796,5 +1818,128 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Workshop for insurance leaders on anchoring AI in work and organisation beyond individual applications and pilot projects.",
     "blurb_de": "Workshop für Führungskräfte der Versicherungswirtschaft, wie KI über einzelne Anwendungen und Pilotprojekte hinaus in Arbeit und Organisation verankert werden kann."
+  },
+  {
+    "id": "about-ai-leadership-wie-fuhrung-in-einer-algorithmischen-wel-munich-2026",
+    "title": "About AI & Leadership — Wie Führung in einer algorithmischen Welt gelingt",
+    "date": "2026-11-27",
+    "city": "Munich",
+    "venue": "Steelcase Learning + Innovation Center, Brienner Str. 42",
+    "format": "Workshop",
+    "topics": [
+      "AI leadership",
+      "Human-agent teams",
+      "Company culture"
+    ],
+    "organiser": "Not listed",
+    "cost": "EUR 800",
+    "url": "https://aieventlist.ai/events/about-ai-leadership-muenchen-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "Full-day certified seminar on leading in an AI-supported organisation, covering leadership roles, human-agent teams and company culture.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Full-day certified seminar on leading in an AI-supported organisation, covering leadership roles, human-agent teams and company culture.",
+    "blurb_de": "Ganztägiges zertifiziertes Seminar zur Führung in einer KI-gestützten Organisation: Führungsrollen, Teams aus Menschen und Agenten sowie Unternehmenskultur."
+  },
+  {
+    "id": "agentic-hackathon-from-research-to-commerce-berlin-2026",
+    "title": "Agentic Hackathon: From Research to Commerce",
+    "date": "2026-11-27",
+    "time": "14:00–21:00",
+    "city": "Berlin",
+    "venue": "The Delta Campus, Berlin",
+    "format": "Workshop",
+    "topics": [
+      "AI agents",
+      "Hackathon"
+    ],
+    "organiser": "AI Agents Berlin",
+    "cost": "Not listed",
+    "url": "https://luma.com/research-to-commerce",
+    "source": "hackevents.net",
+    "blurb": "Seven-hour hackathon in Berlin where teams build an AI agent and show a working demo, with food and drinks provided.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Seven-hour hackathon in Berlin where teams build an AI agent and show a working demo, with food and drinks provided.",
+    "blurb_de": "Siebenstündiger Hackathon in Berlin, bei dem Teams einen KI-Agenten bauen und eine funktionierende Demo zeigen; Essen und Getränke sind inklusive."
+  },
+  {
+    "id": "certificate-course-on-responsible-ai-part-4-online-de-2026",
+    "title": "Certificate Course on Responsible AI - Part 4",
+    "date": "2026-11-27",
+    "city": "Online (DE)",
+    "format": "Workshop",
+    "topics": [
+      "Responsible AI",
+      "AI governance"
+    ],
+    "organiser": "Munich Center for Machine Learning",
+    "cost": "Not listed",
+    "url": "https://mcml.ai/events/2026-11-27-certificate-course-responsible-ai/",
+    "source": "mcml.ai",
+    "blurb": "Preliminary announcement of the 2026 Responsible AI certificate course, a joint online programme of the German national AI centres; details to follow.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Preliminary announcement of the 2026 Responsible AI certificate course, a joint online programme of the German national AI centres; details to follow.",
+    "blurb_de": "Vorankündigung des Zertifikatskurses 2026 zu Responsible AI, einem gemeinsamen Online-Programm der deutschen KI-Zentren; Details folgen."
+  },
+  {
+    "id": "ellis-sites-neurips-fest-2026-unit-jena-jena-2026",
+    "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Jena",
+    "date": "2026-11-27",
+    "city": "Jena",
+    "venue": "Friedrich Schiller University, Jena",
+    "format": "Networking",
+    "topics": [
+      "Machine learning",
+      "AI research"
+    ],
+    "organiser": "ELLIS Sites",
+    "cost": "Not listed",
+    "url": "https://ellis.eu/events/ellis-sites-neurips-2026-jena",
+    "source": "ellis",
+    "blurb": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at the ELLIS unit in Jena, one of several decentralised events around NeurIPS.",
+    "blurb_en": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at the ELLIS unit in Jena, one of several decentralised events around NeurIPS.",
+    "blurb_de": "Posterrunde des ELLIS Sites NeurIPS Fest 2026 an der ELLIS Unit Jena, eine von mehreren dezentralen Veranstaltungen rund um die NeurIPS-Konferenz.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "itcs-frankfurt-ai-stage-frankfurt-2026",
+    "title": "ITCS Frankfurt - AI Stage",
+    "date": "2026-11-27",
+    "time": "14:00–17:00",
+    "city": "Frankfurt",
+    "venue": "Frankfurt Messe, Frankfurt",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "AI trade fair"
+    ],
+    "organiser": "Artificial Intelligence Meetup Frankfurt",
+    "cost": "Free",
+    "url": "https://www.meetup.com/artificial-intelligence-meetup-frankfurt/events/316390062/",
+    "source": "Meetup",
+    "blurb": "AI stage at the ITCS event in Frankfurt, hosted by the Artificial Intelligence Meetup Frankfurt, with practical AI insights for all levels.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "AI stage at the ITCS event in Frankfurt, hosted by the Artificial Intelligence Meetup Frankfurt, with practical AI insights for all levels.",
+    "blurb_de": "KI-Bühne bei der ITCS in Frankfurt, ausgerichtet vom Artificial Intelligence Meetup Frankfurt, mit praxisnahen KI-Einblicken für alle Niveaus."
+  },
+  {
+    "id": "year-end-frankfurt-ai-safety-meetup-frankfurt-2026",
+    "title": "Year-End Frankfurt AI Safety Meetup",
+    "date": "2026-11-27",
+    "time": "18:00–20:00",
+    "city": "Frankfurt",
+    "venue": "Lilium-Restaurant, Leipziger Str. 4, 60487 Frankfurt am Main, Germany",
+    "format": "Meetup",
+    "topics": [
+      "AI safety",
+      "Community meetup"
+    ],
+    "organiser": "Frankfurt AI Safety",
+    "cost": "Free",
+    "url": "https://www.meetup.com/frankfurt-ai-safety/events/317473381/",
+    "source": "Meetup",
+    "blurb": "Year-end get-together of the Frankfurt AI Safety group to mark its first year, with drinks and food.",
+    "blurb_en": "Year-end get-together of the Frankfurt AI Safety group to mark its first year, with drinks and food.",
+    "blurb_de": "Jahresabschlusstreffen der Gruppe Frankfurt AI Safety zum ersten Jahr des Bestehens, mit Getränken und Essen.",
+    "firstSeen": "2026-11-27"
   }
 ]
