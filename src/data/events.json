@@ -1,131 +1,5 @@
 [
   {
-    "id": "ai-thon-2-0-cgi-ai-hackathon-dusseldorf-dusseldorf-2026",
-    "title": "AI-Thon 2.0 — CGI AI-Hackathon Düsseldorf",
-    "date": "2026-11-27",
-    "endDate": "2026-11-28",
-    "city": "Düsseldorf",
-    "format": "Workshop",
-    "topics": [
-      "AI hackathon",
-      "Applied AI"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://aieventlist.ai/events/ai-thon-cgi-duesseldorf-2026/",
-    "source": "aieventlist.ai",
-    "blurb": "Second AI hackathon by CGI Deutschland in Düsseldorf, where students and professionals build AI applications for real challenges.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Second AI hackathon by CGI Deutschland in Düsseldorf, where students and professionals build AI applications for real challenges.",
-    "blurb_de": "Zweiter KI-Hackathon von CGI Deutschland in Düsseldorf, bei dem Studierende und Berufstätige KI-Anwendungen für reale Herausforderungen entwickeln."
-  },
-  {
-    "id": "caces-2026-munich-2026",
-    "title": "CACES 2026",
-    "date": "2026-11-27",
-    "endDate": "2026-11-29",
-    "city": "Munich",
-    "venue": "Munich",
-    "format": "Conference",
-    "topics": [
-      "Conversational AI",
-      "Customer experience"
-    ],
-    "organiser": "conversationaltechsummit.com",
-    "cost": "Not listed",
-    "url": "https://conversationaltechsummit.com/#sdj-6a18176743c00763570edd08",
-    "source": "hackevents.net",
-    "blurb": "Fifth annual Conversational AI and Customer Experience Summit Germany, bringing together AI and CX leaders in Munich.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Fifth annual Conversational AI and Customer Experience Summit Germany, bringing together AI and CX leaders in Munich.",
-    "blurb_de": "Fünfter jährlicher Summit Germany zu Conversational AI und Customer Experience in München, mit KI- und CX-Verantwortlichen."
-  },
-  {
-    "id": "agents-dragons-once-upon-agentic-ai-guided-hands-on-workshop-munich-2026",
-    "title": "Agents & Dragons: Once Upon Agentic AI (guided hands-on workshop)",
-    "date": "2026-11-28",
-    "time": "10:00–13:00",
-    "city": "Munich",
-    "venue": "commercetools GmbH, Munich",
-    "format": "Workshop",
-    "topics": [
-      "Agentic AI",
-      "Multi-agent systems",
-      "Strands Agents"
-    ],
-    "organiser": "AI Agents Munich",
-    "cost": "Free",
-    "url": "https://www.meetup.com/ai-agents-munich/events/317468551/",
-    "source": "Meetup",
-    "blurb": "Hands-on workshop in Munich where attendees build their own AI Game Master using multi-agent architecture and Strands Agents.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Hands-on workshop in Munich where attendees build their own AI Game Master using multi-agent architecture and Strands Agents.",
-    "blurb_de": "Praxis-Workshop in München, in dem die Teilnehmenden mit einer Multi-Agenten-Architektur und Strands Agents einen eigenen KI-Spielleiter bauen."
-  },
-  {
-    "id": "the-scene-002-art-x-ai-hamburg-2026",
-    "title": "the scene 002 - art x AI",
-    "date": "2026-11-28",
-    "time": "18:00–22:00",
-    "city": "Hamburg",
-    "venue": "House of AI Hamburg, Hamburg",
-    "format": "Networking",
-    "topics": [
-      "Art and AI",
-      "Creative experiments"
-    ],
-    "organiser": "sameer",
-    "cost": "Not listed",
-    "url": "https://luma.com/t9cmyj7j",
-    "source": "hackevents.net",
-    "blurb": "Experimental evening in Hamburg where artists and AI builders form small groups to exchange ideas and build something together.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Experimental evening in Hamburg where artists and AI builders form small groups to exchange ideas and build something together.",
-    "blurb_de": "Experimenteller Abend in Hamburg, an dem Kunstschaffende und KI-Entwickelnde in kleinen Gruppen Ideen austauschen und gemeinsam etwas entwickeln."
-  },
-  {
-    "id": "ai-agents-in-action-brunch-build-at-extrablatt-bockenheimer--frankfurt-2026",
-    "title": "AI Agents in Action – Brunch & Build at Extrablatt, Bockenheimer Warte",
-    "date": "2026-11-29",
-    "time": "10:00–13:00",
-    "city": "Frankfurt",
-    "venue": "Cafe Extrablatt Frankfurt Bockenheim, Frankfurt",
-    "format": "Meetup",
-    "topics": [
-      "Applied AI",
-      "AI assistants"
-    ],
-    "organiser": "AI Agenten Frankfurt - Practical AI for Everyday Life",
-    "cost": "Free",
-    "url": "https://www.meetup.com/ai-agenten-frankfurt/events/316912365/",
-    "source": "Meetup",
-    "blurb": "A breakfast meetup in Frankfurt showing free AI helper tools for everyday tasks such as travel planning, emails and recipes, with no technical background needed.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A breakfast meetup in Frankfurt showing free AI helper tools for everyday tasks such as travel planning, emails and recipes, with no technical background needed.",
-    "blurb_de": "Frühstückstreffen in Frankfurt mit kostenlosen KI-Helfern für Alltagsaufgaben wie Reiseplanung, E-Mails und Rezepte; technisches Vorwissen ist nicht nötig."
-  },
-  {
-    "id": "physical-ai-robotics-and-deep-tech-walk-talk-munich-2026",
-    "title": "Physical AI, Robotics and Deep Tech Walk & Talk",
-    "date": "2026-11-29",
-    "time": "14:00–16:00",
-    "city": "Munich",
-    "venue": "Marienplatz, Munich",
-    "format": "Networking",
-    "topics": [
-      "Physical AI",
-      "Robotics"
-    ],
-    "organiser": "mAIkers AI Community",
-    "cost": "Free",
-    "url": "https://www.meetup.com/maikers-ai-community/events/317398362/",
-    "source": "Meetup",
-    "blurb": "A walking networking event in central Munich on robotics, physical AI and deep tech for founders, domain experts and investors.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A walking networking event in central Munich on robotics, physical AI and deep tech for founders, domain experts and investors.",
-    "blurb_de": "Walking-Networking in der Münchner Innenstadt zu Robotik, Physical AI und Deep Tech für Gründende, Fachleute und Investierende."
-  },
-  {
     "id": "agi-strategy-self-study-week-berlin-2026",
     "title": "AGI Strategy Self-Study Week",
     "date": "2026-11-30",
@@ -1251,6 +1125,27 @@
     "blurb_de": "Zweitägiger Gipfel in Frankfurt zu KI und Daten in Banken und Versicherungen, mit KI-fähigen Datenplattformen, GenAI im Produktiveinsatz und KI-Governance."
   },
   {
+    "id": "december-open-source-meetup-zam-erlangen-2026",
+    "title": "December Open Source Meetup @ZAM",
+    "date": "2026-12-03",
+    "time": "18:00–21:00",
+    "city": "Erlangen",
+    "venue": "ZAM – Zentrum für Austausch und Machen, ZAM – Zentrum für Austausch und Machen, Hauptstraße 65-67, 91054",
+    "format": "Meetup",
+    "topics": [
+      "Open source",
+      "AI"
+    ],
+    "organiser": "Open Source Contributors Erlangen @ZAM",
+    "cost": "Free",
+    "url": "https://www.meetup.com/zam-open-source-contributors/events/317656537/",
+    "source": "Meetup",
+    "blurb": "Open source meetup in Erlangen with a talk on how AI is changing the rules of free software.",
+    "blurb_en": "Open source meetup in Erlangen with a talk on how AI is changing the rules of free software.",
+    "blurb_de": "Open-Source-Treffen in Erlangen mit einem Vortrag darüber, wie KI die Regeln freier Software verändert.",
+    "firstSeen": "2026-12-03"
+  },
+  {
     "id": "die-zukunft-des-transfers-karlsruhe-2026",
     "title": "Die Zukunft des Transfers",
     "date": "2026-12-03",
@@ -1500,6 +1395,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Fifteen AI ventures pitch for three minutes each to one jury, and three of them win a three-month residency at The Delta in Berlin.",
     "blurb_de": "Fünfzehn KI-Projekte präsentieren sich vor einer Jury jeweils drei Minuten lang; drei davon gewinnen einen dreimonatigen Aufenthalt im The Delta in Berlin."
+  },
+  {
+    "id": "the-town-hall-experience-berlin-2026",
+    "title": "The Town Hall Experience",
+    "date": "2026-12-03",
+    "time": "14:30–16:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Networking",
+    "topics": [
+      "AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/the-townhall-experience",
+    "source": "hackevents.net",
+    "blurb": "Off-the-record open conversation in Berlin about how AI makes people feel, with no panel and no slides.",
+    "blurb_en": "Off-the-record open conversation in Berlin about how AI makes people feel, with no panel and no slides.",
+    "blurb_de": "Offene Gesprächsrunde in Berlin, ohne Panel und ohne Folien, über das Gefühl, das KI bei uns auslöst.",
+    "firstSeen": "2026-12-03"
   },
   {
     "id": "webinar-uberblick-beim-dickicht-an-juristischen-vorgaben-munich-2026",
@@ -1874,6 +1790,26 @@
     "blurb_de": "Ein Abend in Hamburg für Kreative: Musik-, Stimm- und Klangwerkzeuge von ElevenLabs werden in Showcases vorgestellt, danach entstehen in kleinen Gruppen eigene Arbeiten."
   },
   {
+    "id": "scads-ai-meetup-leipzig-agentic-ai-tech-deep-dive-from-multi-leipzig-2026",
+    "title": "ScaDS.AI Meetup Leipzig — Agentic AI Tech Deep Dive: From Multi-Agent Systems to Optimized Inference",
+    "date": "2026-12-07",
+    "city": "Leipzig",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "Multi-agent systems",
+      "LLM inference"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/scads-ai-meetup-leipzig-2026-12-07/",
+    "source": "aieventlist.ai",
+    "blurb": "Year-end ScaDS.AI meetup in Leipzig with a tech deep dive into a locally run multi-agent system, plus talks on voice AI and inference performance.",
+    "blurb_en": "Year-end ScaDS.AI meetup in Leipzig with a tech deep dive into a locally run multi-agent system, plus talks on voice AI and inference performance.",
+    "blurb_de": "Jahresabschluss-Meetup von ScaDS.AI in Leipzig mit einem Tech-Deep-Dive zu einem lokal laufenden Multi-Agenten-System sowie Vorträgen zu Voice AI und Inferenz-Performance.",
+    "firstSeen": "2026-12-03"
+  },
+  {
     "id": "workshop-wissensmanagement-mit-generativer-ki-warendorf-2026-2026-12-08",
     "title": "// Workshop „Wissensmanagement mit generativer KI“",
     "date": "2026-12-08",
@@ -2163,6 +2099,28 @@
     "blurb_en": "Lecture on privacy-enhancing technologies and whether they can resolve the tension between using sensitive data and data protection.",
     "blurb_de": "Vortrag über Privacy Enhancing Technologies und die Frage, ob sie den Konflikt zwischen Datennutzung und Datenschutz lösen können.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "how-i-run-a-company-of-two-with-claude-munich-2026",
+    "title": "How I run a company of two with Claude",
+    "date": "2026-12-09",
+    "time": "16:00–17:00",
+    "city": "Munich",
+    "venue": "Am Tucherpark, München-Schwabing-Freimann",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Claude",
+      "Small business"
+    ],
+    "organiser": "Claude Community Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/claude-xyn4",
+    "source": "Luma",
+    "blurb": "Hosted by Matt Roberts: how he runs a company of two with Claude, organised by Claude Community Events.",
+    "blurb_en": "Hosted by Matt Roberts: how he runs a company of two with Claude, organised by Claude Community Events.",
+    "blurb_de": "Veranstaltung von Claude Community Events, moderiert von Matt Roberts, zum Betrieb eines Zwei-Personen-Unternehmens mit Claude.",
+    "firstSeen": "2026-12-03"
   },
   {
     "id": "kunstliche-intelligenz-in-der-medizintechnik-wie-geht-das-re-online-de-2026",
@@ -3124,6 +3082,27 @@
     "firstSeen": "2026-11-26"
   },
   {
+    "id": "why-your-dark-factory-will-fail-coding-is-dead-or-is-it-munich-2026",
+    "title": "Why Your Dark Factory (Will) Fail & Coding is dead. Or is it?",
+    "date": "2026-12-16",
+    "time": "18:00–21:00",
+    "city": "Munich",
+    "venue": "SQUER Munich, August-Everding-Straße 25, 81671 München, Germany",
+    "format": "Meetup",
+    "topics": [
+      "AI in software engineering",
+      "Software engineering"
+    ],
+    "organiser": "Microservices Meetup Munich",
+    "cost": "Free",
+    "url": "https://www.meetup.com/microservices-meetup-munich/events/317643887/",
+    "source": "Meetup",
+    "blurb": "Microservices meetup in Munich with two talks on how AI is changing software engineering, followed by drinks and networking.",
+    "blurb_en": "Microservices meetup in Munich with two talks on how AI is changing software engineering, followed by drinks and networking.",
+    "blurb_de": "Microservices-Meetup in München mit zwei Vorträgen darüber, wie KI die Softwareentwicklung verändert, danach Getränke und Austausch.",
+    "firstSeen": "2026-12-03"
+  },
+  {
     "id": "12-save-the-date-leipzig-2026",
     "title": "#12 - Save the Date",
     "date": "2026-12-17",
@@ -3310,6 +3289,26 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A Hamburg meetup for advanced AI practitioners covering new AI tools, models and workflows, with feedback on real engineering projects.",
     "blurb_de": "Ein Hamburger Meetup für fortgeschrittene KI-Praktikerinnen und -Praktiker zu neuen KI-Werkzeugen, Modellen und Workflows, mit Feedback zu echten Engineering-Projekten."
+  },
+  {
+    "id": "agentic-talks-before-christmas-munich-2026",
+    "title": "Agentic talks before Christmas",
+    "date": "2026-12-19",
+    "time": "10:00–12:00",
+    "city": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Community"
+    ],
+    "organiser": "AI Agents Munich",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-agents-munich/events/317669629/",
+    "source": "Meetup",
+    "blurb": "Relaxed Christmas meetup of AI Agents Munich with a few talks, a look back at the year and networking.",
+    "blurb_en": "Relaxed Christmas meetup of AI Agents Munich with a few talks, a look back at the year and networking.",
+    "blurb_de": "Entspanntes Weihnachtstreffen von AI Agents Munich mit einigen Vorträgen, einem Jahresrückblick und Networking.",
+    "firstSeen": "2026-12-03"
   },
   {
     "id": "ki-2026-zwischen-hype-und-realitat-was-erwartet-uns-2027-halle-2026",
@@ -3806,6 +3805,28 @@
     "blurb_de": "Feierabend-Techabend in Nürnberg für Entwickler und KI-Begeisterte mit einem tiefen Einblick in KI, Code und Community."
   },
   {
+    "id": "appliedai-developers-meetup-7-9-ai-agent-security-guardrails-munich-2027",
+    "title": "appliedAI Developers Meetup #7/9: AI Agent Security: Guardrails and Attack Surfaces",
+    "date": "2027-01-28",
+    "time": "18:30–21:30",
+    "city": "Munich",
+    "venue": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI agent security",
+      "Guardrails",
+      "MLOps"
+    ],
+    "organiser": "Kat Jakubowska",
+    "cost": "Not listed",
+    "url": "https://luma.com/4wmhuyw7",
+    "source": "hackevents.net",
+    "blurb": "Developers meetup in Munich on AI agent security, with talks on guardrails for coding agents and attack surfaces.",
+    "blurb_en": "Developers meetup in Munich on AI agent security, with talks on guardrails for coding agents and attack surfaces.",
+    "blurb_de": "Entwicklertreffen in München zur Sicherheit von KI-Agenten, mit Vorträgen zu Guardrails für Coding-Agenten und Angriffsflächen.",
+    "firstSeen": "2026-12-03"
+  },
+  {
     "id": "ki-summit-stuttgart-wandel-durch-agentic-development-stuttgart-2027",
     "title": "KI Summit Stuttgart — Wandel durch Agentic Development",
     "date": "2027-01-28",
@@ -3991,6 +4012,26 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A two-day workshop in Leipzig where teams work out how to use AI in line with the EU AI Act, supported by experts in AI, regulation and law.",
     "blurb_de": "Zweitägiger Workshop in Leipzig, in dem Teams erarbeiten, wie sich KI im Einklang mit dem EU AI Act einsetzen lässt, unterstützt von Fachleuten für KI, Regulierung und Recht."
+  },
+  {
+    "id": "grundungsschmiede-kreis-warendorf-online-part-2-finanzierung-online-de-2027",
+    "title": "// Gründungsschmiede Kreis Warendorf – Online | PART 2: Finanzierung von Gründungsvorhaben",
+    "date": "2027-02-03",
+    "time": "16:30–18:00",
+    "city": "Online (DE)",
+    "format": "Webinar",
+    "topics": [
+      "Startup financing",
+      "Founding"
+    ],
+    "organiser": "gfw-waf.de",
+    "cost": "Not listed",
+    "url": "https://gfw-waf.de/veranstaltungen/gruendungsschmiede-kreis-warendorf-online-part-2-finanzierung-von-gruendungsvorhaben-3/",
+    "source": "GFW Warendorf",
+    "blurb": "Online seminar on financing options for founding projects and company succession, including funding for growth-oriented start-ups.",
+    "blurb_en": "Online seminar on financing options for founding projects and company succession, including funding for growth-oriented start-ups.",
+    "blurb_de": "Online-Seminar zu Finanzierungsmöglichkeiten für Gründungsvorhaben und Unternehmensnachfolge, auch für wachstumsorientierte Startups.",
+    "firstSeen": "2026-12-03"
   },
   {
     "id": "future-of-ai-dinner-hamburg-nach-davos-hamburg-2027",
@@ -4569,6 +4610,26 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "After-work community evening in Nuremberg on AI, code and technology for developers and AI enthusiasts.",
     "blurb_de": "Feierabend-Community-Abend in Nürnberg zu KI, Code und Technologie für Entwickler und KI-Begeisterte."
+  },
+  {
+    "id": "data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarb-berlin-2027",
+    "title": "Data to Value: Wie wird aus Daten echter Mehrwert? | Datenverarbeitung in...",
+    "date": "2027-03-15",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Conference",
+    "topics": [
+      "Data value",
+      "Data processing"
+    ],
+    "organiser": "bayern-innovativ.de",
+    "cost": "Not listed",
+    "url": "https://www.bayern-innovativ.de/veranstaltungen#evt-datatovaluewiewirdausdatenechtermehrwert-2027-03-15",
+    "source": "hackevents.net",
+    "blurb": "Event on turning data into real added value through data processing, listed for Berlin.",
+    "blurb_en": "Event on turning data into real added value through data processing, listed for Berlin.",
+    "blurb_de": "Veranstaltung dazu, wie Datenverarbeitung aus Daten echten Mehrwert macht; gelistet für Berlin.",
+    "firstSeen": "2026-12-03"
   },
   {
     "id": "enterprise-ai-europe-2027-munich-2027",

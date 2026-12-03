@@ -1862,6 +1862,47 @@
     "blurb_de": "Siebenstündiger Hackathon in Berlin, bei dem Teams einen KI-Agenten bauen und eine funktionierende Demo zeigen; Essen und Getränke sind inklusive."
   },
   {
+    "id": "ai-thon-2-0-cgi-ai-hackathon-dusseldorf-dusseldorf-2026",
+    "title": "AI-Thon 2.0 — CGI AI-Hackathon Düsseldorf",
+    "date": "2026-11-27",
+    "endDate": "2026-11-28",
+    "city": "Düsseldorf",
+    "format": "Workshop",
+    "topics": [
+      "AI hackathon",
+      "Applied AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/ai-thon-cgi-duesseldorf-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "Second AI hackathon by CGI Deutschland in Düsseldorf, where students and professionals build AI applications for real challenges.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Second AI hackathon by CGI Deutschland in Düsseldorf, where students and professionals build AI applications for real challenges.",
+    "blurb_de": "Zweiter KI-Hackathon von CGI Deutschland in Düsseldorf, bei dem Studierende und Berufstätige KI-Anwendungen für reale Herausforderungen entwickeln."
+  },
+  {
+    "id": "caces-2026-munich-2026",
+    "title": "CACES 2026",
+    "date": "2026-11-27",
+    "endDate": "2026-11-29",
+    "city": "Munich",
+    "venue": "Munich",
+    "format": "Conference",
+    "topics": [
+      "Conversational AI",
+      "Customer experience"
+    ],
+    "organiser": "conversationaltechsummit.com",
+    "cost": "Not listed",
+    "url": "https://conversationaltechsummit.com/#sdj-6a18176743c00763570edd08",
+    "source": "hackevents.net",
+    "blurb": "Fifth annual Conversational AI and Customer Experience Summit Germany, bringing together AI and CX leaders in Munich.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Fifth annual Conversational AI and Customer Experience Summit Germany, bringing together AI and CX leaders in Munich.",
+    "blurb_de": "Fünfter jährlicher Summit Germany zu Conversational AI und Customer Experience in München, mit KI- und CX-Verantwortlichen."
+  },
+  {
     "id": "certificate-course-on-responsible-ai-part-4-online-de-2026",
     "title": "Certificate Course on Responsible AI - Part 4",
     "date": "2026-11-27",
@@ -1941,5 +1982,90 @@
     "blurb_en": "Year-end get-together of the Frankfurt AI Safety group to mark its first year, with drinks and food.",
     "blurb_de": "Jahresabschlusstreffen der Gruppe Frankfurt AI Safety zum ersten Jahr des Bestehens, mit Getränken und Essen.",
     "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "agents-dragons-once-upon-agentic-ai-guided-hands-on-workshop-munich-2026",
+    "title": "Agents & Dragons: Once Upon Agentic AI (guided hands-on workshop)",
+    "date": "2026-11-28",
+    "time": "10:00–13:00",
+    "city": "Munich",
+    "venue": "commercetools GmbH, Munich",
+    "format": "Workshop",
+    "topics": [
+      "Agentic AI",
+      "Multi-agent systems",
+      "Strands Agents"
+    ],
+    "organiser": "AI Agents Munich",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-agents-munich/events/317468551/",
+    "source": "Meetup",
+    "blurb": "Hands-on workshop in Munich where attendees build their own AI Game Master using multi-agent architecture and Strands Agents.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Hands-on workshop in Munich where attendees build their own AI Game Master using multi-agent architecture and Strands Agents.",
+    "blurb_de": "Praxis-Workshop in München, in dem die Teilnehmenden mit einer Multi-Agenten-Architektur und Strands Agents einen eigenen KI-Spielleiter bauen."
+  },
+  {
+    "id": "the-scene-002-art-x-ai-hamburg-2026",
+    "title": "the scene 002 - art x AI",
+    "date": "2026-11-28",
+    "time": "18:00–22:00",
+    "city": "Hamburg",
+    "venue": "House of AI Hamburg, Hamburg",
+    "format": "Networking",
+    "topics": [
+      "Art and AI",
+      "Creative experiments"
+    ],
+    "organiser": "sameer",
+    "cost": "Not listed",
+    "url": "https://luma.com/t9cmyj7j",
+    "source": "hackevents.net",
+    "blurb": "Experimental evening in Hamburg where artists and AI builders form small groups to exchange ideas and build something together.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Experimental evening in Hamburg where artists and AI builders form small groups to exchange ideas and build something together.",
+    "blurb_de": "Experimenteller Abend in Hamburg, an dem Kunstschaffende und KI-Entwickelnde in kleinen Gruppen Ideen austauschen und gemeinsam etwas entwickeln."
+  },
+  {
+    "id": "ai-agents-in-action-brunch-build-at-extrablatt-bockenheimer--frankfurt-2026",
+    "title": "AI Agents in Action – Brunch & Build at Extrablatt, Bockenheimer Warte",
+    "date": "2026-11-29",
+    "time": "10:00–13:00",
+    "city": "Frankfurt",
+    "venue": "Cafe Extrablatt Frankfurt Bockenheim, Frankfurt",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "AI assistants"
+    ],
+    "organiser": "AI Agenten Frankfurt - Practical AI for Everyday Life",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-agenten-frankfurt/events/316912365/",
+    "source": "Meetup",
+    "blurb": "A breakfast meetup in Frankfurt showing free AI helper tools for everyday tasks such as travel planning, emails and recipes, with no technical background needed.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A breakfast meetup in Frankfurt showing free AI helper tools for everyday tasks such as travel planning, emails and recipes, with no technical background needed.",
+    "blurb_de": "Frühstückstreffen in Frankfurt mit kostenlosen KI-Helfern für Alltagsaufgaben wie Reiseplanung, E-Mails und Rezepte; technisches Vorwissen ist nicht nötig."
+  },
+  {
+    "id": "physical-ai-robotics-and-deep-tech-walk-talk-munich-2026",
+    "title": "Physical AI, Robotics and Deep Tech Walk & Talk",
+    "date": "2026-11-29",
+    "time": "14:00–16:00",
+    "city": "Munich",
+    "venue": "Marienplatz, Munich",
+    "format": "Networking",
+    "topics": [
+      "Physical AI",
+      "Robotics"
+    ],
+    "organiser": "mAIkers AI Community",
+    "cost": "Free",
+    "url": "https://www.meetup.com/maikers-ai-community/events/317398362/",
+    "source": "Meetup",
+    "blurb": "A walking networking event in central Munich on robotics, physical AI and deep tech for founders, domain experts and investors.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A walking networking event in central Munich on robotics, physical AI and deep tech for founders, domain experts and investors.",
+    "blurb_de": "Walking-Networking in der Münchner Innenstadt zu Robotik, Physical AI und Deep Tech für Gründende, Fachleute und Investierende."
   }
 ]

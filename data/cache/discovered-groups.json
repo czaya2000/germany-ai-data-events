@@ -1420,6 +1420,146 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-02"
+		},
+		"zam-open-source-contributors": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"java-user-group-munchen-jugm": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"codeforcologne": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"rust-munich": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"extreme-tuesday-club-berlin-xtc-berlin": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"berlin-ethereum-meetup": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"wordpress-meetup-bonn-wpbn": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"producttank-heidelberg": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"gamedevtreff-rhein-main": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"ftug-frankfurt-typo3-user-group": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"nextreality": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"frankfurter-it-freelancer-runde": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"microservices-meetup-munich": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"agile-wednesday-hannover": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"orclapex-oracle-apex-braunschweig": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"kotlin-munich": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"berlin-lean-coffee": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"agile-learning-lab-berlin": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"gamedev-xr-meetup-thuringen": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
+		},
+		"rust-modern-systems-programming-in-leipzig": {
+			"firstSeen": "2026-12-03",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-03"
 		}
 	}
 }

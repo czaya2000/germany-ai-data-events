@@ -298,24 +298,6 @@
 			]
 		},
 		{
-			"kept": "AI Nights | INSPIRE #08 - Spring!",
-			"merged": "AI Nights Nürnberg | INSPIRE #08 – Spring!",
-			"date": "2027-03-11",
-			"sources": [
-				"meetup:ai-nights-nurnberg",
-				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "Robotics Symposium 2026",
-			"merged": "Robotics Symposium 2026: From Bench to Bedside",
-			"date": "2026-12-02",
-			"sources": [
-				"hackevents-ai",
-				"brainberg"
-			]
-		},
-		{
 			"kept": "AI Nights | INSPIRE #07 - Relaunch!",
 			"merged": "AI Nights Nürnberg | INSPIRE #07 – Relaunch!",
 			"date": "2027-01-28",
