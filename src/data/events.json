@@ -22,67 +22,6 @@
     "blurb_de": "Fünftägige Selbstlerngruppe in Berlin, die den AGI-Strategie-Kurs von BlueDot Impact durcharbeitet, jeden Tag eine Einheit."
   },
   {
-    "id": "ai-monday-x-planetarium-berlin-2026",
-    "title": "AI Monday x Planetarium",
-    "date": "2026-11-30",
-    "time": "19:30–21:30",
-    "city": "Berlin",
-    "venue": "Zeiss-Großplanetarium, Prenzlauer Allee 80, 10405 Berlin",
-    "format": "Meetup",
-    "topics": [
-      "AI"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.de/e/ai-monday-x-planetarium-tickets-2003969207846",
-    "source": "Brainberg",
-    "blurb": "An AI Monday Berlin meetup held at the Zeiss-Großplanetarium.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "An AI Monday Berlin meetup held at the Zeiss-Großplanetarium.",
-    "blurb_de": "AI-Monday-Berlin-Treffen im Zeiss-Großplanetarium."
-  },
-  {
-    "id": "aws-wug-berlin-event-beyond-the-prompt-building-deploying-go-berlin-2026",
-    "title": "AWS WUG Berlin Event - Beyond the Prompt: Building, Deploying & Governing AI",
-    "date": "2026-11-30",
-    "time": "18:00–21:00",
-    "city": "Berlin",
-    "venue": "AWS Builder Loft Berlin, Dircksenstraße 3, 10179 Berlin, Germany",
-    "format": "Meetup",
-    "topics": [
-      "AI deployment",
-      "AI governance"
-    ],
-    "organiser": "AWS Women's User Group Berlin",
-    "cost": "Free",
-    "url": "https://www.meetup.com/berlin-amazon-web-services-meetup-group/events/317310661/",
-    "source": "Meetup",
-    "blurb": "An AWS Women's User Group Berlin session at the AWS Builder Loft on building, deploying and governing AI applications.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "An AWS Women's User Group Berlin session at the AWS Builder Loft on building, deploying and governing AI applications.",
-    "blurb_de": "Session der AWS Women's User Group Berlin im AWS Builder Loft zum Aufbau, Deployment und zur Governance von KI-Anwendungen."
-  },
-  {
-    "id": "berlin-health-ai-night-sovereign-ai-for-health-data-berlin-2026",
-    "title": "Berlin Health AI Night: Sovereign AI for Health Data",
-    "date": "2026-11-30",
-    "time": "17:00–20:00",
-    "city": "Berlin",
-    "format": "Meetup",
-    "topics": [
-      "Health AI",
-      "Sovereign AI"
-    ],
-    "organiser": "Berlin Health AI Night",
-    "cost": "Not listed",
-    "url": "https://luma.com/wwjlcdft",
-    "source": "Luma",
-    "blurb": "A Berlin health AI evening, hosted by Punktum, on sovereign AI for health data.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A Berlin health AI evening, hosted by Punktum, on sovereign AI for health data.",
-    "blurb_de": "KI-Abend in Berlin, veranstaltet von Punktum, zu souveräner KI für Gesundheitsdaten."
-  },
-  {
     "id": "datamonster-camp-2026-konigstein-im-taunus-2026",
     "title": "Datamonster Camp 2026",
     "date": "2026-11-30",
@@ -123,127 +62,6 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A DevOps conference in Munich, Germany, with an online component.",
     "blurb_de": "DevOps-Konferenz in München mit einem Online-Teil."
-  },
-  {
-    "id": "ellis-sites-neurips-fest-2026-berlin-2026",
-    "title": "Ellis Sites NeurIPS Fest 2026",
-    "date": "2026-11-30",
-    "time": "12:00–13:30",
-    "city": "Berlin",
-    "venue": "BIFOLD, Franklinstr. 28-29, 10587 Berlin, Floor 7, Open Space",
-    "format": "Networking",
-    "topics": [
-      "Machine learning",
-      "AI research"
-    ],
-    "organiser": "ELLIS Unit Berlin at BIFOLD",
-    "cost": "Not listed",
-    "url": "https://www.bifold.berlin/news-events/events/view/event-details/ellis-sites-neurips-fest-2026",
-    "source": "bifold",
-    "blurb": "Poster session and lunch by the ELLIS Unit Berlin at BIFOLD for the Berlin machine learning and AI research community.",
-    "blurb_en": "Poster session and lunch by the ELLIS Unit Berlin at BIFOLD for the Berlin machine learning and AI research community.",
-    "blurb_de": "Posterrunde und Mittagessen der ELLIS Unit Berlin bei BIFOLD für die Berliner Forschungsszene zu maschinellem Lernen und KI.",
-    "firstSeen": "2026-11-24"
-  },
-  {
-    "id": "ellis-sites-neurips-fest-2026-unit-franconia-wurzburg-2026",
-    "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Franconia",
-    "date": "2026-11-30",
-    "city": "Würzburg",
-    "venue": "Computer Vision Lab, CAIDAS, JMU Würzburg",
-    "format": "Networking",
-    "topics": [
-      "Computer vision",
-      "AI research"
-    ],
-    "organiser": "ELLIS Sites",
-    "cost": "Not listed",
-    "url": "https://ellis.eu/events/ellis-sites-neurips-2026-franconia",
-    "source": "ellis",
-    "blurb": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at the ELLIS unit Franconia in Würzburg, one of several decentralised events around NeurIPS.",
-    "blurb_en": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at the ELLIS unit Franconia in Würzburg, one of several decentralised events around NeurIPS.",
-    "blurb_de": "Posterrunde des ELLIS Sites NeurIPS Fest 2026 an der ELLIS Unit Franconia in Würzburg, eine von mehreren dezentralen Veranstaltungen rund um die NeurIPS-Konferenz.",
-    "firstSeen": "2026-11-24"
-  },
-  {
-    "id": "hamburg-claude-code-build-day-hamburg-2026",
-    "title": "Hamburg | Claude Code Build Day",
-    "date": "2026-11-30",
-    "time": "18:00–22:00",
-    "city": "Hamburg",
-    "venue": "Hongkongstraße 2, Hamburg",
-    "format": "Workshop",
-    "topics": [
-      "Claude Code",
-      "AI coding tools"
-    ],
-    "organiser": "Claude Community Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/claude-dhp9",
-    "source": "Luma",
-    "blurb": "A mini hackathon in Hamburg where attendees team up, build with Fable 5.2 on their laptops and pitch their results at the end.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A mini hackathon in Hamburg where attendees team up, build with Fable 5.2 on their laptops and pitch their results at the end.",
-    "blurb_de": "Mini-Hackathon in Hamburg: Teilnehmende bilden Teams, bauen mit Fable 5.2 auf ihren Laptops und präsentieren zum Schluss ihre Ergebnisse."
-  },
-  {
-    "id": "ki-ringvorlesung-nurnberg-04-ethik-bias-und-recht-ki-regulie-nuremberg-2026",
-    "title": "KI-Ringvorlesung Nürnberg #04 — Ethik, Bias und Recht — KI regulieren?",
-    "date": "2026-11-30",
-    "city": "Nuremberg",
-    "format": "Meetup",
-    "topics": [
-      "AI ethics",
-      "AI regulation"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://aieventlist.ai/events/ki-ringvorlesung-nuernberg-04-2026/",
-    "source": "aieventlist.ai",
-    "blurb": "Fourth evening of a public lecture series in Nuremberg on AI ethics, bias and regulation, followed by questions and a get-together.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Fourth evening of a public lecture series in Nuremberg on AI ethics, bias and regulation, followed by questions and a get-together.",
-    "blurb_de": "Vierter Abend der öffentlichen Vortragsreihe in Nürnberg zu KI-Ethik, Bias und Recht – KI regulieren?, mit anschließenden Fragen und einem Get-together."
-  },
-  {
-    "id": "online-machine-learning-school-online-de-2026",
-    "title": "Online Machine Learning School",
-    "date": "2026-11-30",
-    "city": "Online (DE)",
-    "format": "Workshop",
-    "topics": [
-      "Machine learning",
-      "Precision medicine"
-    ],
-    "organiser": "Munich Center for Machine Learning",
-    "cost": "Not listed",
-    "url": "https://mcml.ai/events/2026-11-30-online-ml-school/",
-    "source": "mcml.ai",
-    "blurb": "An online machine learning school on precision medicine, organised by LMU and collaborators.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "An online machine learning school on precision medicine, organised by LMU and collaborators.",
-    "blurb_de": "Online-Schule für maschinelles Lernen zur Präzisionsmedizin, organisiert von der LMU und Partnern."
-  },
-  {
-    "id": "palatina-cyberforum-startup-pitch-night-kunstliche-intellige-heidelberg-2026",
-    "title": "PALATINA & CyberForum Startup-Pitch-Night: „Künstliche Intelligenz & Software”",
-    "date": "2026-11-30",
-    "time": "19:00–21:00",
-    "city": "Heidelberg",
-    "venue": "TinkerTank Landfried, Heidelberg",
-    "format": "Meetup",
-    "topics": [
-      "AI startups",
-      "Startup pitches"
-    ],
-    "organiser": "PALATINA Business Angels und CyberForum",
-    "cost": "Not listed",
-    "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/palatina-cyberforum-startup-pitch-night-kuenstliche-intelligenz-software",
-    "source": "hackevents.net",
-    "blurb": "A startup pitch night in Heidelberg on artificial intelligence and software, run with PALATINA Business Angels and CyberForum.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A startup pitch night in Heidelberg on artificial intelligence and software, run with PALATINA Business Angels and CyberForum.",
-    "blurb_de": "Startup-Pitch-Abend in Heidelberg zu künstlicher Intelligenz und Software, veranstaltet mit PALATINA Business Angels und CyberForum."
   },
   {
     "id": "agentic-ai-treffen-im-dezember-frankfurt-2026",
@@ -2019,6 +1837,49 @@
     "blurb_de": "Ein besonderer Unconference-Abend bei Merantix in Berlin, offen für Ingenieurinnen und Ingenieure, ML-Praktikerinnen und -Praktiker, Gründende sowie Menschen aus Produkt und GTM, die KI mitgestalten."
   },
   {
+    "id": "xtc-berlin-integrating-agents-into-agile-swe-collaboration-berlin-2026",
+    "title": "XTC Berlin: Integrating Agents Into Agile SWE Collaboration",
+    "date": "2026-12-08",
+    "time": "19:00–21:00",
+    "city": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Software engineering",
+      "Team collaboration"
+    ],
+    "organiser": "eXtreme Tuesday Club Berlin",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/extreme-tuesday-club-berlin-xtc-berlin/events/316455019/",
+    "source": "Meetup",
+    "blurb": "A group discussion on how teams and organisations can use AI agents collaboratively rather than only individually, and how to put this into practice.",
+    "blurb_en": "A group discussion on how teams and organisations can use AI agents collaboratively rather than only individually, and how to put this into practice.",
+    "blurb_de": "Gruppengespräch darüber, wie Teams und Organisationen KI-Agenten gemeinsam einsetzen können, statt sie nur einzeln zu nutzen, und wie sich das praktisch umsetzen lässt.",
+    "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "ai-breakfast-ask-us-anything-edition-navigating-the-idea-maz-berlin-2026",
+    "title": "AI Breakfast – Ask us Anything Edition: Navigating the Idea Maze: Validation, Design Partners & Early GTM",
+    "date": "2026-12-09",
+    "time": "09:00–11:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "Startups",
+      "Go-to-market",
+      "AI"
+    ],
+    "organiser": "Merantix Capital",
+    "cost": "Not listed",
+    "url": "https://luma.com/dpfp5641",
+    "source": "hackevents.net",
+    "blurb": "An ask-us-anything AI breakfast by Merantix Capital on validating ideas, finding design partners and early go-to-market.",
+    "blurb_en": "An ask-us-anything AI breakfast by Merantix Capital on validating ideas, finding design partners and early go-to-market.",
+    "blurb_de": "Ask-us-anything-Frühstück zu AI von Merantix Capital über Ideenvalidierung, Design-Partner und frühes Go-to-Market.",
+    "firstSeen": "2026-12-04"
+  },
+  {
     "id": "bba-ki-konferenz-2026-berlin-2026",
     "title": "BBA KI-Konferenz 2026",
     "date": "2026-12-09",
@@ -3574,6 +3435,28 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A two-day hackathon in Hamburg where interdisciplinary teams build AI agents for logistics and trade, organised by cargonerds at the Digital Hub Logistics & Commerce.",
     "blurb_de": "Zweitägiger Hackathon in Hamburg, bei dem interdisziplinäre Teams KI-Agenten für Logistik und Handel entwickeln; veranstaltet von cargonerds im Digital Hub Logistics & Commerce."
+  },
+  {
+    "id": "ai-for-non-techies-let-s-go-vibe-coding-deine-eigene-app-mit-berlin-2027",
+    "title": "AI for Non-Techies · Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT",
+    "date": "2027-01-20",
+    "time": "18:00–20:30",
+    "city": "Berlin",
+    "venue": "Victoriahof, Berlin",
+    "format": "Workshop",
+    "topics": [
+      "Vibe coding",
+      "Generative AI",
+      "No-code"
+    ],
+    "organiser": "Teclead Ventures - AI Community",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-for-non-techies/events/317671553/",
+    "source": "Meetup",
+    "blurb": "A hands-on session for non-programmers on building your own app with Claude or ChatGPT by describing the idea in plain language.",
+    "blurb_en": "A hands-on session for non-programmers on building your own app with Claude or ChatGPT by describing the idea in plain language.",
+    "blurb_de": "Praxisnahe Veranstaltung für Einsteiger ohne Programmierkenntnisse: eine eigene App mit Claude oder ChatGPT entwickeln, indem man die Idee in normaler Sprache beschreibt.",
+    "firstSeen": "2026-12-04"
   },
   {
     "id": "9-ki-stammtisch-bonn-bonn-2027",

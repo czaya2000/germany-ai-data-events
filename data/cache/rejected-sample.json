@@ -64,6 +64,33 @@
 			]
 		},
 		{
+			"kept": "AI for Non-Techies · Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT",
+			"merged": "Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT · KI für Non-Techies",
+			"date": "2027-01-20",
+			"sources": [
+				"meetup:ai-for-non-techies",
+				"hackevents-ai"
+			]
+		},
+		{
+			"kept": "AI for Non-Techies · Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT",
+			"merged": "Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT · KI für Non-Techies",
+			"date": "2027-01-20",
+			"sources": [
+				"meetup:ai-for-non-techies",
+				"hackevents-data"
+			]
+		},
+		{
+			"kept": "ElevenCreative Session: Show & Tell",
+			"merged": "ElevenCreative Session: Hamburg",
+			"date": "2026-12-07",
+			"sources": [
+				"luma-hamburg",
+				"hackevents-ai"
+			]
+		},
+		{
 			"kept": "AI Coding Summit Berlin",
 			"merged": "AI Coding Summit - Berlin Edition",
 			"date": "2026-12-04",
@@ -88,6 +115,15 @@
 			"sources": [
 				"agentconfs",
 				"hackevents-ai"
+			]
+		},
+		{
+			"kept": "ScaDS.AI Meetup Community Event – Agentic AI Tech Deep Dive",
+			"merged": "ScaDS.AI Meetup Leipzig — Agentic AI Tech Deep Dive: From Multi-Agent Systems to Optimized Inference",
+			"date": "2026-12-07",
+			"sources": [
+				"meetup:big-data-and-ai-saxony",
+				"aieventlist-europe"
 			]
 		},
 		{
@@ -118,15 +154,6 @@
 			]
 		},
 		{
-			"kept": "Mistral Meetup NRW: Show & Tell",
-			"merged": "Mistral Meetup NRW — Show & Tell (Köln)",
-			"date": "2026-12-08",
-			"sources": [
-				"hackevents-ai",
-				"aieventlist-cologne"
-			]
-		},
-		{
 			"kept": "#0XX Bastelrunde - Event Driven Development",
 			"merged": "#032 Bastelrunde - Event Driven Development",
 			"date": "2026-12-08",
@@ -151,15 +178,6 @@
 			"sources": [
 				"meetup:react-berlin-meetup",
 				"hackevents-ai"
-			]
-		},
-		{
-			"kept": "Mistral Meetup NRW: Show & Tell",
-			"merged": "Mistral Meetup NRW — Show & Tell (Köln)",
-			"date": "2026-12-08",
-			"sources": [
-				"hackevents-ai",
-				"aieventlist-europe"
 			]
 		},
 		{
