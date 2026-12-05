@@ -46,15 +46,6 @@
 			]
 		},
 		{
-			"kept": "AI Coding Summit Berlin",
-			"merged": "AI Coding Summit Berlin Edition",
-			"date": "2026-12-04",
-			"sources": [
-				"meetup:berlinai",
-				"agentconfs"
-			]
-		},
-		{
 			"kept": "AI Series: UCL - Robert McCarthy",
 			"merged": "BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety - Robert McCarthy",
 			"date": "2027-01-12",
@@ -64,38 +55,47 @@
 			]
 		},
 		{
-			"kept": "AI for Non-Techies · Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT",
-			"merged": "Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT · KI für Non-Techies",
-			"date": "2027-01-20",
+			"kept": "Hackers Want In. The EU Wants Secure Products",
+			"merged": "Munich | Hackers want in. The EU wants secure products.",
+			"date": "2026-12-16",
 			"sources": [
-				"meetup:ai-for-non-techies",
+				"devevents",
 				"hackevents-ai"
 			]
 		},
 		{
-			"kept": "AI for Non-Techies · Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT",
-			"merged": "Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT · KI für Non-Techies",
-			"date": "2027-01-20",
+			"kept": "Hackers Want In. The EU Wants Secure Products",
+			"merged": "Munich | Hackers want in. The EU wants secure products.",
+			"date": "2026-12-16",
 			"sources": [
-				"meetup:ai-for-non-techies",
+				"devevents",
 				"hackevents-data"
 			]
 		},
 		{
-			"kept": "ElevenCreative Session: Show & Tell",
-			"merged": "ElevenCreative Session: Hamburg",
-			"date": "2026-12-07",
+			"kept": "Munich | Meet Nando, the Agent Who Ran Claude Community House in Barcelona",
+			"merged": "Claude Community House München 2026",
+			"date": "2026-12-08",
 			"sources": [
-				"luma-hamburg",
-				"hackevents-ai"
+				"luma-munich",
+				"aieventlist-munich"
 			]
 		},
 		{
-			"kept": "AI Coding Summit Berlin",
+			"kept": "KI-Summit Germany 2027",
+			"merged": "KI Summit Stuttgart — Wandel durch Agentic Development",
+			"date": "2027-01-29",
+			"sources": [
+				"agentconfs",
+				"aieventlist-stuttgart"
+			]
+		},
+		{
+			"kept": "AI Coding Summit Berlin Edition",
 			"merged": "AI Coding Summit - Berlin Edition",
 			"date": "2026-12-04",
 			"sources": [
-				"meetup:berlinai",
+				"agentconfs",
 				"hackevents-ai"
 			]
 		},
@@ -109,12 +109,12 @@
 			]
 		},
 		{
-			"kept": "DevOpsCon Munich 2026",
-			"merged": "DevOpsCon München",
-			"date": "2026-11-30",
+			"kept": "Munich | Meet Nando, the Agent Who Ran Claude Community House in Barcelona",
+			"merged": "Claude Community House München 2026",
+			"date": "2026-12-08",
 			"sources": [
-				"agentconfs",
-				"hackevents-ai"
+				"luma-munich",
+				"aieventlist-europe"
 			]
 		},
 		{
@@ -154,6 +154,15 @@
 			]
 		},
 		{
+			"kept": "KI-Summit Germany 2027",
+			"merged": "KI Summit Stuttgart — Wandel durch Agentic Development",
+			"date": "2027-01-29",
+			"sources": [
+				"agentconfs",
+				"aieventlist-europe"
+			]
+		},
+		{
 			"kept": "#0XX Bastelrunde - Event Driven Development",
 			"merged": "#032 Bastelrunde - Event Driven Development",
 			"date": "2026-12-08",
@@ -169,15 +178,6 @@
 			"sources": [
 				"meetup:ai-school-leipzig",
 				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "React Day Berlin - Build apps, not walls (for the AI era)",
-			"merged": "React Day Berlin 2026",
-			"date": "2026-12-04",
-			"sources": [
-				"meetup:react-berlin-meetup",
-				"hackevents-ai"
 			]
 		},
 		{
@@ -213,6 +213,15 @@
 			"date": "2027-02-24",
 			"sources": [
 				"agentconfs",
+				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "AI Agents Summit 2027",
+			"merged": "AI Agents Summit Berlin 2027",
+			"date": "2027-03-11",
+			"sources": [
+				"hackevents-ai",
 				"aieventlist-berlin"
 			]
 		},
@@ -253,12 +262,12 @@
 			]
 		},
 		{
-			"kept": "AI Coding Summit Berlin",
-			"merged": "AI Coding Summit — Berlin Edition 2026",
-			"date": "2026-12-04",
+			"kept": "AI Agents Summit 2027",
+			"merged": "AI Agents Summit Berlin 2027",
+			"date": "2027-03-11",
 			"sources": [
-				"meetup:berlinai",
-				"aieventlist-berlin"
+				"hackevents-ai",
+				"aieventlist-europe"
 			]
 		},
 		{
@@ -271,30 +280,12 @@
 			]
 		},
 		{
-			"kept": "AI Coding Summit Berlin",
-			"merged": "AI Coding Summit — Berlin Edition 2026",
-			"date": "2026-12-04",
-			"sources": [
-				"meetup:berlinai",
-				"aieventlist-europe"
-			]
-		},
-		{
 			"kept": "DATE 2027",
 			"merged": "Date",
 			"date": "2027-03-22",
 			"sources": [
 				"deutschlandki",
 				"brainberg"
-			]
-		},
-		{
-			"kept": "build fridays - work on your startup alongside other founders (bring laptop)",
-			"merged": "build fridays hamburg - work on your startup alongside others (bring laptop)",
-			"date": "2026-12-04",
-			"sources": [
-				"meetup:ai-beavers",
-				"hackevents-ai"
 			]
 		},
 		{
@@ -322,15 +313,6 @@
 			"sources": [
 				"meetup:ai-nights-nurnberg",
 				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "AI Coding Summit Berlin",
-			"merged": "AI Coding Summit - Berlin Edition",
-			"date": "2026-12-04",
-			"sources": [
-				"meetup:berlinai",
-				"brainberg"
 			]
 		}
 	],

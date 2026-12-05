@@ -2249,5 +2249,443 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A startup pitch night in Heidelberg on artificial intelligence and software, run with PALATINA Business Angels and CyberForum.",
     "blurb_de": "Startup-Pitch-Abend in Heidelberg zu künstlicher Intelligenz und Software, veranstaltet mit PALATINA Business Angels und CyberForum."
+  },
+  {
+    "id": "agentic-ai-treffen-im-dezember-frankfurt-2026",
+    "title": "Agentic AI Treffen im Dezember",
+    "date": "2026-12-01",
+    "time": "17:30–21:00",
+    "city": "Frankfurt",
+    "venue": "byte5 GmbH, Frankfurt",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "AI agents"
+    ],
+    "organiser": "Agentic AI Community Frankfurt",
+    "cost": "Free",
+    "url": "https://www.meetup.com/agentic-ai-frankfurt/events/317379507/",
+    "source": "Meetup",
+    "blurb": "A December community meetup of the Agentic AI Community Frankfurt with two topic slots, a pizza break and networking; the topic is still to be announced.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A December community meetup of the Agentic AI Community Frankfurt with two topic slots, a pizza break and networking; the topic is still to be announced.",
+    "blurb_de": "Dezember-Treffen der Agentic AI Community Frankfurt mit zwei Themenslots, Pizzapause und Networking; das Thema steht noch nicht fest."
+  },
+  {
+    "id": "ai-series-imperial-college-london-jonathan-schwarz-berlin-2026",
+    "title": "AI Series: Imperial College London - Jonathan Schwarz",
+    "date": "2026-12-01",
+    "time": "19:00–21:00",
+    "city": "Berlin",
+    "venue": "C130, Institut für Chemie, Technische Universität Berlin, Chemiegebäude, Str. des 17. Juni 115, 10623 Berlin, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "Sovereign AI",
+      "AI governance"
+    ],
+    "organiser": "BLISS AI Speaker Series 2026/2027",
+    "cost": "Free",
+    "url": "https://www.meetup.com/bliss-speaker-series/events/316827563/",
+    "source": "Meetup",
+    "blurb": "A talk by Jonathan Schwarz of Imperial College London on sovereign AI from the perspective of model building and AI governance, followed by networking.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A talk by Jonathan Schwarz of Imperial College London on sovereign AI from the perspective of model building and AI governance, followed by networking.",
+    "blurb_de": "Vortrag von Jonathan Schwarz vom Imperial College London zu souveräner KI aus Sicht des Modellbaus und der KI-Governance, danach Networking."
+  },
+  {
+    "id": "bliss-ai-speaker-series-sovereign-ai-from-a-perspective-of-m-berlin-2026",
+    "title": "BLISS AI Speaker Series: Sovereign AI from a Perspective of Model Building and AI Governance - Jonathan Schwarz",
+    "date": "2026-12-01",
+    "time": "19:00–21:00",
+    "city": "Berlin",
+    "venue": "Technische Universität Berlin, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "Sovereign AI",
+      "AI governance"
+    ],
+    "organiser": "BLISS Berlin",
+    "cost": "Not listed",
+    "url": "https://luma.com/pday4uph",
+    "source": "hackevents.net",
+    "blurb": "A BLISS speaker series talk by Jonathan Schwarz on sovereign AI from the perspective of model building and AI governance, followed by networking.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A BLISS speaker series talk by Jonathan Schwarz on sovereign AI from the perspective of model building and AI governance, followed by networking.",
+    "blurb_de": "Vortrag der BLISS-Speaker-Series von Jonathan Schwarz zu souveräner KI aus Sicht des Modellbaus und der KI-Governance, danach Networking."
+  },
+  {
+    "id": "blueprint-hack-langfuse-kuro-berlin-2026",
+    "title": "Blueprint Hack: Langfuse × Kuro",
+    "date": "2026-12-01",
+    "time": "18:00–22:00",
+    "city": "Berlin",
+    "format": "Workshop",
+    "topics": [
+      "Langfuse",
+      "ClickHouse",
+      "Hackathon"
+    ],
+    "organiser": "ClickHouse Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/clickh-lqzg",
+    "source": "Luma",
+    "blurb": "A hack session in Berlin by ClickHouse Events that combines Langfuse and Kuro.",
+    "blurb_en": "A hack session in Berlin by ClickHouse Events that combines Langfuse and Kuro.",
+    "blurb_de": "Ein Hack-Treffen in Berlin von ClickHouse Events, das Langfuse und Kuro zusammenbringt.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "bob-dach-community-gathering-coding-watch-party-frankfurt-frankfurt-2026",
+    "title": "Bob DACH Community Gathering & Coding Watch Party Frankfurt",
+    "date": "2026-12-01",
+    "time": "16:00–20:00",
+    "city": "Frankfurt",
+    "venue": "Frankfurt",
+    "format": "Workshop",
+    "topics": [
+      "AI development",
+      "IBM Bob"
+    ],
+    "organiser": "Sebastian Grodzietzki",
+    "cost": "Not listed",
+    "url": "https://luma.com/2bzlchbp",
+    "source": "hackevents.net",
+    "blurb": "A hands-on AI development event around IBM Bob, an AI-powered development partner for ideating, building and shipping code.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A hands-on AI development event around IBM Bob, an AI-powered development partner for ideating, building and shipping code.",
+    "blurb_de": "Praxisorientiertes KI-Entwicklungsevent rund um IBM Bob, einen KI-gestützten Entwicklungspartner für Ideenfindung, Bau und Auslieferung von Code."
+  },
+  {
+    "id": "bob-tv-episode-4-why-generic-ai-fails-at-mainframe-scale-and-online-de-2026",
+    "title": "Bob TV Episode 4: Why generic AI fails at mainframe scale - and what works",
+    "date": "2026-12-01",
+    "time": "17:00–18:00",
+    "city": "Online (DE)",
+    "format": "Webinar",
+    "topics": [
+      "AI coding assistants",
+      "Mainframe modernisation"
+    ],
+    "organiser": "The Journey to AI (Artificial Intelligence) @ Berlin",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ibmpoweraiberlin/events/317470607/",
+    "source": "Meetup",
+    "blurb": "Episode four of Bob TV, an online talk on why generic AI struggles at mainframe scale and what works instead.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Episode four of Bob TV, an online talk on why generic AI struggles at mainframe scale and what works instead.",
+    "blurb_de": "Folge vier von Bob TV, ein Online-Vortrag darüber, warum generische KI im Mainframe-Maßstab scheitert und was stattdessen funktioniert."
+  },
+  {
+    "id": "digital-ai-cafe-by-hessian-ai-service-center-every-1st-and-3-online-de-2026",
+    "title": "Digital AI-Café by hessian.AI Service Center | Every 1st and 3rd Tuesday!",
+    "date": "2026-12-01",
+    "time": "13:30–14:30",
+    "city": "Online (DE)",
+    "format": "Webinar",
+    "topics": [
+      "AI consultation",
+      "Applied AI"
+    ],
+    "organiser": "hessian.AI",
+    "cost": "Not listed",
+    "url": "https://www.hessian.ai/event/digital-ai-cafe-by-hessian-ai-service-center-every-1st-and-3rd-tuesday/",
+    "source": "hessian.AI",
+    "blurb": "An open online consultation by the hessian.AI Service Center on AI methods and projects, held on the first and third Tuesday of each month.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An open online consultation by the hessian.AI Service Center on AI methods and projects, held on the first and third Tuesday of each month.",
+    "blurb_de": "Offene Online-Sprechstunde des hessian.AI Service Center zu KI-Methoden und -Projekten, jeweils am ersten und dritten Dienstag im Monat."
+  },
+  {
+    "id": "enabling-sandboxed-agents-oh-my-agentic-coder-karlsruhe-2026",
+    "title": "Enabling Sandboxed Agents: oh-my-agentic-coder",
+    "date": "2026-12-01",
+    "time": "18:00–20:00",
+    "city": "Karlsruhe",
+    "venue": "TNG Technology Consulting GmbH, Amalienbadstraße 41a",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Agent sandboxing"
+    ],
+    "organiser": "AI & Cloud Innovation Karlsruhe",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-cloud-innovation-karlsruhe/events/317258992/",
+    "source": "Meetup",
+    "blurb": "A Karlsruhe talk on oh-my-agentic-coder, a sandboxing tool that limits what AI coding agents can do.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Karlsruhe talk on oh-my-agentic-coder, a sandboxing tool that limits what AI coding agents can do.",
+    "blurb_de": "Vortrag aus Karlsruhe zu oh-my-agentic-coder, einem Sandboxing-Werkzeug, das begrenzt, was KI-Coding-Agenten tun können."
+  },
+  {
+    "id": "from-sprints-to-agents-rethinking-safe-with-ai-munich-2026",
+    "title": "From Sprints to Agents: Rethinking SAFe with AI",
+    "date": "2026-12-01",
+    "time": "14:00",
+    "city": "Munich",
+    "venue": "House of Communication, Friedenstraße 24, 81671 München",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Agile at scale"
+    ],
+    "organiser": "appliedAI",
+    "cost": "Not listed",
+    "url": "https://community.appliedai.de/networks/events/224002",
+    "source": "appliedai",
+    "blurb": "Roundtable in Munich on what changes for SAFe teams when AI coding assistants and agents automate the development lifecycle.",
+    "blurb_en": "Roundtable in Munich on what changes for SAFe teams when AI coding assistants and agents automate the development lifecycle.",
+    "blurb_de": "Runder Tisch in München darüber, was sich für SAFe-Teams ändert, wenn KI-Coding-Assistenten und Agenten den Entwicklungsprozess automatisieren.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "ibm-bob-coding-watch-party-in-berlin-online-berlin-2026",
+    "title": "IBM Bob Coding Watch Party in Berlin & Online",
+    "date": "2026-12-01",
+    "time": "16:00–20:00",
+    "city": "Berlin",
+    "venue": "SRH University | Campus Berlin, Berlin",
+    "format": "Workshop",
+    "topics": [
+      "AI development",
+      "IBM Bob"
+    ],
+    "organiser": "The Journey to AI (Artificial Intelligence) @ Berlin",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ibmpoweraiberlin/events/316255206/",
+    "source": "Meetup",
+    "blurb": "A hybrid hands-on watch party in Berlin and online around IBM Bob, an AI-powered development partner for building and shipping code.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A hybrid hands-on watch party in Berlin and online around IBM Bob, an AI-powered development partner for building and shipping code.",
+    "blurb_de": "Hybrider Praxis-Watch-Party in Berlin und online rund um IBM Bob, einen KI-gestützten Entwicklungspartner für Bau und Auslieferung von Code."
+  },
+  {
+    "id": "ibm-bob-coding-watch-party-in-ehningen-online-munich-2026",
+    "title": "IBM Bob Coding Watch Party in Ehningen & Online",
+    "date": "2026-12-01",
+    "time": "16:00–20:00",
+    "city": "Munich",
+    "venue": "IBM Campus 1, 71139 Ehningen, Germany · Ehningen, Ehningen, Munich",
+    "format": "Workshop",
+    "topics": [
+      "AI development",
+      "IBM Bob"
+    ],
+    "organiser": "Data, Cloud and AI in Munich (Meetup)",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/big-data-developers-in-munich/events/316255250/",
+    "source": "hackevents.net",
+    "blurb": "A hands-on IBM Bob coding watch party with an online option.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A hands-on IBM Bob coding watch party with an online option.",
+    "blurb_de": "Praxisorientierte IBM-Bob-Coding-Watch-Party mit Online-Option."
+  },
+  {
+    "id": "ibm-bob-coding-watch-party-in-koln-online-cologne-2026",
+    "title": "IBM Bob Coding Watch Party in Köln & Online",
+    "date": "2026-12-01",
+    "time": "16:00–20:00",
+    "city": "Cologne",
+    "venue": "IBM Köln, Dusseldorf",
+    "format": "Workshop",
+    "topics": [
+      "AI development",
+      "IBM Bob"
+    ],
+    "organiser": "The Journey to AI (Artificial Intelligence) @ Düsseldorf (Meetup)",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ibm-powerai-dusseldorf/events/316255229/",
+    "source": "hackevents.net",
+    "blurb": "A hands-on IBM Bob coding watch party in Cologne with an online option.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A hands-on IBM Bob coding watch party in Cologne with an online option.",
+    "blurb_de": "Praxisorientierte IBM-Bob-Coding-Watch-Party in Köln mit Online-Option."
+  },
+  {
+    "id": "kassel-ai-und-data-science-meetup-kassel-2026",
+    "title": "Kassel AI und Data Science Meetup",
+    "date": "2026-12-01",
+    "time": "17:30–19:30",
+    "city": "Kassel",
+    "venue": "Science Park Kassel, Universitätsplatz 12",
+    "format": "Meetup",
+    "topics": [
+      "GenAI",
+      "Data science",
+      "Machine learning"
+    ],
+    "organiser": "Kassel AI und Data Science Meetup",
+    "cost": "Free",
+    "url": "https://www.meetup.com/kassel-data-science-meetup/events/316551758/",
+    "source": "Meetup",
+    "blurb": "An independently organised Kassel meetup for people working on or interested in GenAI, data science, machine learning and big data.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An independently organised Kassel meetup for people working on or interested in GenAI, data science, machine learning and big data.",
+    "blurb_de": "Unabhängig organisiertes Meetup in Kassel für Menschen, die an GenAI, Data Science, maschinellem Lernen und Big Data arbeiten oder sich dafür interessieren."
+  },
+  {
+    "id": "ki-im-marketing-seo-geo-und-neue-protokolle-berlin-2026",
+    "title": "KI im Marketing: SEO/GEO und neue Protokolle",
+    "date": "2026-12-01",
+    "time": "18:30–20:30",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI in marketing",
+      "SEO and GEO"
+    ],
+    "organiser": "HUB31 und Marketing Community Südhessen",
+    "cost": "Not listed",
+    "url": "https://starthub-hessen.de/de/events/ki-im-marketing-seogeo-und-neue-protokolle/",
+    "source": "hackevents.net",
+    "blurb": "Talk on how websites and online shops stay visible in the AI era, covering SEO, GEO and new protocols.",
+    "blurb_en": "Talk on how websites and online shops stay visible in the AI era, covering SEO, GEO and new protocols.",
+    "blurb_de": "Vortrag darüber, wie Websites und Online-Shops im KI-Zeitalter sichtbar bleiben: SEO, GEO und neue Protokolle.",
+    "firstSeen": "2026-11-26"
+  },
+  {
+    "id": "ki-journey-das-programm-fur-skalierbare-ki-start-ups-modul-3-berlin-2026",
+    "title": "KI-Journey: Das Programm für skalierbare KI-Start-ups. Modul 3: KI-Implementierung beim Kunden",
+    "date": "2026-12-01",
+    "time": "11:00–12:30",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Workshop",
+    "topics": [
+      "AI implementation",
+      "B2B AI"
+    ],
+    "organiser": "LOVEDIS",
+    "cost": "Not listed",
+    "url": "https://starthub-hessen.de/de/events/ki-journey-das-programm-f%C3%BCr-skalierbare-ki-start-ups-modul-3-ki-implementierung-beim-kunden/",
+    "source": "hackevents.net",
+    "blurb": "Module 3 of LOVEDIS's KI-Journey programme for AI start-ups, on implementing AI at business customers: technical, safe and legal.",
+    "blurb_en": "Module 3 of LOVEDIS's KI-Journey programme for AI start-ups, on implementing AI at business customers: technical, safe and legal.",
+    "blurb_de": "Modul 3 des KI-Journey-Programms von LOVEDIS für KI-Start-ups zur Umsetzung von KI beim Kunden: technisch, sicher und rechtlich.",
+    "firstSeen": "2026-11-26"
+  },
+  {
+    "id": "lz-ai-day-2026-frankfurt-2026",
+    "title": "LZ AI Day 2026",
+    "date": "2026-12-01",
+    "city": "Frankfurt",
+    "venue": "Frankfurt am Main",
+    "format": "Conference",
+    "topics": [
+      "Retail AI",
+      "Agentic commerce"
+    ],
+    "organiser": "DeutschlandKI (CC BY 4.0)",
+    "cost": "Not listed",
+    "url": "https://www.lebensmittelzeitung.net/events/lz-ai-day-324",
+    "source": "DeutschlandKI (CC BY 4.0)",
+    "blurb": "An industry conference in Frankfurt on AI in grocery retail and consumer goods, covering agentic commerce, robotics and smart retail.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An industry conference in Frankfurt on AI in grocery retail and consumer goods, covering agentic commerce, robotics and smart retail.",
+    "blurb_de": "Branchenkonferenz in Frankfurt zu KI im Lebensmitteleinzelhandel und in Konsumgütern, mit agentischem Handel, Robotik und Smart Retail."
+  },
+  {
+    "id": "scads-ai-meetup-beyond-llms-neue-ansatze-fur-foundation-mode-leipzig-2026",
+    "title": "ScaDS.AI Meetup: Beyond LLMs: Neue Ansätze für Foundation Models mit Fediway",
+    "date": "2026-12-01",
+    "time": "17:00–20:00",
+    "city": "Leipzig",
+    "venue": "Humboldtstraße 25, Humboldtstraße 25, 04105 Leipzig, Germany",
+    "format": "Meetup",
+    "topics": [
+      "Foundation models",
+      "Machine learning",
+      "Data streams"
+    ],
+    "organiser": "Big Data and AI Saxony",
+    "cost": "Free",
+    "url": "https://www.meetup.com/big-data-and-ai-saxony/events/317548609/",
+    "source": "Meetup",
+    "blurb": "Leipzig meetup where the AI start-up Fediway presents research on foundation models, including prior-fitted networks and how models learn from new data.",
+    "blurb_en": "Leipzig meetup where the AI start-up Fediway presents research on foundation models, including prior-fitted networks and how models learn from new data.",
+    "blurb_de": "Meetup in Leipzig, bei dem das KI-Start-up Fediway Forschung zu Foundation Models vorstellt, unter anderem zu Prior-Fitted Networks und zum Lernen aus neuen Daten.",
+    "firstSeen": "2026-11-25"
+  },
+  {
+    "id": "scads-ai-meetup-leipzig-beyond-llms-new-approaches-to-founda-leipzig-2026",
+    "title": "ScaDS.AI Meetup Leipzig — Beyond LLMs: New Approaches to Foundation Models with Fediway",
+    "date": "2026-12-01",
+    "city": "Leipzig",
+    "format": "Meetup",
+    "topics": [
+      "Foundation models",
+      "In-context learning"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/scads-ai-meetup-leipzig-2026-12/",
+    "source": "aieventlist.ai",
+    "blurb": "A ScaDS.AI Leipzig meetup where the startup Fediway presents foundation model approaches beyond classic LLMs that learn from context without retraining.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A ScaDS.AI Leipzig meetup where the startup Fediway presents foundation model approaches beyond classic LLMs that learn from context without retraining.",
+    "blurb_de": "ScaDS.AI-Leipzig-Meetup, bei dem das Startup Fediway Foundation-Modell-Ansätze jenseits klassischer LLMs vorstellt, die aus dem Kontext lernen, ohne neu trainiert zu werden."
+  },
+  {
+    "id": "the-next-experiment-hackathon-munich-2026",
+    "title": "The Next Experiment Hackathon",
+    "date": "2026-12-01",
+    "time": "09:00–18:00",
+    "city": "Munich",
+    "venue": "ecos work spaces München, Munich",
+    "format": "Workshop",
+    "topics": [
+      "AI for science",
+      "AI agents"
+    ],
+    "organiser": "Anne-Sophie Krechting",
+    "cost": "Free",
+    "url": "https://luma.com/9vzwm9do",
+    "source": "hackevents.net",
+    "blurb": "A one-day hackathon in Munich on AI for science, exploring what changes when an AI agent runs parts of the experiment loop on its own.",
+    "blurb_en": "A one-day hackathon in Munich on AI for science, exploring what changes when an AI agent runs parts of the experiment loop on its own.",
+    "blurb_de": "Ein eintägiger Hackathon in München zu KI für die Wissenschaft: Was ändert sich, wenn ein Agent Teile des Experimentier-Zyklus selbst übernimmt?",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "wordpress-meetup-leipzig-70-ki-im-wordpress-alltag-leipzig-2026",
+    "title": "WordPress Meetup Leipzig - #70 KI im WordPress-Alltag",
+    "date": "2026-12-01",
+    "time": "19:00–21:00",
+    "city": "Leipzig",
+    "venue": "Basislager Coworking, Peterssteinweg 14-16",
+    "format": "Meetup",
+    "topics": [
+      "AI in WordPress",
+      "AI content tools"
+    ],
+    "organiser": "WordPress Meetup Leipzig",
+    "cost": "Free",
+    "url": "https://www.meetup.com/leipzig-wordpress-meetup/events/316777279/",
+    "source": "Meetup",
+    "blurb": "A Leipzig WordPress meetup on everyday AI use in WordPress work, covering chat-based content and plugin creation and what does not yet work.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Leipzig WordPress meetup on everyday AI use in WordPress work, covering chat-based content and plugin creation and what does not yet work.",
+    "blurb_de": "WordPress-Meetup Leipzig zum KI-Alltag in der WordPress-Arbeit: chatbasierte Inhalte und Plugin-Erstellung sowie das, was noch nicht funktioniert."
+  },
+  {
+    "id": "workshop-ki-als-co-founder-3-4-systeme-statt-chats-berlin-2026",
+    "title": "Workshop: KI als Co-Founder 3/4 - Systeme statt Chats",
+    "date": "2026-12-01",
+    "time": "16:00–17:30",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Workshop",
+    "topics": [
+      "AI automation",
+      "AI for founders"
+    ],
+    "organiser": "starthub-hessen.de",
+    "cost": "Not listed",
+    "url": "https://starthub-hessen.de/de/events/ki-als-co-founder-34-i-systeme-statt-chats/",
+    "source": "hackevents.net",
+    "blurb": "Part 3 of 4 in a workshop series on building AI, moving from using AI chats to automating work with AI systems.",
+    "blurb_en": "Part 3 of 4 in a workshop series on building AI, moving from using AI chats to automating work with AI systems.",
+    "blurb_de": "Teil 3 von 4 einer Workshop-Reihe zum Aufbau von KI: von der Nutzung von KI-Chats zur Automatisierung mit KI-Systemen.",
+    "firstSeen": "2026-11-26"
   }
 ]

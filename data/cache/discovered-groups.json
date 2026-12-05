@@ -1567,6 +1567,83 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-04"
+		},
+		"berlin-ai-tech-talk": {
+			"firstSeen": "2026-12-05",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"claude-code-anonymous-bielefeld": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"bsd-user-group-dusseldorf-bsd-nrw": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"it-freelancer-hamburg": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"munchen-wordpress-meetup": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"aws-sbg-at-gisma-uni-of-appl-sci-berlin-campus": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"elixir-berlin": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"agtech-dresden": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"hannover-gophers": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"hamburg-wordpress-meetup": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
+		},
+		"agile-dresden": {
+			"firstSeen": "2026-12-05",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-05"
 		}
 	}
 }
