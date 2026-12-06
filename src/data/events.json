@@ -22,28 +22,6 @@
     "blurb_de": "Fünftägige Selbstlerngruppe in Berlin, die den AGI-Strategie-Kurs von BlueDot Impact durcharbeitet, jeden Tag eine Einheit."
   },
   {
-    "id": "datamonster-camp-2026-konigstein-im-taunus-2026",
-    "title": "Datamonster Camp 2026",
-    "date": "2026-11-30",
-    "endDate": "2026-12-02",
-    "time": "03:00",
-    "city": "Königstein im Taunus",
-    "venue": "Bold Campus, Ölmühlweg 65, 61462 Königstein im Taunus",
-    "format": "Workshop",
-    "topics": [
-      "Microsoft data tech",
-      "Data platforms"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.de/e/datamonster-camp-2026-tickets-1984295223429",
-    "source": "Brainberg",
-    "blurb": "A hands-on camp in Königstein im Taunus focused on Microsoft data technologies, with a heads-down build format.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A hands-on camp in Königstein im Taunus focused on Microsoft data technologies, with a heads-down build format.",
-    "blurb_de": "Praxiscamp in Königstein im Taunus zu Microsoft-Datentechnologien, im konzentrierten Bau-Format."
-  },
-  {
     "id": "devopscon-munich-2026-munich-2026",
     "title": "DevOpsCon Munich 2026",
     "date": "2026-11-30",
@@ -62,91 +40,6 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A DevOps conference in Munich, Germany, with an online component.",
     "blurb_de": "DevOps-Konferenz in München mit einem Online-Teil."
-  },
-  {
-    "id": "ki-arena-2026-dusseldorf-2026",
-    "title": "KI:ARENA 2026",
-    "date": "2026-12-01",
-    "endDate": "2026-12-02",
-    "city": "Düsseldorf",
-    "venue": "Düsseldorf",
-    "format": "Conference",
-    "topics": [
-      "Generative AI",
-      "Marketing automation"
-    ],
-    "organiser": "DeutschlandKI (CC BY 4.0)",
-    "cost": "Not listed",
-    "url": "https://kiarena.de/",
-    "source": "DeutschlandKI (CC BY 4.0)",
-    "blurb": "A conference and masterclass event in Dusseldorf on generative AI for corporate communication, marketing, content and automation.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A conference and masterclass event in Dusseldorf on generative AI for corporate communication, marketing, content and automation.",
-    "blurb_de": "Konferenz und Masterclass in Düsseldorf zu generativer KI für Unternehmenskommunikation, Marketing, Content und Automatisierung."
-  },
-  {
-    "id": "15th-berlin-meetup-ai-is-writing-more-code-who-is-making-sur-berlin-2026",
-    "title": "15th Berlin Meetup | AI Is Writing More Code. Who Is Making Sure It Works?",
-    "date": "2026-12-02",
-    "time": "18:00–20:00",
-    "city": "Berlin",
-    "venue": "Kastanienallee 82, Kastanienallee 82, 10435 Berlin-Bezirk Pankow, Germany",
-    "format": "Meetup",
-    "topics": [
-      "AI coding agents",
-      "Software quality",
-      "Testing"
-    ],
-    "organiser": "The Test Tribe Berlin",
-    "cost": "Free",
-    "url": "https://www.meetup.com/the-test-tribe-berlin/events/317450403/",
-    "source": "Meetup",
-    "blurb": "Berlin meetup by The Test Tribe on how to make sure AI-written code actually works and who is responsible for its quality.",
-    "blurb_en": "Berlin meetup by The Test Tribe on how to make sure AI-written code actually works and who is responsible for its quality.",
-    "blurb_de": "Meetup in Berlin von The Test Tribe darüber, wie sich sicherstellen lässt, dass von KI geschriebener Code funktioniert, und wer dafür verantwortlich ist.",
-    "firstSeen": "2026-11-29"
-  },
-  {
-    "id": "7th-frankfurt-meetup-prompts-are-not-controls-governing-agen-frankfurt-2026",
-    "title": "7th Frankfurt Meetup – Prompts Are Not Controls: Governing Agentic QA",
-    "date": "2026-12-02",
-    "time": "17:30–19:30",
-    "city": "Frankfurt",
-    "venue": "Ederstraße 10, Ederstraße 10, 60486 Frankfurt am Main-Innenstadt II, Germany",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "AI governance",
-      "QA testing"
-    ],
-    "organiser": "The Test Tribe Frankfurt",
-    "cost": "Free",
-    "url": "https://www.meetup.com/the-test-tribe-frankfurt-meetup/events/317007132/",
-    "source": "Meetup",
-    "blurb": "A Frankfurt meetup on governing AI testing agents with enforceable boundaries and verifiable evidence rather than prompts alone.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A Frankfurt meetup on governing AI testing agents with enforceable boundaries and verifiable evidence rather than prompts alone.",
-    "blurb_de": "Frankfurter Meetup zur Governance von KI-Testagenten mit durchsetzbaren Grenzen und überprüfbaren Nachweisen statt nur mit Prompts."
-  },
-  {
-    "id": "ai-christmas-beats-with-ai-rhein-main-e-v-frankfurt-2026",
-    "title": "AI Christmas Beats with AI Rhein-Main e.V.",
-    "date": "2026-12-02",
-    "time": "19:30–22:30",
-    "city": "Frankfurt",
-    "format": "Meetup",
-    "topics": [
-      "AI and society",
-      "Networking"
-    ],
-    "organiser": "Artificial Intelligence Meetup Frankfurt",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/artificial-intelligence-meetup-frankfurt/events/317629396/",
-    "source": "Meetup",
-    "blurb": "A festive AI community evening in Frankfurt with a short talk on AI and society, followed by networking and mulled wine.",
-    "blurb_en": "A festive AI community evening in Frankfurt with a short talk on AI and society, followed by networking and mulled wine.",
-    "blurb_de": "Festlicher KI-Community-Abend in Frankfurt mit einem kurzen Impuls zu KI und Gesellschaft, danach Networking und Glühwein.",
-    "firstSeen": "2026-11-30"
   },
   {
     "id": "ai-hpi-conference-2026-potsdam-2026",
@@ -170,26 +63,6 @@
     "blurb_de": "Konferenz in Potsdam zur Mensch-KI-Ökonomie, zu agentischen Systemen, industrieller Wertschöpfung und der Wettbewerbsfähigkeit Europas."
   },
   {
-    "id": "bitkom-ai-breakfast-2026-beneath-the-surface-berlin-2026",
-    "title": "Bitkom AI Breakfast 2026 — Beneath the Surface",
-    "date": "2026-12-02",
-    "city": "Berlin",
-    "venue": "Bitkom Geschäftsstelle",
-    "format": "Networking",
-    "topics": [
-      "AI in business",
-      "Start-ups"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://aieventlist.ai/events/bitkom-ai-breakfast-berlin-2026/",
-    "source": "aieventlist.ai",
-    "blurb": "Bitkom networking breakfast in Berlin on 2 December 2026, with a keynote by Dr. Max von Schönfeld (n8n) and a panel on start-ups and established companies.",
-    "blurb_en": "Bitkom networking breakfast in Berlin on 2 December 2026, with a keynote by Dr. Max von Schönfeld (n8n) and a panel on start-ups and established companies.",
-    "blurb_de": "Netzwerk-Frühstück des Branchenverbands Bitkom in Berlin am 2. Dezember 2026 mit Keynote von Dr. Max von Schönfeld (n8n) und Diskussionsrunde zu Start-ups und etablierten Unternehmen.",
-    "firstSeen": "2026-11-23"
-  },
-  {
     "id": "cell-press-symposia-decoding-cellular-complexity-single-cell-munich-2026",
     "title": "Cell Press Symposia: Decoding cellular complexity: Single cell biology in the era of AI",
     "date": "2026-12-02",
@@ -209,111 +82,6 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Cell Press symposium in Munich on single-cell biology in the era of AI, taking place on 2 December 2026.",
     "blurb_de": "Cell-Press-Symposium in München zur Einzelzellbiologie im Zeitalter der KI, am 2. Dezember 2026."
-  },
-  {
-    "id": "cio-community-executive-summit-dach-region-frankfurt-2026",
-    "title": "CIO Community Executive Summit - Dach Region",
-    "date": "2026-12-02",
-    "time": "01:00",
-    "city": "Frankfurt",
-    "venue": "The Westin Grand Frankfurt, Konrad-Adenauer-Straße 7, 60313 Frankfurt am Main, Germany",
-    "format": "Conference",
-    "topics": [
-      "Enterprise AI",
-      "Data governance"
-    ],
-    "organiser": "Evanta",
-    "cost": "Free",
-    "url": "https://www.eventseye.com/fairs/f-cio-community-executive-summit-dach-region-34263-1.html",
-    "source": "Brainberg",
-    "blurb": "An executive summit in Frankfurt for CIOs on leadership, enterprise AI deployment and governance of data integrity, with interactive sessions and networking.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "An executive summit in Frankfurt for CIOs on leadership, enterprise AI deployment and governance of data integrity, with interactive sessions and networking.",
-    "blurb_de": "Führungsgipfel für CIOs in Frankfurt zu Leadership, unternehmensweitem KI-Einsatz und Governance der Datenintegrität, mit interaktiven Sessions und Networking."
-  },
-  {
-    "id": "data-literacy-navigating-the-eu-ai-act-an-introduction-to-th-karlsruhe-2026",
-    "title": "Data Literacy: Navigating the EU AI Act. An Introduction to the European Regulation on Artificial Intelligence",
-    "date": "2026-12-02",
-    "time": "15:45–17:15",
-    "city": "Karlsruhe",
-    "venue": "Geb. 50.28 InformatiKOM II, R 010 (SR 2)",
-    "format": "Meetup",
-    "topics": [
-      "EU AI Act",
-      "AI regulation"
-    ],
-    "organiser": "Karlsruher Institut für Technologie (KIT)",
-    "cost": "Not listed",
-    "url": "https://www.kit.edu/kit/veranstaltungskalender.php/event/63013#calendar_top",
-    "source": "kit",
-    "blurb": "Introductory lecture on the EU AI Act, covering the risk-based classification of AI systems and the duties of providers and deployers.",
-    "blurb_en": "Introductory lecture on the EU AI Act, covering the risk-based classification of AI systems and the duties of providers and deployers.",
-    "blurb_de": "Einführender Vortrag zum EU AI Act: risikobasierte Einstufung von KI-Systemen sowie Pflichten von Anbietern und Betreibern.",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "id": "ellis-sites-neurips-fest-2026-institute-tubingen-eliza-tubingen-2026",
-    "title": "ELLIS Sites NeurIPS Fest 2026 - Institute Tübingen & ELIZA",
-    "date": "2026-12-02",
-    "city": "Tübingen",
-    "venue": "Tübingen AI Center, MvL1 (Maria-von-Linden-Straße 1, Tübingen)",
-    "format": "Networking",
-    "topics": [
-      "Machine learning",
-      "AI research"
-    ],
-    "organiser": "ELLIS Sites",
-    "cost": "Not listed",
-    "url": "https://ellis.eu/events/ellis-sites-neurips-2026-institute-tuebingen",
-    "source": "ellis",
-    "blurb": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at the Tübingen AI Center, one of several decentralised events around NeurIPS.",
-    "blurb_en": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at the Tübingen AI Center, one of several decentralised events around NeurIPS.",
-    "blurb_de": "Posterrunde des ELLIS Sites NeurIPS Fest 2026 am Tübingen AI Center, eine von mehreren dezentralen Veranstaltungen rund um die NeurIPS-Konferenz.",
-    "firstSeen": "2026-11-24"
-  },
-  {
-    "id": "msug-year-closing-event-26-munich-2026",
-    "title": "MSUG | Year Closing Event 26",
-    "date": "2026-12-02",
-    "time": "17:30–20:30",
-    "city": "Munich",
-    "venue": "Oskar-Schlemmer-Straße 13, 80807 Munich-Schwabing-Freimann, Munich",
-    "format": "Meetup",
-    "topics": [
-      "Snowflake",
-      "AI security",
-      "Cloud cost"
-    ],
-    "organiser": "Munich Snowflake Data Cloud Meetup Group",
-    "cost": "Free",
-    "url": "https://www.meetup.com/munich-snowflake-data-cloud-meetup-group/events/317352305/",
-    "source": "Meetup",
-    "blurb": "The last Munich Snowflake user group meetup of 2026, covering cost optimisation and AI security, hosted at the btelligent office.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "The last Munich Snowflake user group meetup of 2026, covering cost optimisation and AI security, hosted at the btelligent office.",
-    "blurb_de": "Letztes Münchner Snowflake-Anwendertreffen 2026 zu Kostenoptimierung und KI-Sicherheit, im btelligent-Büro."
-  },
-  {
-    "id": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2026",
-    "title": "Vibe Coding Cologne | Let's learn AI assisted coding",
-    "date": "2026-12-02",
-    "time": "18:30–21:00",
-    "city": "Cologne",
-    "venue": "STARTPLATZ, Cologne",
-    "format": "Workshop",
-    "topics": [
-      "AI-assisted coding",
-      "Vibe coding"
-    ],
-    "organiser": "PIRATE SKILLS",
-    "cost": "Free",
-    "url": "https://www.meetup.com/pirateskills/events/316879860/",
-    "source": "Meetup",
-    "blurb": "A hands-on evening in Cologne on AI-assisted coding, where attendees learn to build prototypes, landing pages and automations with AI.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A hands-on evening in Cologne on AI-assisted coding, where attendees learn to build prototypes, landing pages and automations with AI.",
-    "blurb_de": "Praxisabend in Köln zu KI-gestütztem Programmieren: Teilnehmende lernen, mit KI Prototypen, Landingpages und Automatisierungen zu bauen."
   },
   {
     "id": "6-projektwerkstatt-robotik-und-ki-chemnitz-2026",
@@ -2920,6 +2688,28 @@
     "firstSeen": "2026-12-03"
   },
   {
+    "id": "ai-agenten-frankfurt-christmas-market-walk-frankfurt-2026",
+    "title": "AI Agenten Frankfurt - Christmas Market Walk",
+    "date": "2026-12-19",
+    "time": "16:00–18:00",
+    "city": "Frankfurt",
+    "venue": "Märchenbrunnen, Frankfurt",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "Networking",
+      "Community"
+    ],
+    "organiser": "AI Agenten Frankfurt - Practical AI for Everyday Life",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-agenten-frankfurt/events/317714712/",
+    "source": "Meetup",
+    "blurb": "A Christmas market walk with the AI Agenten Frankfurt group on 19 December 2026 from 16:00 to 18:00, from the Märchenbrunnen along the Main to the Römerberg.",
+    "blurb_en": "A Christmas market walk with the AI Agenten Frankfurt group on 19 December 2026 from 16:00 to 18:00, from the Märchenbrunnen along the Main to the Römerberg.",
+    "blurb_de": "Ein Weihnachtsmarkt-Spaziergang mit der Gruppe AI Agenten Frankfurt am 19. Dezember 2026 von 16:00 bis 18:00 Uhr, vom Märchenbrunnen am Main entlang bis zum Römerberg.",
+    "firstSeen": "2026-12-06"
+  },
+  {
     "id": "ki-2026-zwischen-hype-und-realitat-was-erwartet-uns-2027-halle-2026",
     "title": "KI 2026: Zwischen Hype und Realität – was erwartet uns 2027?",
     "date": "2026-12-21",
@@ -4755,5 +4545,28 @@
     "blurb_en": "Conference on bio-inspired AI in Mainz, Germany, with online participation.",
     "blurb_de": "Konferenz zu bio-inspirierter KI in Mainz mit Online-Teilnahme.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "hannover-messe-2027-hanover-2027",
+    "title": "HANNOVER MESSE 2027",
+    "date": "2027-04-05",
+    "endDate": "2027-04-08",
+    "city": "Hanover",
+    "venue": "Hannover",
+    "format": "Conference",
+    "topics": [
+      "Industrial AI",
+      "Automation",
+      "Robotics",
+      "Digital sovereignty"
+    ],
+    "organiser": "hannovermesse.de",
+    "cost": "Not listed",
+    "url": "https://www.hannovermesse.de/de/",
+    "source": "DeutschlandKI (CC BY 4.0)",
+    "blurb": "A multi-day industrial trade fair and conference in Hanover from 5 to 8 April 2027, covering industrial AI, robotics, automation, digital sovereignty and AI-driven production.",
+    "blurb_en": "A multi-day industrial trade fair and conference in Hanover from 5 to 8 April 2027, covering industrial AI, robotics, automation, digital sovereignty and AI-driven production.",
+    "blurb_de": "Industriefachmesse und Konferenz in Hannover vom 5. bis 8. April 2027 zu industrieller KI, Robotik, Automatisierung, digitaler Souveränität und KI-gestützter Produktion.",
+    "firstSeen": "2026-12-06"
   }
 ]

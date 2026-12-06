@@ -190,15 +190,6 @@
 			]
 		},
 		{
-			"kept": "DevFest Munich 2026 - Munich Innovates: AI, Cloud & Beyond",
-			"merged": "DevFest Munich 2026 — Munich Innovates: AI, Cloud & Beyond",
-			"date": "2026-12-05",
-			"sources": [
-				"hackevents-ai",
-				"aieventlist-munich"
-			]
-		},
-		{
 			"kept": "AI Builders Monthly - Berlin",
 			"merged": "AI Builders Monthly — Berlin (Dezember 2026)",
 			"date": "2026-12-15",
@@ -223,15 +214,6 @@
 			"sources": [
 				"hackevents-ai",
 				"aieventlist-berlin"
-			]
-		},
-		{
-			"kept": "DevFest Munich 2026 - Munich Innovates: AI, Cloud & Beyond",
-			"merged": "DevFest Munich 2026 — Munich Innovates: AI, Cloud & Beyond",
-			"date": "2026-12-05",
-			"sources": [
-				"hackevents-ai",
-				"aieventlist-europe"
 			]
 		},
 		{
