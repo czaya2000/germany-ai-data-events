@@ -2796,6 +2796,27 @@
     "firstSeen": "2026-11-30"
   },
   {
+    "id": "ai-hpi-conference-2026-potsdam-2026",
+    "title": "AI@HPI Conference 2026",
+    "date": "2026-12-02",
+    "endDate": "2026-12-03",
+    "city": "Potsdam",
+    "venue": "Potsdam",
+    "format": "Conference",
+    "topics": [
+      "Agentic AI",
+      "AI economy"
+    ],
+    "organiser": "DeutschlandKI (CC BY 4.0)",
+    "cost": "Not listed",
+    "url": "https://hpi.de/en/ai-hpi-conference/",
+    "source": "DeutschlandKI (CC BY 4.0)",
+    "blurb": "A conference in Potsdam on the human-AI economy, agentic systems, industrial value creation and Europe's competitiveness.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A conference in Potsdam on the human-AI economy, agentic systems, industrial value creation and Europe's competitiveness.",
+    "blurb_de": "Konferenz in Potsdam zur Mensch-KI-Ökonomie, zu agentischen Systemen, industrieller Wertschöpfung und der Wettbewerbsfähigkeit Europas."
+  },
+  {
     "id": "bitkom-ai-breakfast-2026-beneath-the-surface-berlin-2026",
     "title": "Bitkom AI Breakfast 2026 — Beneath the Surface",
     "date": "2026-12-02",
@@ -2919,5 +2940,485 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A hands-on evening in Cologne on AI-assisted coding, where attendees learn to build prototypes, landing pages and automations with AI.",
     "blurb_de": "Praxisabend in Köln zu KI-gestütztem Programmieren: Teilnehmende lernen, mit KI Prototypen, Landingpages und Automatisierungen zu bauen."
+  },
+  {
+    "id": "6-projektwerkstatt-robotik-und-ki-chemnitz-2026",
+    "title": "6. Projektwerkstatt Robotik und KI",
+    "date": "2026-12-03",
+    "time": "09:00–18:00",
+    "city": "Chemnitz",
+    "venue": "Chemnitz",
+    "format": "Workshop",
+    "topics": [
+      "Robotics",
+      "AI in manufacturing"
+    ],
+    "organiser": "Robotics Saxony",
+    "cost": "Not listed",
+    "url": "https://www.futuresax.de/events/veranstaltung/6-projektwerkstatt-robotik-und-ki",
+    "source": "hackevents.net",
+    "blurb": "A hands-on project workshop in Chemnitz on applying robotics and AI in Saxon manufacturing, with regional providers involved.",
+    "blurb_en": "A hands-on project workshop in Chemnitz on applying robotics and AI in Saxon manufacturing, with regional providers involved.",
+    "blurb_de": "Eine praktische Projektwerkstatt in Chemnitz zu Robotik und KI in der sächsischen Produktion, mit einbezogenen Anbietern aus der Region.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ai-builders-and-databases-munich-munich-2026",
+    "title": "AI Builders and Databases Munich",
+    "date": "2026-12-03",
+    "time": "18:30–21:30",
+    "city": "Munich",
+    "venue": "Munich, Munich, Germany",
+    "format": "Meetup",
+    "topics": [
+      "Real-time analytics",
+      "ClickHouse"
+    ],
+    "organiser": "ClickHouse Meetup Munich",
+    "cost": "Free",
+    "url": "https://www.meetup.com/clickhouse-meetup-munich/events/317202707/",
+    "source": "Meetup",
+    "blurb": "A Munich ClickHouse meetup for data and AI builders on real-time analytics at scale, with speakers to be announced.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Munich ClickHouse meetup for data and AI builders on real-time analytics at scale, with speakers to be announced.",
+    "blurb_de": "ClickHouse-Meetup München für Daten- und KI-Entwickelnde zu Echtzeitanalysen im großen Maßstab; die Referierenden werden noch bekanntgegeben."
+  },
+  {
+    "id": "ai-builders-hamburg-dec-3-hamburg-2026",
+    "title": "AI Builders Hamburg - Dec 3",
+    "date": "2026-12-03",
+    "time": "18:30–22:00",
+    "city": "Hamburg",
+    "venue": "House of AI Hamburg, Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "AI dev tools",
+      "RAG",
+      "AI agents"
+    ],
+    "organiser": "AI Builders",
+    "cost": "Free",
+    "url": "https://luma.com/hamburg-dec3",
+    "source": "hackevents.net",
+    "blurb": "An informal Hamburg meetup for AI builders on dev tools, agent frameworks, RAG and vibe coding, with live demos.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An informal Hamburg meetup for AI builders on dev tools, agent frameworks, RAG and vibe coding, with live demos.",
+    "blurb_de": "Informelles Hamburger Treffen für KI-Entwickelnde zu Dev-Tools, Agent-Frameworks, RAG und Vibe Coding, mit Live-Demos."
+  },
+  {
+    "id": "ai-hub-community-treffen-nurnberg-christmas-special-nuremberg-2026",
+    "title": "AI HUB Community-Treffen Nürnberg — Christmas Special",
+    "date": "2026-12-03",
+    "city": "Nuremberg",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Networking"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://aieventlist.ai/events/ai-hub-community-treffen-nuernberg-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "A free community and networking meetup of AI HUB Nürnberg as a Christmas special to close the year.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A free community and networking meetup of AI HUB Nürnberg as a Christmas special to close the year.",
+    "blurb_de": "Kostenloses Community- und Networking-Treffen von AI HUB Nürnberg als Weihnachtsspecial zum Jahresabschluss."
+  },
+  {
+    "id": "ai-in-customer-sales-from-inbox-to-erp-agentic-order-process-online-de-2026",
+    "title": "AI in Customer Sales: From Inbox to ERP, Agentic Order Processing",
+    "date": "2026-12-03",
+    "time": "13:00",
+    "city": "Online (DE)",
+    "venue": "Online",
+    "format": "Webinar",
+    "topics": [
+      "Agentic AI",
+      "Process automation"
+    ],
+    "organiser": "appliedAI",
+    "cost": "Not listed",
+    "url": "https://community.appliedai.de/networks/events/224952",
+    "source": "appliedai",
+    "blurb": "Online session on agentic AI for order processing, from inbox to ERP, with architecture and a live demo.",
+    "blurb_en": "Online session on agentic AI for order processing, from inbox to ERP, with architecture and a live demo.",
+    "blurb_de": "Online-Session zu agentischer KI für die Auftragsabwicklung vom Posteingang bis ins ERP, mit Architektur und Live-Demo.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "ai-nudge-hands-on-ki-gestalten-dusseldorf-2026",
+    "title": "ai/nudge – hands-on KI gestalten",
+    "date": "2026-12-03",
+    "time": "19:00–21:00",
+    "city": "Düsseldorf",
+    "venue": "Factory Campus, Erkrather Straße 401, 40231 Düsseldorf",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Teams and organisations"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.de/e/ainudge-hands-on-ki-gestalten-tickets-2003598476980",
+    "source": "Brainberg",
+    "blurb": "Hands-on workshop impulse for teams, communities and organisations that want to shape AI, at Factory Campus in Düsseldorf on 3 December.",
+    "blurb_en": "Hands-on workshop impulse for teams, communities and organisations that want to shape AI, at Factory Campus in Düsseldorf on 3 December.",
+    "blurb_de": "Praxisorientierter Workshop-Impuls für Teams, Communities und Organisationen, die KI gestalten wollen, am 3. Dezember in Düsseldorf.",
+    "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "ai-social-club-munich-munich-2026",
+    "title": "AI Social Club: Munich",
+    "date": "2026-12-03",
+    "time": "16:30–20:00",
+    "city": "Munich",
+    "venue": "25hours Hotel The Royal Bavarian, Bahnhofpl. 1, München-Ludwigsvorstadt-Isarvorstadt",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Networking"
+    ],
+    "organiser": "Vercel Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/vercel-ai-social-club-munich",
+    "source": "Luma",
+    "blurb": "A networking evening for the AI community in Munich, hosted by Vercel Events.",
+    "blurb_en": "A networking evening for the AI community in Munich, hosted by Vercel Events.",
+    "blurb_de": "Ein Netzwerkabend für die KI-Community in München, veranstaltet von Vercel Events.",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "beads-2-realtime-analytics-berlin-2026",
+    "title": "BEADS 2: Realtime Analytics",
+    "date": "2026-12-03",
+    "time": "18:00–22:00",
+    "city": "Berlin",
+    "venue": "BIFOLD (Berlin Institute for the Foundations of Learning and Data), Franklinstr. 28/29",
+    "format": "Meetup",
+    "topics": [
+      "Real-time analytics",
+      "Analytics databases"
+    ],
+    "organiser": "BEADS (Berlin Ecosystem for Analytics and Data Systems)",
+    "cost": "Free",
+    "url": "https://www.meetup.com/beads-berlin-ecosystem-for-analytics-and-data-systems/events/317393064/",
+    "source": "Meetup",
+    "blurb": "A BEADS meetup in Berlin on real-time analytics, co-organised with SAP, with talks from ClickHouse, SAP and HPI.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A BEADS meetup in Berlin on real-time analytics, co-organised with SAP, with talks from ClickHouse, SAP and HPI.",
+    "blurb_de": "BEADS-Meetup in Berlin zu Echtzeitanalysen, mit SAP mitorganisiert; Vorträge von ClickHouse, SAP und HPI."
+  },
+  {
+    "id": "december-open-source-meetup-zam-erlangen-2026",
+    "title": "December Open Source Meetup @ZAM",
+    "date": "2026-12-03",
+    "time": "18:00–21:00",
+    "city": "Erlangen",
+    "venue": "ZAM – Zentrum für Austausch und Machen, ZAM – Zentrum für Austausch und Machen, Hauptstraße 65-67, 91054",
+    "format": "Meetup",
+    "topics": [
+      "Open source",
+      "AI"
+    ],
+    "organiser": "Open Source Contributors Erlangen @ZAM",
+    "cost": "Free",
+    "url": "https://www.meetup.com/zam-open-source-contributors/events/317656537/",
+    "source": "Meetup",
+    "blurb": "Open source meetup in Erlangen with a talk on how AI is changing the rules of free software.",
+    "blurb_en": "Open source meetup in Erlangen with a talk on how AI is changing the rules of free software.",
+    "blurb_de": "Open-Source-Treffen in Erlangen mit einem Vortrag darüber, wie KI die Regeln freier Software verändert.",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "die-zukunft-des-transfers-karlsruhe-2026",
+    "title": "Die Zukunft des Transfers",
+    "date": "2026-12-03",
+    "time": "14:30–18:00",
+    "city": "Karlsruhe",
+    "venue": "FZI, Haid-und-Neu-Straße 10-14, 76133 Karlsruhe, Karlsruhe",
+    "format": "Meetup",
+    "topics": [
+      "Generative AI",
+      "Technology transfer"
+    ],
+    "organiser": "FZI Forschungszentrum Informatik",
+    "cost": "Not listed",
+    "url": "https://www.fzi.de/veranstaltungen/die-zukunft-des-transfers/",
+    "source": "hackevents.net",
+    "blurb": "A FZI Karlsruhe event on knowledge transfer in the era of generative AI, held as part of the TASTE transformation hub.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A FZI Karlsruhe event on knowledge transfer in the era of generative AI, held as part of the TASTE transformation hub.",
+    "blurb_de": "Ein Meetup des FZI Karlsruhe zum Wissenstransfer im Zeitalter generativer KI, veranstaltet im Rahmen des Transformationshubs TASTE."
+  },
+  {
+    "id": "dreams-disruption-annette-zimmermann-in-conversation-berlin-2026",
+    "title": "Dreams & Disruption: Annette Zimmermann in conversation",
+    "date": "2026-12-03",
+    "time": "20:00–22:00",
+    "city": "Berlin",
+    "venue": "Chapters Bookshop, Wilsnacker Str. 60, 10559 Berlin",
+    "format": "Meetup",
+    "topics": [
+      "Democratizing AI",
+      "Book talk"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.de/e/dreams-disruption-annette-zimmermann-in-conversation-tickets-2005024942577",
+    "source": "Brainberg",
+    "blurb": "A bookshop conversation in Berlin with Annette Zimmermann, Stephanie Hankey and Jaya Mirani about the book Democratizing AI.",
+    "blurb_en": "A bookshop conversation in Berlin with Annette Zimmermann, Stephanie Hankey and Jaya Mirani about the book Democratizing AI.",
+    "blurb_de": "Ein Gespräch in einer Berliner Buchhandlung mit Annette Zimmermann, Stephanie Hankey und Jaya Mirani über das Buch Democratizing AI.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "dvc-data-ai-lunch-hamburg-x-mas-edition-hamburg-2026",
+    "title": "DVC Data & AI Lunch Hamburg X-Mas Edition",
+    "date": "2026-12-03",
+    "time": "17:00–21:00",
+    "city": "Hamburg",
+    "venue": "Gerhart-Hauptmann-Platz, Hamburg",
+    "format": "Networking",
+    "topics": [
+      "Data and AI",
+      "Networking"
+    ],
+    "organiser": "Rouven Pampus",
+    "cost": "Not listed",
+    "url": "https://luma.com/5cf6w2av",
+    "source": "hackevents.net",
+    "blurb": "A Christmas-market lunch in Hamburg for conversations about data and AI, with sign-up to join.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Christmas-market lunch in Hamburg for conversations about data and AI, with sign-up to join.",
+    "blurb_de": "Ein Mittagessen auf dem Weihnachtsmarkt in Hamburg für Gespräche über Daten und KI; die Teilnahme erfordert eine Anmeldung."
+  },
+  {
+    "id": "ellis-sites-neurips-fest-2026-unit-freiburg-freiburg-2026",
+    "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Freiburg",
+    "date": "2026-12-03",
+    "city": "Freiburg",
+    "venue": "IMBIT, NEXUS lab, Freiburg",
+    "format": "Networking",
+    "topics": [
+      "Machine learning",
+      "AI research"
+    ],
+    "organiser": "ELLIS Sites",
+    "cost": "Not listed",
+    "url": "https://ellis.eu/events/ellis-sites-neurips-2026-freiburg",
+    "source": "ellis",
+    "blurb": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at the NEXUS lab in Freiburg, one of several decentralised events around NeurIPS.",
+    "blurb_en": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at the NEXUS lab in Freiburg, one of several decentralised events around NeurIPS.",
+    "blurb_de": "Posterrunde des ELLIS Sites NeurIPS Fest 2026 im NEXUS-Labor in Freiburg, eine von mehreren dezentralen Veranstaltungen rund um die NeurIPS-Konferenz.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "engineering-ai-agents-for-prod-where-lambda-microvms-change--hamburg-2026",
+    "title": "Engineering AI Agents for Prod. & Where Lambda MicroVMs Change Serverless MLOps",
+    "date": "2026-12-03",
+    "time": "18:00–21:00",
+    "city": "Hamburg",
+    "venue": "Netlight Consulting GmbH, Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Serverless MLOps"
+    ],
+    "organiser": "Hamburg AWS User Group",
+    "cost": "Free",
+    "url": "https://www.meetup.com/awsughh/events/316961040/",
+    "source": "Meetup",
+    "blurb": "A Hamburg AWS User Group meetup with two talks: engineering AI agents for production, and serverless MLOps with Lambda MicroVMs.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Hamburg AWS User Group meetup with two talks: engineering AI agents for production, and serverless MLOps with Lambda MicroVMs.",
+    "blurb_de": "Ein Treffen der Hamburg AWS User Group mit zwei Vorträgen: KI-Agenten produktionsreif entwickeln sowie serverloses MLOps mit Lambda MicroVMs."
+  },
+  {
+    "id": "german-legal-tech-summit-2026-hanover-2026",
+    "title": "German Legal Tech Summit 2026",
+    "date": "2026-12-03",
+    "city": "Hanover",
+    "venue": "Hannover",
+    "format": "Conference",
+    "topics": [
+      "Legal AI",
+      "Document intelligence",
+      "AI governance"
+    ],
+    "organiser": "DeutschlandKI (CC BY 4.0)",
+    "cost": "Not listed",
+    "url": "https://germanlegaltechsummit.com/",
+    "source": "DeutschlandKI (CC BY 4.0)",
+    "blurb": "A legal tech congress and trade exhibition in Hanover on agentic legal AI, document intelligence and AI governance.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A legal tech congress and trade exhibition in Hanover on agentic legal AI, document intelligence and AI governance.",
+    "blurb_de": "Ein Kongress und eine Fachmesse für Legal Tech in Hannover zu agentischer KI im Recht, Dokumentenintelligenz und KI-Governance."
+  },
+  {
+    "id": "industrial-ai-night-vol-1-munich-2026",
+    "title": "Industrial AI Night Vol. 1",
+    "date": "2026-12-03",
+    "time": "18:30–21:30",
+    "city": "Munich",
+    "venue": "Sandstraße 33, München",
+    "format": "Meetup",
+    "topics": [
+      "Industrial AI"
+    ],
+    "organiser": "Tacto",
+    "cost": "Not listed",
+    "url": "https://luma.com/tacto-uptu",
+    "source": "Luma",
+    "blurb": "An Industrial AI Night in Munich hosted by Tacto Technology.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An Industrial AI Night in Munich hosted by Tacto Technology.",
+    "blurb_de": "Eine Industrial AI Night in München, ausgerichtet von Tacto Technology."
+  },
+  {
+    "id": "ki-meetup-hannover-6-hanover-2026",
+    "title": "KI Meetup Hannover #6",
+    "date": "2026-12-03",
+    "time": "19:00–23:00",
+    "city": "Hanover",
+    "venue": "heise, Karl-Wiechert-Allee 10, 30625 Hannover",
+    "format": "Meetup",
+    "topics": [
+      "AI talks",
+      "AI community"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.de/e/ki-meetup-hannover-6-tickets-2003330386113",
+    "source": "Brainberg",
+    "blurb": "The sixth KI Meetup in Hanover, hosted at heise, with AI talks and exchange.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "The sixth KI Meetup in Hanover, hosted at heise, with AI talks and exchange.",
+    "blurb_de": "Das sechste KI-Meetup in Hannover, zu Gast bei heise, mit Vorträgen zu KI und Austausch."
+  },
+  {
+    "id": "microsoft-fabric-from-data-to-impact-eventbrite-registration-munich-2026",
+    "title": "Microsoft Fabric: From Data to Impact [Eventbrite Registration required]",
+    "date": "2026-12-03",
+    "time": "17:30–20:30",
+    "city": "Munich",
+    "venue": "Microsoft Deutschland, Walter-Gropius-Straße 5, 80807 München-Schwabing-Freimann, Germany",
+    "format": "Meetup",
+    "topics": [
+      "Microsoft Fabric",
+      "Data platforms"
+    ],
+    "organiser": "Global AI Munich",
+    "cost": "Free",
+    "url": "https://www.meetup.com/global-ai-munich/events/317529882/",
+    "source": "Meetup",
+    "blurb": "Evening meetup by Global AI Munich on Microsoft Fabric and the wider Microsoft data platform, at Microsoft Deutschland on 3 December; registration required.",
+    "blurb_en": "Evening meetup by Global AI Munich on Microsoft Fabric and the wider Microsoft data platform, at Microsoft Deutschland on 3 December; registration required.",
+    "blurb_de": "Abendliches Meetup von Global AI Munich zu Microsoft Fabric und der Microsoft-Datenplattform bei Microsoft Deutschland am 3. Dezember; Anmeldung erforderlich.",
+    "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "the-context-layer-for-ai-knowledge-graphs-semantic-layers-a--heidelberg-2026",
+    "title": "The Context Layer for AI: Knowledge Graphs, Semantic Layers & a Little Cheer",
+    "date": "2026-12-03",
+    "time": "18:30–21:30",
+    "city": "Heidelberg",
+    "venue": "Tink Tank Spaces | Co-Working (Landfried), EG, F-Section, Bergheimer Str. 147, 69115 Heidelberg, Germany",
+    "format": "Meetup",
+    "topics": [
+      "Knowledge graphs",
+      "Semantic layers",
+      "LLM"
+    ],
+    "organiser": "Knowledge Graph & AI Hub Heidelberg",
+    "cost": "Free",
+    "url": "https://www.meetup.com/heidelberg-knowledge-graph-ai-hub/events/317202808/",
+    "source": "Meetup",
+    "blurb": "An evening in Heidelberg on how knowledge graphs and semantic layers give AI the business context it needs to be trustworthy.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An evening in Heidelberg on how knowledge graphs and semantic layers give AI the business context it needs to be trustworthy.",
+    "blurb_de": "Ein Abend in Heidelberg darüber, wie Wissensgraphen und semantische Schichten der KI den geschäftlichen Kontext geben, den sie vertrauenswürdig macht."
+  },
+  {
+    "id": "the-delta-pitch-ai-edition-berlin-2026",
+    "title": "The Delta Pitch · AI Edition",
+    "date": "2026-12-03",
+    "time": "18:00–21:30",
+    "city": "Berlin",
+    "venue": "The Delta Campus, Berlin",
+    "format": "Conference",
+    "topics": [
+      "AI startups",
+      "Pitch competition"
+    ],
+    "organiser": "The Delta",
+    "cost": "Not listed",
+    "url": "https://luma.com/gd7vpmz5",
+    "source": "hackevents.net",
+    "blurb": "Fifteen AI ventures pitch for three minutes each to one jury, and three of them win a three-month residency at The Delta in Berlin.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Fifteen AI ventures pitch for three minutes each to one jury, and three of them win a three-month residency at The Delta in Berlin.",
+    "blurb_de": "Fünfzehn KI-Projekte präsentieren sich vor einer Jury jeweils drei Minuten lang; drei davon gewinnen einen dreimonatigen Aufenthalt im The Delta in Berlin."
+  },
+  {
+    "id": "the-town-hall-experience-berlin-2026",
+    "title": "The Town Hall Experience",
+    "date": "2026-12-03",
+    "time": "14:30–16:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Networking",
+    "topics": [
+      "AI",
+      "Community"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/the-townhall-experience",
+    "source": "hackevents.net",
+    "blurb": "Off-the-record open conversation in Berlin about how AI makes people feel, with no panel and no slides.",
+    "blurb_en": "Off-the-record open conversation in Berlin about how AI makes people feel, with no panel and no slides.",
+    "blurb_de": "Offene Gesprächsrunde in Berlin, ohne Panel und ohne Folien, über das Gefühl, das KI bei uns auslöst.",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "webinar-uberblick-beim-dickicht-an-juristischen-vorgaben-munich-2026",
+    "title": "Webinar: Überblick beim Dickicht an juristischen Vorgaben",
+    "date": "2026-12-03",
+    "time": "08:30–09:30",
+    "city": "Munich",
+    "venue": "Munich",
+    "format": "Webinar",
+    "topics": [
+      "AI regulation",
+      "Insurance"
+    ],
+    "organiser": "InsurTech Hub Munich",
+    "cost": "Not listed",
+    "url": "https://luma.com/sylnzp9z",
+    "source": "hackevents.net",
+    "blurb": "A 45-minute webinar giving an overview of the legal rules German insurers must follow when they work with AI.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A 45-minute webinar giving an overview of the legal rules German insurers must follow when they work with AI.",
+    "blurb_de": "Ein 45-minütiges Webinar mit einem Überblick über die rechtlichen Vorgaben, die Versicherer in Deutschland beim Einsatz von KI beachten müssen."
+  },
+  {
+    "id": "your-startup-on-aigude-ai-greater-visibility-new-opportuniti-online-de-2026",
+    "title": "Your Startup on aigude.ai Greater Visibility, New Opportunities",
+    "date": "2026-12-03",
+    "time": "12:00–12:45",
+    "city": "Online (DE)",
+    "format": "Webinar",
+    "topics": [
+      "AI startups",
+      "Startup visibility"
+    ],
+    "organiser": "hessian.AI",
+    "cost": "Not listed",
+    "url": "https://www.hessian.ai/event/your-startup-on-aigude-ai-greater-visibility-new-opportunities/",
+    "source": "hessian.AI",
+    "blurb": "A live online session showing AI startups how to use the aigude.ai platform to be found by partners and investors.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A live online session showing AI startups how to use the aigude.ai platform to be found by partners and investors.",
+    "blurb_de": "Eine Live-Session für KI-Startups, in der gezeigt wird, wie sie die Plattform aigude.ai nutzen, um von Partnern und Investoren gefunden zu werden."
   }
 ]

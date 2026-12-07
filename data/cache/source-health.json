@@ -2,7 +2,8 @@
 	"sources": {
 		"scrape:allai": {
 			"lastSuccess": "2026-12-07",
-			"consecutiveFailures": 0
+			"consecutiveFailures": 1,
+			"lastError": "HTTP 403"
 		},
 		"scrape:frankeundschwarz": {
 			"lastSuccess": "2026-12-07",
@@ -102,7 +103,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:munchen-ai-machine-learning-and-computer-vision-meetup": {
@@ -828,7 +829,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:prompting-lab": {
@@ -894,7 +895,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 170,
+			"lastCount": 171,
 			"lastCountDate": "2026-12-07"
 		},
 		"hackevents-data": {
@@ -938,7 +939,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 269,
+			"lastCount": 285,
 			"lastCountDate": "2026-12-07"
 		},
 		"luma-berlin": {
@@ -1200,7 +1201,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 154,
+			"lastCount": 160,
 			"lastCountDate": "2026-12-07"
 		},
 		"aieventlist-berlin": {
@@ -1222,7 +1223,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 16,
+			"lastCount": 17,
 			"lastCountDate": "2026-12-07"
 		},
 		"aieventlist-munich": {
@@ -1244,7 +1245,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 10,
+			"lastCount": 11,
 			"lastCountDate": "2026-12-07"
 		},
 		"aieventlist-frankfurt": {
@@ -1354,7 +1355,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 1016,
+			"lastCount": 1014,
 			"lastCountDate": "2026-12-07"
 		},
 		"devevents": {
@@ -1376,7 +1377,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 30,
+			"lastCount": 42,
 			"lastCountDate": "2026-12-07"
 		},
 		"confstech": {
@@ -1420,7 +1421,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 16,
+			"lastCount": 17,
 			"lastCountDate": "2026-12-07"
 		},
 		"gfw-warendorf": {
@@ -1442,7 +1443,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 10,
+			"lastCount": 12,
 			"lastCountDate": "2026-12-07"
 		},
 		"startupcity-hamburg": {
@@ -2080,7 +2081,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:mannheim-java-usergroup": {
@@ -2938,7 +2939,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:muenster-macht-agil": {
@@ -4478,7 +4479,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 3,
+			"lastCount": 5,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:berlinawsug": {
@@ -5272,7 +5273,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:wordpress-meetup-dortmund": {
@@ -5362,7 +5363,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-07",
-			"lastCount": 2,
+			"lastCount": 3,
 			"lastCountDate": "2026-12-07"
 		},
 		"meetup:dusseldorf-wordpress-meetup": {
@@ -6153,16 +6154,52 @@
 			"lastSuccess": "2026-12-07",
 			"lastCount": 1,
 			"lastCountDate": "2026-12-07"
+		},
+		"meetup:bitcoin-lab-berlin": {
+			"recentCounts": [
+				10
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-07",
+			"lastCount": 10,
+			"lastCountDate": "2026-12-07"
+		},
+		"meetup:ai-chill": {
+			"recentCounts": [
+				10
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-07",
+			"lastCount": 10,
+			"lastCountDate": "2026-12-07"
+		},
+		"meetup:data-science-regensburg": {
+			"recentCounts": [
+				1
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-07",
+			"lastCount": 1,
+			"lastCountDate": "2026-12-07"
+		},
+		"meetup:berlin-microsoft-azure-meetup": {
+			"recentCounts": [
+				1
+			],
+			"consecutiveFailures": 0,
+			"lastSuccess": "2026-12-07",
+			"lastCount": 1,
+			"lastCountDate": "2026-12-07"
 		}
 	},
 	"etags": {
 		"https://mcml.ai/events/index.xml": {
-			"etag": "\"1156-661ff5d6e86ad-gzip\"",
-			"lastModified": "Sun, 06 Dec 2026 23:21:12 GMT"
+			"etag": "\"1156-6620d55c844a4-gzip\"",
+			"lastModified": "Mon, 07 Dec 2026 16:01:13 GMT"
 		},
 		"https://www.lmu.de/de/newsroom/rss-feed-events.xml": {
-			"etag": "\"2bd1-661ebd24cd0dd-gzip\"",
-			"lastModified": "Sun, 06 Dec 2026 00:02:13 GMT"
+			"etag": "\"2b95-66205bab898a6-gzip\"",
+			"lastModified": "Mon, 07 Dec 2026 06:56:47 GMT"
 		},
 		"https://caiml.events/feed.xml": {
 			"etag": "\"6d19-660a3d1d973c0\"",
@@ -6172,38 +6209,38 @@
 			"etag": "\"f828732126cffc15be439bfd26d89a3c7163750f104714277a0cce01c27686b7\""
 		},
 		"https://aieventlist.ai/feed.xml": {
-			"etag": "W/\"6b14e48b-19ed9\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:59 GMT"
+			"etag": "W/\"6b165013-1b125\"",
+			"lastModified": "Mon, 07 Dec 2026 06:20:03 GMT"
 		},
 		"https://aieventlist.ai/cities/berlin/events.ics": {
-			"etag": "\"6b14e46f-2c56\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:31 GMT"
+			"etag": "\"6b164ff7-2fcb\"",
+			"lastModified": "Mon, 07 Dec 2026 06:19:35 GMT"
 		},
 		"https://aieventlist.ai/cities/munich/events.ics": {
-			"etag": "\"6b14e46f-1d48\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:31 GMT"
+			"etag": "\"6b164ff7-2066\"",
+			"lastModified": "Mon, 07 Dec 2026 06:19:35 GMT"
 		},
 		"https://aieventlist.ai/cities/frankfurt/events.ics": {
-			"etag": "\"6b14e470-b19\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:32 GMT"
+			"etag": "\"6b164ff8-b19\"",
+			"lastModified": "Mon, 07 Dec 2026 06:19:36 GMT"
 		},
 		"https://aieventlist.ai/cities/hamburg/events.ics": {
-			"etag": "\"6b14e470-5da\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:32 GMT"
+			"etag": "\"6b164ff8-5da\"",
+			"lastModified": "Mon, 07 Dec 2026 06:19:36 GMT"
 		},
 		"https://aieventlist.ai/cities/cologne/events.ics": {
-			"etag": "\"6b14e470-3a1\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:32 GMT"
+			"etag": "\"6b164ff8-3a1\"",
+			"lastModified": "Mon, 07 Dec 2026 06:19:36 GMT"
 		},
 		"https://agentconfs.com/feeds/all.ics": {
-			"etag": "\"9af316ff608cb0476455d14cb9809978\""
+			"etag": "\"15ab90a7eb681420ea10d504edb22010\""
 		},
 		"https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2026/data.json": {
 			"etag": "W/\"242010912ec8a33580bf7b8d96a28af619d1c0a6bbd82e307c5c06649dc960e4\""
 		},
 		"https://aieventlist.ai/cities/stuttgart/events.ics": {
-			"etag": "\"6b14e470-bc7\"",
-			"lastModified": "Sun, 06 Dec 2026 04:28:32 GMT"
+			"etag": "\"6b164ff8-bc7\"",
+			"lastModified": "Mon, 07 Dec 2026 06:19:36 GMT"
 		},
 		"https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/data.json": {
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
@@ -6211,7 +6248,7 @@
 	},
 	"pageHashes": {
 		"scrape:allai": "c5801c477787aea45dd988cb81715ca8b8f608f6",
-		"scrape:frankeundschwarz": "2956148c58b60af2666f208a2b3e5da7c11916b5",
+		"scrape:frankeundschwarz": "0c3f3ce3e787819e4df382714e69d4e4985a61c6",
 		"scrape:eventseye": "06c7084ef52ff8ff2f80992829984ba6b36a6052",
 		"scrape:conferenceindex": "a555c6663087180e28482eae0e04e7f8212bbbde",
 		"scrape:bifold": "6666b8fa58385baa2f806f31b6b98da7dbaa4fc9",

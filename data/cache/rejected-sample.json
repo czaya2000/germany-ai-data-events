@@ -64,24 +64,6 @@
 			]
 		},
 		{
-			"kept": "Hackers Want In. The EU Wants Secure Products",
-			"merged": "Munich | Hackers want in. The EU wants secure products.",
-			"date": "2026-12-16",
-			"sources": [
-				"devevents",
-				"hackevents-ai"
-			]
-		},
-		{
-			"kept": "Hackers Want In. The EU Wants Secure Products",
-			"merged": "Munich | Hackers want in. The EU wants secure products.",
-			"date": "2026-12-16",
-			"sources": [
-				"devevents",
-				"hackevents-data"
-			]
-		},
-		{
 			"kept": "Munich | Meet Nando, the Agent Who Ran Claude Community House in Barcelona",
 			"merged": "Claude Community House München 2026",
 			"date": "2026-12-08",
@@ -106,15 +88,6 @@
 			"sources": [
 				"agentconfs",
 				"hackevents-ai"
-			]
-		},
-		{
-			"kept": "AI hackathon @ reply",
-			"merged": "AI Hackathon",
-			"date": "2026-12-07",
-			"sources": [
-				"meetup:maikers-ai-community",
-				"brainberg"
 			]
 		},
 		{
@@ -178,6 +151,15 @@
 			"sources": [
 				"meetup:lorawan-leipzig-usergroup",
 				"brainberg"
+			]
+		},
+		{
+			"kept": "AI Series: Google DeepMind - Nenad Tomasev",
+			"merged": "BLISS AI Speaker Series: Nenad Tomasev (Google DeepMind) — Agentic Web",
+			"date": "2027-01-26",
+			"sources": [
+				"meetup:bliss-speaker-series",
+				"aieventlist-berlin"
 			]
 		},
 		{
@@ -304,6 +286,15 @@
 			"sources": [
 				"meetup:ai-nights-nurnberg",
 				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "Munich | Hackers want in. The EU wants secure products.",
+			"merged": "Hackers Want In. The EU Wants Secure Products",
+			"date": "2026-12-16",
+			"sources": [
+				"hackevents-ai",
+				"brainberg"
 			]
 		}
 	],

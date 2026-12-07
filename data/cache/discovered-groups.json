@@ -1644,6 +1644,34 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-05"
+		},
+		"bitcoin-lab-berlin": {
+			"firstSeen": "2026-12-07",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-07"
+		},
+		"ai-chill": {
+			"firstSeen": "2026-12-07",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-07"
+		},
+		"data-science-regensburg": {
+			"firstSeen": "2026-12-07",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-07"
+		},
+		"berlin-microsoft-azure-meetup": {
+			"firstSeen": "2026-12-07",
+			"via": "meetup:graphdb-dach",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-07"
 		}
 	}
 }
