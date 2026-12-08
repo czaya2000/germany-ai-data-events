@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"lastMissingCheck": "2026-12-07",
+	"lastMissingCheck": "2026-12-08",
 	"entries": {
 		"u:luma.com/jv1s3hge": {
 			"decision": "accepted",
@@ -32,74 +32,6 @@
 			"end": "2026-12-04",
 			"sources": [
 				"hackevents-ai"
-			],
-			"missingDays": 0
-		},
-		"u:eventbrite/2003969207846": {
-			"decision": "accepted",
-			"eventId": "ai-monday-x-planetarium-berlin-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-30",
-			"end": "2026-11-30",
-			"sources": [
-				"brainberg"
-			],
-			"missingDays": 0
-		},
-		"t:ai monday x planetarium|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "ai-monday-x-planetarium-berlin-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"brainberg"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/berlin-amazon-web-services-meetup-group/events/317310661": {
-			"decision": "accepted",
-			"eventId": "aws-wug-berlin-event-beyond-the-prompt-building-deploying-go-berlin-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-30",
-			"end": "2026-11-30",
-			"sources": [
-				"meetup:berlin-amazon-web-services-meetup-group",
-				"brainberg"
-			],
-			"missingDays": 0
-		},
-		"t:aws wug beyond prompt building deploying governing ai|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "aws-wug-berlin-event-beyond-the-prompt-building-deploying-go-berlin-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"meetup:berlin-amazon-web-services-meetup-group",
-				"brainberg"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/wwjlcdft": {
-			"decision": "accepted",
-			"eventId": "berlin-health-ai-night-sovereign-ai-for-health-data-berlin-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-30",
-			"end": "2026-11-30",
-			"sources": [
-				"luma-berlin"
-			],
-			"missingDays": 0
-		},
-		"t:health ai night sovereign ai health data|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "berlin-health-ai-night-sovereign-ai-for-health-data-berlin-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"luma-berlin"
 			],
 			"missingDays": 0
 		},
@@ -145,119 +77,6 @@
 			"end": "2026-12-04",
 			"sources": [
 				"agentconfs"
-			],
-			"missingDays": 0
-		},
-		"u:luma.com/claude-dhp9": {
-			"decision": "accepted",
-			"eventId": "hamburg-claude-code-build-day-hamburg-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-30",
-			"end": "2026-11-30",
-			"sources": [
-				"luma-hamburg",
-				"hackevents-ai"
-			],
-			"missingDays": 0
-		},
-		"t:claude code build day|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "hamburg-claude-code-build-day-hamburg-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"luma-hamburg",
-				"hackevents-ai"
-			],
-			"missingDays": 0
-		},
-		"u:hackevents.net/de/events/hamburg-claude-code-build-day-siv1yx1p": {
-			"decision": "accepted",
-			"eventId": "hamburg-claude-code-build-day-hamburg-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"luma-hamburg",
-				"hackevents-ai"
-			],
-			"missingDays": 0
-		},
-		"u:aieventlist.ai/events/ki-ringvorlesung-nuernberg-04-2026": {
-			"decision": "accepted",
-			"eventId": "ki-ringvorlesung-nurnberg-04-ethik-bias-und-recht-ki-regulie-nuremberg-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-30",
-			"end": "2026-11-30",
-			"sources": [
-				"aieventlist-europe"
-			],
-			"missingDays": 0
-		},
-		"t:ki ringvorlesung nurnberg ethik bias recht ki regulieren|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "ki-ringvorlesung-nurnberg-04-ethik-bias-und-recht-ki-regulie-nuremberg-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"aieventlist-europe"
-			],
-			"missingDays": 0
-		},
-		"u:mcml.ai/events/2026-11-30-online-ml-school": {
-			"decision": "accepted",
-			"eventId": "online-machine-learning-school-online-de-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-30",
-			"end": "2026-11-30",
-			"sources": [
-				"mcml"
-			],
-			"missingDays": 0
-		},
-		"t:machine learning school|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "online-machine-learning-school-online-de-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"mcml"
-			],
-			"missingDays": 0
-		},
-		"u:startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/palatina-cyberforum-startup-pitch-night-kuenstliche-intelligenz-software": {
-			"decision": "accepted",
-			"eventId": "palatina-cyberforum-startup-pitch-night-kunstliche-intellige-heidelberg-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-30",
-			"end": "2026-11-30",
-			"sources": [
-				"hackevents-ai"
-			],
-			"missingDays": 0
-		},
-		"u:hackevents.net/de/events/palatina-cyberforum-startup-pitch-night-k-nstliche-intelligenz-software-wngo0bat": {
-			"decision": "accepted",
-			"eventId": "palatina-cyberforum-startup-pitch-night-kunstliche-intellige-heidelberg-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"hackevents-ai"
-			],
-			"missingDays": 0
-		},
-		"t:palatina cyberforum startup pitch night kunstliche intelligenz software|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "palatina-cyberforum-startup-pitch-night-kunstliche-intellige-heidelberg-2026",
-			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
-			"end": "2026-11-30",
-			"sources": [
-				"hackevents-ai"
 			],
 			"missingDays": 0
 		},
@@ -318,8 +137,8 @@
 			"decision": "accepted",
 			"eventId": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
-			"end": "2027-03-05",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-02",
 			"sources": [
 				"hackevents-ai",
 				"aieventlist-cologne",
@@ -1066,7 +885,7 @@
 			"decision": "accepted",
 			"eventId": "7th-frankfurt-meetup-prompts-are-not-controls-governing-agen-frankfurt-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:the-test-tribe-frankfurt-meetup",
@@ -2192,8 +2011,8 @@
 			"decision": "accepted",
 			"eventId": "claude-community-house-munchen-2026-munich-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-05",
-			"end": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-10",
 			"sources": [
 				"aieventlist-munich",
 				"aieventlist-europe",
@@ -2217,7 +2036,7 @@
 			"decision": "accepted",
 			"eventId": "five2nine-ai-in-banking-meetup-frankfurt-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-frankfurt"
@@ -2239,7 +2058,7 @@
 			"decision": "accepted",
 			"eventId": "monster-meeting-rhein-main-dezember-2026-frankfurt-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:pass-usergroup-rhein-main",
@@ -2298,7 +2117,7 @@
 			"decision": "accepted",
 			"eventId": "munich-claude-conversation-munich-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-munich"
@@ -2320,7 +2139,7 @@
 			"decision": "accepted",
 			"eventId": "unconference-special-edition-engineering-product-gtm-beyond-berlin-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"hackevents-ai",
@@ -2356,7 +2175,7 @@
 			"decision": "accepted",
 			"eventId": "bba-ki-konferenz-2026-berlin-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"deutschlandki"
@@ -2378,7 +2197,7 @@
 			"decision": "accepted",
 			"eventId": "coffee-code-10-berlin-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"hackevents-ai",
@@ -2412,7 +2231,7 @@
 			"decision": "accepted",
 			"eventId": "kunstliche-intelligenz-in-der-medizintechnik-wie-geht-das-re-online-de-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"bwcon",
@@ -2470,7 +2289,7 @@
 			"decision": "accepted",
 			"eventId": "port-of-entry-building-ai-in-hamburg-hamburg-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"hackevents-ai"
@@ -2503,7 +2322,7 @@
 			"decision": "accepted",
 			"eventId": "practical-ai-exchange-real-use-cases-failures-best-practices-freiburg-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:auditing-ai-beyond-the-prompt",
@@ -2527,7 +2346,7 @@
 			"decision": "accepted",
 			"eventId": "pydata-global-2026-online-de-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:pydata-berlin",
@@ -2583,7 +2402,7 @@
 			"decision": "accepted",
 			"eventId": "agents-dragons-workshop-once-upon-agentic-ai-munster-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:aws-usergroup-munsterland",
@@ -2607,7 +2426,7 @@
 			"decision": "accepted",
 			"eventId": "betreute-intelligenz-am-vormittag-freeflow-furth-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:betreute-intelligenz",
@@ -2646,7 +2465,7 @@
 			"decision": "accepted",
 			"eventId": "dec-10-ai-ml-and-computer-vision-meetup-online-de-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -2668,7 +2487,7 @@
 			"decision": "accepted",
 			"eventId": "issue-rein-pull-request-raus-ein-net-erp-gebaut-von-einem-ki-karlsruhe-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:net-user-group-karlsruhe",
@@ -2741,7 +2560,7 @@
 			"decision": "accepted",
 			"eventId": "ki-com-summit-2026-munich-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"aieventlist-munich",
@@ -2765,7 +2584,7 @@
 			"decision": "accepted",
 			"eventId": "ki-com-summit-2026-munich-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"aieventlist-munich",
@@ -2789,7 +2608,7 @@
 			"decision": "accepted",
 			"eventId": "prozessautomatisierung-mit-ki-in-3-stunden-zum-ersten-eigene-frankfurt-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:main-valley",
@@ -2825,7 +2644,7 @@
 			"decision": "accepted",
 			"eventId": "tbd-combination-of-several-sessions-konigswinter-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:pass-microsoft-data-platform-usergroup-rheinland",
@@ -2865,7 +2684,7 @@
 			"decision": "accepted",
 			"eventId": "titel-techgarden-2-ki-fur-bim-und-ifc-der-praxistest-frankfurt-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"hackevents-ai"
@@ -2887,7 +2706,7 @@
 			"decision": "accepted",
 			"eventId": "wids-munich-2026-women-in-data-science-munich-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"aieventlist-munich",
@@ -2911,7 +2730,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-coding-studio-hamburg-2026-2026-12-13",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-13",
 			"sources": [
 				"hackevents-ai"
@@ -2944,7 +2763,7 @@
 			"decision": "accepted",
 			"eventId": "ai-agents-in-action-brunch-build-at-extrablatt-bockenheimer--frankfurt-2026-2026-12-13",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-13",
 			"sources": [
 				"meetup:ai-agenten-frankfurt",
@@ -2983,7 +2802,7 @@
 			"decision": "accepted",
 			"eventId": "ki-ringvorlesung-nurnberg-05-quantencomputing-und-ki-nuremberg-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-14",
 			"sources": [
 				"aieventlist-europe"
@@ -3005,7 +2824,7 @@
 			"decision": "accepted",
 			"eventId": "who-s-listening-levels-of-automation-for-ai-that-hears-stude-munich-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-14",
 			"sources": [
 				"mcml"
@@ -3027,7 +2846,7 @@
 			"decision": "accepted",
 			"eventId": "a-cncf-xmas-present-new-location-unlocked-with-mr-anderson-d-freiburg-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:docker-black-forest",
@@ -3051,7 +2870,7 @@
 			"decision": "accepted",
 			"eventId": "ai-builders-monthly-berlin-berlin-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"brainberg",
@@ -3075,7 +2894,7 @@
 			"decision": "accepted",
 			"eventId": "ai-series-microsoft-ida-momennejad-berlin-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:bliss-speaker-series",
@@ -3149,7 +2968,7 @@
 			"decision": "accepted",
 			"eventId": "digital-ai-cafe-by-hessian-ai-service-center-every-1st-and-3-online-de-2026-2026-12-15",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"hessian-ai"
@@ -3171,7 +2990,7 @@
 			"decision": "accepted",
 			"eventId": "infrastructure-to-keep-ai-running-5-infrastructure-security-berlin-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"hackevents-ai",
@@ -3207,7 +3026,7 @@
 			"decision": "accepted",
 			"eventId": "nrw-hub-battle-ki-spezial-munster-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"hackevents-ai"
@@ -3240,7 +3059,7 @@
 			"decision": "accepted",
 			"eventId": "stuttgart-claude-workshop-stuttgart-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"hackevents-ai",
@@ -3276,7 +3095,7 @@
 			"decision": "accepted",
 			"eventId": "talk-max-hellrigel-holderbaum-about-instrumental-convergence-nuremberg-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"hackevents-ai"
@@ -3309,7 +3128,7 @@
 			"decision": "accepted",
 			"eventId": "12-save-the-date-leipzig-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:ai-school-leipzig",
@@ -3349,7 +3168,7 @@
 			"decision": "accepted",
 			"eventId": "40-ccdd-tdd-mit-ki-dortmund-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:ccdd-conciso-coding-dojo-dortmund",
@@ -3373,7 +3192,7 @@
 			"decision": "accepted",
 			"eventId": "bwcon-ki-pioniere-von-der-ki-nutzung-zur-echten-entlastung-i-berlin-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"bwcon",
@@ -3409,7 +3228,7 @@
 			"decision": "accepted",
 			"eventId": "ki-party-100-events-betreute-intelligenz-nuremberg-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:betreute-intelligenz",
@@ -3445,7 +3264,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-coding-studio-hamburg-2026-2026-12-19",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-19",
 			"sources": [
 				"meetup:ai-beavers"
@@ -3472,7 +3291,7 @@
 			"sources": [
 				"meetup:ai-beavers"
 			],
-			"missingDays": 5
+			"missingDays": 6
 		},
 		"t:agentic coding studio|2027-01-02": {
 			"decision": "accepted",
@@ -3489,7 +3308,7 @@
 			"decision": "accepted",
 			"eventId": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-06",
 			"sources": [
 				"meetup:pirateskills",
@@ -3525,7 +3344,7 @@
 			"decision": "accepted",
 			"eventId": "ki-ringvorlesung-nurnberg-06-ki-und-die-arbeitswelt-von-morg-nuremberg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-11",
 			"sources": [
 				"aieventlist-europe"
@@ -3547,7 +3366,7 @@
 			"decision": "accepted",
 			"eventId": "ai-series-ucl-robert-mccarthy-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-12",
 			"sources": [
 				"meetup:bliss-speaker-series",
@@ -3619,7 +3438,7 @@
 			"decision": "accepted",
 			"eventId": "ai-woman-nights-nurnberg-02-live-uber-den-dachern-nuremberg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-12",
 			"sources": [
 				"aieventlist-europe"
@@ -3641,7 +3460,7 @@
 			"decision": "accepted",
 			"eventId": "ki-ist-changemanagement-akzeptanz-fur-ki-schaffen-und-mitarb-warendorf-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-14",
 			"sources": [
 				"hackevents-ai",
@@ -3675,7 +3494,7 @@
 			"decision": "accepted",
 			"eventId": "dld-munich-2027-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-16",
 			"sources": [
 				"aieventlist-munich",
@@ -3699,7 +3518,7 @@
 			"decision": "accepted",
 			"eventId": "jan-14-mcp-agents-and-skills-meetup-online-de-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-14",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -3726,7 +3545,7 @@
 			"sources": [
 				"meetup:ai-beavers"
 			],
-			"missingDays": 3
+			"missingDays": 4
 		},
 		"t:agentic coding studio|2027-01-16": {
 			"decision": "accepted",
@@ -3743,7 +3562,7 @@
 			"decision": "accepted",
 			"eventId": "cambridge-meets-mcml-4-day-al-hackathon-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-17",
 			"sources": [
 				"mcml"
@@ -3765,7 +3584,7 @@
 			"decision": "accepted",
 			"eventId": "fme-in-a-nutshell-datenintegration-leicht-gemacht-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-23",
 			"sources": [
 				"hackevents-data"
@@ -3858,7 +3677,7 @@
 			"decision": "accepted",
 			"eventId": "9-ki-stammtisch-bonn-bonn-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-21",
 			"sources": [
 				"meetup:bonner-ki-meetup",
@@ -3894,7 +3713,7 @@
 			"decision": "accepted",
 			"eventId": "dvc-data-ai-lunch-meetup-hamburg-hamburg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-21",
 			"sources": [
 				"hackevents-ai",
@@ -3963,7 +3782,7 @@
 			"decision": "accepted",
 			"eventId": "ai-series-google-deepmind-nenad-tomasev-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-26",
 			"sources": [
 				"meetup:bliss-speaker-series",
@@ -4000,7 +3819,7 @@
 			"decision": "accepted",
 			"eventId": "bliss-ai-speaker-series-agentic-web-opportunities-and-challe-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-26",
 			"sources": [
 				"hackevents-ai"
@@ -4033,7 +3852,7 @@
 			"decision": "accepted",
 			"eventId": "ai-mavericks-2-wo-ki-transformation-ehrlich-verhandelt-wird--hamburg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-27",
 			"sources": [
 				"hackevents-ai"
@@ -4066,7 +3885,7 @@
 			"decision": "accepted",
 			"eventId": "ki-und-cyber-sicherheit-warendorf-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-28",
 			"sources": [
 				"hackevents-ai",
@@ -4100,7 +3919,7 @@
 			"decision": "accepted",
 			"eventId": "ai-nights-inspire-07-relaunch-nuremberg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-28",
 			"sources": [
 				"meetup:ai-nights-nurnberg",
@@ -4148,7 +3967,7 @@
 			"decision": "accepted",
 			"eventId": "kiss-empfangt-sustainable-industry-4-0-and-iot-stuttgart-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-28",
 			"sources": [
 				"meetup:stuttgart-industrie-4-0-und-iot-meetup",
@@ -4184,7 +4003,7 @@
 			"decision": "accepted",
 			"eventId": "ai-series-anthropic-pavel-izmailov-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-02",
 			"sources": [
 				"meetup:bliss-speaker-series",
@@ -4208,7 +4027,7 @@
 			"decision": "accepted",
 			"eventId": "learntec-2027-karlsruhe-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-04",
 			"sources": [
 				"deutschlandki"
@@ -4230,7 +4049,7 @@
 			"decision": "accepted",
 			"eventId": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2027-2027-02-02",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-02",
 			"sources": [
 				"meetup:pirateskills",
@@ -4266,7 +4085,7 @@
 			"decision": "accepted",
 			"eventId": "werkstatt-ai-act-ki-rechtskonform-einsetzen-leipzig-leipzig-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-03",
 			"sources": [
 				"aieventlist-europe"
@@ -4288,7 +4107,7 @@
 			"decision": "accepted",
 			"eventId": "future-of-ai-dinner-hamburg-nach-davos-hamburg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-03",
 			"sources": [
 				"hackevents-ai"
@@ -4321,7 +4140,7 @@
 			"decision": "accepted",
 			"eventId": "air-street-munich-ai-meetup-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-16",
 			"sources": [
 				"hackevents-ai"
@@ -4354,7 +4173,7 @@
 			"decision": "accepted",
 			"eventId": "ki-werkstatt-im-kreis-warendorf-zu-gast-bei-unternehmensnach-warendorf-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-18",
 			"sources": [
 				"gfw-warendorf"
@@ -4376,7 +4195,7 @@
 			"decision": "accepted",
 			"eventId": "autoresearch-berlin-conference-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-19",
 			"sources": [
 				"brainberg"
@@ -4398,7 +4217,7 @@
 			"decision": "accepted",
 			"eventId": "sql-server-konferenz-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-24",
 			"sources": [
 				"hackevents-data"
@@ -4431,7 +4250,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-ai-dach-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-24",
 			"sources": [
 				"aieventlist-berlin"
@@ -4476,7 +4295,7 @@
 			"decision": "accepted",
 			"eventId": "case-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-25",
 			"sources": [
 				"agentconfs"
@@ -4498,7 +4317,7 @@
 			"decision": "accepted",
 			"eventId": "case-2027-the-conference-on-agentic-software-engineering-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-25",
 			"sources": [
 				"aieventlist-berlin"
@@ -4520,7 +4339,7 @@
 			"decision": "accepted",
 			"eventId": "prompt-ux-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-25",
 			"sources": [
 				"agentconfs",
@@ -4568,7 +4387,7 @@
 			"decision": "accepted",
 			"eventId": "german-data-science-days-2027-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-26",
 			"sources": [
 				"deutschlandki"
@@ -4590,7 +4409,7 @@
 			"decision": "accepted",
 			"eventId": "auto-ai-europe-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-02",
 			"sources": [
 				"agentconfs"
@@ -4612,7 +4431,7 @@
 			"decision": "accepted",
 			"eventId": "ki-x-pr-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-03",
 			"sources": [
 				"deutschlandki",
@@ -4660,7 +4479,7 @@
 			"decision": "accepted",
 			"eventId": "esri-konferenz-2027-bonn-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-04",
 			"sources": [
 				"deutschlandki"
@@ -4682,7 +4501,7 @@
 			"decision": "accepted",
 			"eventId": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2027-2027-03-03",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-03",
 			"sources": [
 				"meetup:pirateskills",
@@ -4718,7 +4537,7 @@
 			"decision": "accepted",
 			"eventId": "ai-agents-summit-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-11",
 			"sources": [
 				"hackevents-ai",
@@ -4753,7 +4572,7 @@
 			"decision": "accepted",
 			"eventId": "ai-nights-inspire-08-spring-nuremberg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-11",
 			"sources": [
 				"meetup:ai-nights-nurnberg",
@@ -4777,7 +4596,7 @@
 			"decision": "accepted",
 			"eventId": "ai-nights-inspire-08-spring-nuremberg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-04",
 			"sources": [
 				"meetup:ai-nights-nurnberg",
@@ -4801,7 +4620,7 @@
 			"decision": "accepted",
 			"eventId": "enterprise-ai-europe-2027-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-16",
 			"sources": [
 				"agentconfs"
@@ -4823,7 +4642,7 @@
 			"decision": "accepted",
 			"eventId": "embedded-world-2027-nuremberg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-18",
 			"sources": [
 				"deutschlandki"
@@ -4845,7 +4664,7 @@
 			"decision": "accepted",
 			"eventId": "logimat-2027-stuttgart-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-18",
 			"sources": [
 				"deutschlandki"
@@ -4867,7 +4686,7 @@
 			"decision": "accepted",
 			"eventId": "wirtschaftswoche-ki-im-mittelstand-2027-dusseldorf-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-17",
 			"sources": [
 				"deutschlandki"
@@ -4889,7 +4708,7 @@
 			"decision": "accepted",
 			"eventId": "bitkom-transform-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-18",
 			"sources": [
 				"deutschlandki"
@@ -4911,7 +4730,7 @@
 			"decision": "accepted",
 			"eventId": "data-festival-2027-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-18",
 			"sources": [
 				"deutschlandki",
@@ -5406,7 +5225,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"hackevents-ai",
@@ -5442,7 +5261,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"hackevents-ai"
@@ -5511,7 +5330,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"hackevents-ai"
@@ -5580,7 +5399,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:decentralized-trust-ruhrgebiet"
@@ -5662,7 +5481,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-12",
 			"sources": [
 				"hackevents-ai"
@@ -5695,7 +5514,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-13",
 			"sources": [
 				"hackevents-ai"
@@ -5728,7 +5547,7 @@
 			"decision": "rejected",
 			"reason": "unclear",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"hackevents-ai"
@@ -5821,7 +5640,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-16",
 			"sources": [
 				"meetup:ksug-in"
@@ -5843,7 +5662,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-20",
 			"sources": [
 				"hackevents-data"
@@ -5920,7 +5739,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-08",
 			"sources": [
 				"hackevents-ai"
@@ -5953,7 +5772,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-15",
 			"sources": [
 				"hackevents-ai"
@@ -5986,7 +5805,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-22",
 			"sources": [
 				"hackevents-ai"
@@ -6019,7 +5838,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-26",
 			"sources": [
 				"hackevents-data"
@@ -6052,7 +5871,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-29",
 			"sources": [
 				"hackevents-ai"
@@ -6085,7 +5904,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-05",
 			"sources": [
 				"meetup:java-user-group-hannover"
@@ -6107,7 +5926,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-29",
 			"sources": [
 				"meetup:hannover-python-meetup"
@@ -6129,7 +5948,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-05",
 			"sources": [
 				"hackevents-ai"
@@ -6162,7 +5981,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-09",
 			"sources": [
 				"brainberg"
@@ -6184,7 +6003,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-12",
 			"sources": [
 				"hackevents-ai"
@@ -6217,7 +6036,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-19",
 			"sources": [
 				"hackevents-ai"
@@ -6250,7 +6069,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-26",
 			"sources": [
 				"hackevents-ai"
@@ -6283,7 +6102,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-05",
 			"sources": [
 				"meetup:java-user-group-hannover"
@@ -6305,7 +6124,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-27",
 			"sources": [
 				"brainberg"
@@ -6360,7 +6179,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-05",
 			"sources": [
 				"hackevents-ai"
@@ -6393,7 +6212,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-12",
 			"sources": [
 				"hackevents-data"
@@ -6426,7 +6245,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-12",
 			"sources": [
 				"hackevents-data"
@@ -6459,7 +6278,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-12",
 			"sources": [
 				"hackevents-ai"
@@ -6492,7 +6311,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-17",
 			"sources": [
 				"hackevents-ai",
@@ -6526,7 +6345,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-19",
 			"sources": [
 				"hackevents-ai"
@@ -6825,7 +6644,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"hackevents-ai"
@@ -6858,7 +6677,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-07",
 			"sources": [
 				"meetup:betreute-intelligenz",
@@ -6894,7 +6713,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-19",
 			"sources": [
 				"meetup:digital-craftsmanship-nordoberpfalz"
@@ -6916,7 +6735,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-26",
 			"sources": [
 				"hackevents-ai"
@@ -6949,7 +6768,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-09",
 			"sources": [
 				"meetup:bliss-speaker-series"
@@ -6971,7 +6790,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-04",
 			"sources": [
 				"meetup:betreute-intelligenz",
@@ -7044,7 +6863,7 @@
 			"decision": "accepted",
 			"eventId": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"hackevents-ai",
@@ -7207,7 +7026,7 @@
 			"decision": "accepted",
 			"eventId": "claude-meetup-dezember-frankfurt-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-05",
 			"sources": [
 				"hackevents-ai",
@@ -7349,7 +7168,7 @@
 			"decision": "accepted",
 			"eventId": "aws-user-group-berlin-session-december-2026-berlin-2026",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:berlinawsug",
@@ -7389,7 +7208,7 @@
 			"decision": "accepted",
 			"eventId": "robotics-physical-ai-club-hamburg-2026",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"hackevents-ai"
@@ -7422,7 +7241,7 @@
 			"decision": "accepted",
 			"eventId": "funf-wege-dein-team-zu-ruinieren-fuhrung-in-zeiten-von-agent-dortmund-2026",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:rethinking-ai-at-work",
@@ -7446,7 +7265,7 @@
 			"decision": "accepted",
 			"eventId": "jan-21-ai-ml-and-computer-vision-meetup-online-de-2027",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-21",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -7468,7 +7287,7 @@
 			"decision": "accepted",
 			"eventId": "jan-27-physical-ai-ml-and-computer-vision-meetup-purpose-bui-online-de-2027",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-27",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -7490,7 +7309,7 @@
 			"decision": "accepted",
 			"eventId": "ki-sprechstunde-in-45-minuten-orientierung-fur-den-erfolgrei-online-de-2027",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-28",
 			"sources": [
 				"bwcon",
@@ -7526,7 +7345,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-coding-studio-hamburg-2027-2027-01-30",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-30",
 			"sources": [
 				"meetup:ai-beavers"
@@ -7548,7 +7367,7 @@
 			"decision": "accepted",
 			"eventId": "feb-10-physical-ai-meetup-robot-brains-and-models-online-de-2027",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-10",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -7570,7 +7389,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-coding-studio-hamburg-2027-2027-02-13",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-13",
 			"sources": [
 				"meetup:ai-beavers"
@@ -7592,7 +7411,7 @@
 			"decision": "accepted",
 			"eventId": "ki-sprechstunde-in-45-minuten-orientierung-fur-den-erfolgrei-online-de-2027-2027-02-25",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-25",
 			"sources": [
 				"bwcon",
@@ -7628,7 +7447,7 @@
 			"decision": "accepted",
 			"eventId": "ki-sprechstunde-in-45-minuten-orientierung-fur-den-erfolgrei-online-de-2027-2027-03-18",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-18",
 			"sources": [
 				"bwcon",
@@ -7741,7 +7560,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:leipzig-python-user-group",
@@ -7765,7 +7584,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:domain-driven-design-rhein-main",
@@ -7789,7 +7608,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:the-test-tribe-frankfurt-meetup"
@@ -7812,7 +7631,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:pycologne",
@@ -7836,7 +7655,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -7858,7 +7677,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:rust-berlin"
@@ -7880,7 +7699,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-31",
 			"sources": [
 				"meetup:rust-berlin"
@@ -7902,7 +7721,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-12",
 			"sources": [
 				"meetup:leipzig-python-user-group"
@@ -7924,7 +7743,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-13",
 			"sources": [
 				"meetup:pycologne"
@@ -7946,7 +7765,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-15",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -7968,7 +7787,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-14",
 			"sources": [
 				"meetup:rust-berlin"
@@ -7990,7 +7809,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-20",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -8012,7 +7831,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-22",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -8034,7 +7853,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-27",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -8056,7 +7875,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-28",
 			"sources": [
 				"meetup:rust-berlin"
@@ -8078,7 +7897,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-09",
 			"sources": [
 				"meetup:leipzig-python-user-group"
@@ -8100,7 +7919,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-10",
 			"sources": [
 				"meetup:pycologne"
@@ -8122,7 +7941,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-11",
 			"sources": [
 				"meetup:rust-berlin"
@@ -8144,7 +7963,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-18",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -8166,7 +7985,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-25",
 			"sources": [
 				"meetup:rust-berlin"
@@ -8188,7 +8007,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-09",
 			"sources": [
 				"meetup:leipzig-python-user-group"
@@ -8210,7 +8029,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-10",
 			"sources": [
 				"meetup:pycologne"
@@ -8232,7 +8051,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-11",
 			"sources": [
 				"meetup:rust-berlin"
@@ -8254,7 +8073,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"meetup:ai-beavers",
@@ -8267,7 +8086,7 @@
 			"decision": "accepted",
 			"eventId": "ki-ausbilden-was-sind-essentials-stuttgart-2026",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"hackevents-ai",
@@ -8303,7 +8122,7 @@
 			"decision": "accepted",
 			"eventId": "date-2027-dresden-2027",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-24",
 			"sources": [
 				"deutschlandki",
@@ -8502,7 +8321,7 @@
 			"decision": "accepted",
 			"eventId": "from-shadow-ai-to-governed-innovation-munich-2026",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-18",
 			"sources": [
 				"meetup:health-ai-munich",
@@ -8526,7 +8345,7 @@
 			"decision": "accepted",
 			"eventId": "ki-2026-zwischen-hype-und-realitat-was-erwartet-uns-2027-halle-2026",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-21",
 			"sources": [
 				"meetup:ki-klub-werder-havel",
@@ -8550,7 +8369,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-23",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -8638,7 +8457,7 @@
 			"decision": "accepted",
 			"eventId": "ki-community-event-dresden-2026-ki-in-der-lehre-dresden-2026",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"aieventlist-europe"
@@ -8660,7 +8479,7 @@
 			"decision": "accepted",
 			"eventId": "march-10-physical-ai-meetup-robotic-data-quality-and-evaluat-online-de-2027",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-10",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -8675,28 +8494,6 @@
 			"end": "2027-03-10",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
-			],
-			"missingDays": 0
-		},
-		"u:bifold.berlin/news-events/events/view/event-details/ellis-sites-neurips-fest-2026": {
-			"decision": "accepted",
-			"eventId": "ellis-sites-neurips-fest-2026-berlin-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-30",
-			"sources": [
-				"scrape:bifold"
-			],
-			"missingDays": 0
-		},
-		"t:ellis sites neurips fest|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "ellis-sites-neurips-fest-2026-berlin-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-30",
-			"sources": [
-				"scrape:bifold"
 			],
 			"missingDays": 0
 		},
@@ -8810,28 +8607,6 @@
 			],
 			"missingDays": 0
 		},
-		"u:ellis.eu/events/ellis-sites-neurips-2026-franconia": {
-			"decision": "accepted",
-			"eventId": "ellis-sites-neurips-fest-2026-unit-franconia-wurzburg-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-30",
-			"sources": [
-				"scrape:ellis"
-			],
-			"missingDays": 0
-		},
-		"t:ellis sites neurips fest unit franconia|2026-11-30": {
-			"decision": "accepted",
-			"eventId": "ellis-sites-neurips-fest-2026-unit-franconia-wurzburg-2026",
-			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-11-24",
-			"end": "2026-11-30",
-			"sources": [
-				"scrape:ellis"
-			],
-			"missingDays": 0
-		},
 		"u:ellis.eu/events/ellis-sites-neurips-2026-institute-tuebingen": {
 			"decision": "accepted",
 			"eventId": "ellis-sites-neurips-fest-2026-institute-tubingen-eliza-tubingen-2026",
@@ -8924,7 +8699,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-24",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"hackevents-ai"
@@ -9016,7 +8791,7 @@
 			"decision": "accepted",
 			"eventId": "feb-25-mcp-agents-and-skills-meetup-online-de-2027",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-25",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -9038,7 +8813,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-25",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"brainberg"
@@ -9199,7 +8974,7 @@
 			"decision": "accepted",
 			"eventId": "bliss-x-volkswagen-ai-in-business-redesigning-work-human-ai--berlin-2026",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:bliss-speaker-series",
@@ -9224,7 +8999,7 @@
 			"decision": "accepted",
 			"eventId": "csee-x-openai-hackathon-munich-2026",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-13",
 			"sources": [
 				"hackevents-ai"
@@ -9257,7 +9032,7 @@
 			"decision": "accepted",
 			"eventId": "select-gift-from-under-the-tree-where-behaviour-good-berlin-2026",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"hackevents-ai",
@@ -9329,7 +9104,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-26",
 			"sources": [
 				"hackevents-ai"
@@ -9406,7 +9181,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"meetup:prompting-lab"
@@ -9428,7 +9203,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-24",
 			"sources": [
 				"hackevents-ai"
@@ -9557,7 +9332,7 @@
 			"decision": "accepted",
 			"eventId": "naice-27-next-level-ai-conference-europe-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-23",
 			"sources": [
 				"aieventlist-munich",
@@ -9629,7 +9404,7 @@
 			"decision": "accepted",
 			"eventId": "agents-dragons-once-upon-agentic-ai-workshop-stuttgart-2026",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:aws-usergroup-stuttgart",
@@ -9666,7 +9441,7 @@
 			"decision": "accepted",
 			"eventId": "ki-robotik-und-wir-10-jahre-cyber-valley-stuttgart-2026",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"aieventlist-stuttgart"
@@ -9688,7 +9463,7 @@
 			"decision": "accepted",
 			"eventId": "pydata-berlin-2026-december-meetup-berlin-2026",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:pydata-berlin",
@@ -9766,7 +9541,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:lorawan-leipzig-usergroup",
@@ -9826,7 +9601,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:lorawan-leipzig-usergroup",
@@ -9862,7 +9637,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -9884,7 +9659,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-12",
 			"sources": [
 				"meetup:lorawan-leipzig-usergroup"
@@ -9939,7 +9714,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-12",
 			"sources": [
 				"meetup:lorawan-leipzig-usergroup"
@@ -9972,7 +9747,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-27",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-25",
 			"sources": [
 				"meetup:rust-berlin"
@@ -10099,7 +9874,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-26",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-02",
 			"sources": [
 				"meetup:java-user-group-hannover"
@@ -10121,7 +9896,7 @@
 			"decision": "accepted",
 			"eventId": "ai-safety-lunch-coworking-cic-berlin-2026-2026-12-10",
 			"firstSeen": "2026-11-28",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"hackevents-ai"
@@ -10154,7 +9929,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-coding-studio-hamburg-2027-2027-02-27",
 			"firstSeen": "2026-11-28",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-27",
 			"sources": [
 				"meetup:ai-beavers"
@@ -10176,7 +9951,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-28",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-14",
 			"sources": [
 				"hackevents-data"
@@ -10209,7 +9984,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-28",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:dortmund-aws-user-group",
@@ -10232,7 +10007,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-18",
 			"sources": [
 				"meetup:ai-beavers",
@@ -10256,7 +10031,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:the-test-tribe-frankfurt-meetup",
@@ -10314,7 +10089,7 @@
 			"decision": "accepted",
 			"eventId": "mobile-ai-meet-up-berlin-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"luma-berlin"
@@ -10336,7 +10111,7 @@
 			"decision": "accepted",
 			"eventId": "agent-evals-building-agents-that-get-better-over-time-berlin-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"luma-berlin"
@@ -10358,7 +10133,7 @@
 			"decision": "accepted",
 			"eventId": "how-ai-can-liberate-and-elevate-us-betabreakfast-w-laurent-b-hamburg-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"hackevents-ai"
@@ -10425,7 +10200,7 @@
 			"decision": "accepted",
 			"eventId": "ai-women-circle-holiday-edition-hamburg-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"hackevents-ai",
@@ -10459,7 +10234,7 @@
 			"decision": "accepted",
 			"eventId": "future-of-hr-ai-automation-hamburg-2027",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-03",
 			"sources": [
 				"hackevents-ai"
@@ -10485,28 +10260,6 @@
 			"end": "2027-02-03",
 			"sources": [
 				"hackevents-ai"
-			],
-			"missingDays": 0
-		},
-		"u:meetup.com/webwirtschaft/events/317627830": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-11-30",
-			"end": "2026-11-30",
-			"sources": [
-				"meetup:webwirtschaft"
-			],
-			"missingDays": 0
-		},
-		"t:webmontag november|2026-11-30": {
-			"decision": "rejected",
-			"reason": "offtopic",
-			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-11-29",
-			"end": "2026-11-30",
-			"sources": [
-				"meetup:webwirtschaft"
 			],
 			"missingDays": 0
 		},
@@ -10561,7 +10314,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-18",
 			"sources": [
 				"meetup:dortmund-ai-beavers",
@@ -10585,7 +10338,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-14",
 			"sources": [
 				"meetup:nurnberg-aws-user-group",
@@ -10624,7 +10377,7 @@
 			"decision": "accepted",
 			"eventId": "ai-beavers-christmas-party-hamburg-2026",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-13",
 			"sources": [
 				"hackevents-ai",
@@ -10672,7 +10425,7 @@
 			"decision": "accepted",
 			"eventId": "wie-ich-agentische-softwareentwicklung-lieben-lernte-hamburg-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:jug-hamburg",
@@ -10805,7 +10558,7 @@
 			"decision": "accepted",
 			"eventId": "neo4j-live-undo-for-ai-agents-what-happens-when-the-approval-online-de-2026",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:graphdb-dach"
@@ -10860,7 +10613,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-11-30",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-15",
 			"sources": [
 				"meetup:prompting-lab"
@@ -10924,7 +10677,7 @@
 			"decision": "accepted",
 			"eventId": "workshop-wissensmanagement-mit-generativer-ki-warendorf-2026-2026-12-08",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"gfw-warendorf"
@@ -10946,7 +10699,7 @@
 			"decision": "accepted",
 			"eventId": "computers-that-plan-pub-quiz-data-engineering-meetup-berlin-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:applydata-berlin",
@@ -10970,7 +10723,7 @@
 			"decision": "accepted",
 			"eventId": "xmas-party-for-all-berlin-python-groups-see-link-below-for-r-berlin-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:pydata-berlin"
@@ -10992,7 +10745,7 @@
 			"decision": "accepted",
 			"eventId": "wibdnrw-christmas-market-gluhwein-get-together-dusseldorf-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:women-in-big-data-nrw",
@@ -11016,7 +10769,7 @@
 			"decision": "accepted",
 			"eventId": "build-night-2-claude-and-hardware-berlin-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"hackevents-ai",
@@ -11052,7 +10805,7 @@
 			"decision": "accepted",
 			"eventId": "ki-club-hannover-e-v-unsere-erste-club-weihnachtsfeier-hanover-2026",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"hackevents-ai"
@@ -11085,7 +10838,7 @@
 			"decision": "accepted",
 			"eventId": "workshop-wissensmanagement-mit-generativer-ki-warendorf-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-27",
 			"sources": [
 				"gfw-warendorf"
@@ -11132,7 +10885,7 @@
 			"decision": "accepted",
 			"eventId": "feb-9-mcp-agents-and-skills-meetup-online-de-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-09",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -11154,7 +10907,7 @@
 			"decision": "accepted",
 			"eventId": "feb-24-physical-ai-meetup-robotic-data-collection-online-de-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-24",
 			"sources": [
 				"meetup:munchen-ai-machine-learning-and-computer-vision-meetup"
@@ -11176,7 +10929,7 @@
 			"decision": "accepted",
 			"eventId": "eurogp-2027-mainz-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-02",
 			"sources": [
 				"agentconfs"
@@ -11198,7 +10951,7 @@
 			"decision": "accepted",
 			"eventId": "evoapplications-2027-mainz-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-02",
 			"sources": [
 				"agentconfs"
@@ -11220,7 +10973,7 @@
 			"decision": "accepted",
 			"eventId": "evostar-2027-mainz-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-02",
 			"sources": [
 				"deutschlandki"
@@ -11242,7 +10995,7 @@
 			"decision": "accepted",
 			"eventId": "evostar-2027-evostar-the-leading-european-event-on-bio-inspi-mainz-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-02",
 			"sources": [
 				"agentconfs"
@@ -11341,7 +11094,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:erfurt-wordpress-meetup",
@@ -11364,7 +11117,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:microsoft-data-ai-berlin",
@@ -11404,7 +11157,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"hackevents-data"
@@ -11437,7 +11190,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-24",
 			"sources": [
 				"meetup:aibuildersclub"
@@ -11459,7 +11212,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-coding-studio-hamburg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-02",
 			"sources": [
 				"meetup:ai-beavers",
@@ -11508,7 +11261,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-29",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"brainberg",
@@ -11636,7 +11389,7 @@
 			"decision": "accepted",
 			"eventId": "how-i-run-a-company-of-two-with-claude-munich-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"luma-munich"
@@ -11658,7 +11411,7 @@
 			"decision": "accepted",
 			"eventId": "why-your-dark-factory-will-fail-coding-is-dead-or-is-it-munich-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:microservices-meetup-munich",
@@ -11682,7 +11435,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-talks-before-christmas-munich-2026",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-19",
 			"sources": [
 				"meetup:ai-agents-munich",
@@ -11706,7 +11459,7 @@
 			"decision": "accepted",
 			"eventId": "appliedai-developers-meetup-7-9-ai-agent-security-guardrails-munich-2027",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-28",
 			"sources": [
 				"hackevents-ai",
@@ -11742,7 +11495,7 @@
 			"decision": "accepted",
 			"eventId": "grundungsschmiede-kreis-warendorf-online-part-2-finanzierung-online-de-2027",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-03",
 			"sources": [
 				"gfw-warendorf"
@@ -11764,7 +11517,7 @@
 			"decision": "accepted",
 			"eventId": "data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarb-berlin-2027",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-15",
 			"sources": [
 				"hackevents-data"
@@ -11797,7 +11550,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-20",
 			"sources": [
 				"meetup:it-security-kassel"
@@ -11819,7 +11572,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-03",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-02",
 			"sources": [
 				"hackevents-ai"
@@ -11958,7 +11711,7 @@
 			"decision": "accepted",
 			"eventId": "xtc-berlin-integrating-agents-into-agile-swe-collaboration-berlin-2026",
 			"firstSeen": "2026-12-04",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:extreme-tuesday-club-berlin-xtc-berlin",
@@ -11981,7 +11734,7 @@
 			"decision": "accepted",
 			"eventId": "ai-breakfast-ask-us-anything-edition-navigating-the-idea-maz-berlin-2026",
 			"firstSeen": "2026-12-04",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"hackevents-ai"
@@ -12014,7 +11767,7 @@
 			"decision": "accepted",
 			"eventId": "ai-for-non-techies-let-s-go-vibe-coding-deine-eigene-app-mit-berlin-2027",
 			"firstSeen": "2026-12-04",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-20",
 			"sources": [
 				"meetup:ai-for-non-techies",
@@ -12066,7 +11819,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-04",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"hackevents-ai"
@@ -12099,7 +11852,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-04",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-13",
 			"sources": [
 				"hackevents-data"
@@ -12132,7 +11885,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-04",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"hackevents-ai"
@@ -12190,7 +11943,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-coding-studio-hamburg-2027-2027-01-16",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-16",
 			"sources": [
 				"meetup:ai-beavers"
@@ -12263,7 +12016,7 @@
 			"decision": "accepted",
 			"eventId": "advanced-humanoid-forum-2027-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-21",
 			"sources": [
 				"aieventlist-munich",
@@ -12275,7 +12028,7 @@
 			"decision": "accepted",
 			"eventId": "ai-agents-hackathon-2027-hamburg-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-21",
 			"sources": [
 				"aieventlist-hamburg",
@@ -12288,7 +12041,7 @@
 			"decision": "accepted",
 			"eventId": "ki-summit-stuttgart-wandel-durch-agentic-development-stuttgart-2027",
 			"firstSeen": "2026-12-02",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-30",
 			"sources": [
 				"aieventlist-stuttgart",
@@ -12314,7 +12067,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-04",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"devevents",
@@ -12427,7 +12180,7 @@
 			"decision": "accepted",
 			"eventId": "claude-code-anonymous-bielefeld-2026",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"meetup:claude-code-anonymous-bielefeld",
@@ -12451,7 +12204,7 @@
 			"decision": "accepted",
 			"eventId": "ai-webinar-diagrid-and-aws-durable-execution-for-agents-online-de-2026",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"meetup:berlin-ai-tech-talk"
@@ -12473,7 +12226,7 @@
 			"decision": "accepted",
 			"eventId": "iwclul-2026-munich-2026",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"agentconfs"
@@ -12495,7 +12248,7 @@
 			"decision": "accepted",
 			"eventId": "munich-building-human-x-agent-experiences-munich-2026",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"luma-munich"
@@ -12517,7 +12270,7 @@
 			"decision": "accepted",
 			"eventId": "agents-in-production-context-engineering-berlin-2026",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:berlin-ai-tech-talk",
@@ -12557,7 +12310,7 @@
 			"decision": "accepted",
 			"eventId": "kick-off-meetup-learn-cloud-ai-with-aws-at-gisma-berlin-2026",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:aws-sbg-at-gisma-uni-of-appl-sci-berlin-campus",
@@ -12581,7 +12334,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-commerce-stuttgart-2026",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:tech-talk-stuttgart",
@@ -12630,7 +12383,7 @@
 			"decision": "accepted",
 			"eventId": "hands-on-workshop-build-your-first-ai-app-on-aws-berlin-2026",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:aws-sbg-at-gisma-uni-of-appl-sci-berlin-campus"
@@ -12652,7 +12405,7 @@
 			"decision": "accepted",
 			"eventId": "rag-in-der-anwendung-hackathon-2027-berlin-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-14",
 			"sources": [
 				"agentconfs"
@@ -12674,7 +12427,7 @@
 			"decision": "accepted",
 			"eventId": "everyone-talks-to-their-agents-just-not-to-each-other-regensburg-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-26",
 			"sources": [
 				"meetup:meetup-group-tfyvuydp"
@@ -12696,7 +12449,7 @@
 			"decision": "accepted",
 			"eventId": "ai-community-day-2027-frankfurt-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-27",
 			"sources": [
 				"aieventlist-frankfurt"
@@ -12718,7 +12471,7 @@
 			"decision": "accepted",
 			"eventId": "goemmi-2027-gottingen-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-06",
 			"sources": [
 				"agentconfs"
@@ -12740,7 +12493,7 @@
 			"decision": "accepted",
 			"eventId": "rl-2027-mannheim-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-19",
 			"sources": [
 				"agentconfs"
@@ -12762,7 +12515,7 @@
 			"decision": "accepted",
 			"eventId": "naice-2027-munich-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-23",
 			"sources": [
 				"agentconfs"
@@ -12784,7 +12537,7 @@
 			"decision": "accepted",
 			"eventId": "kassel-ai-und-data-science-meetup-kassel-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-02",
 			"sources": [
 				"meetup:kassel-data-science-meetup"
@@ -12806,7 +12559,7 @@
 			"decision": "accepted",
 			"eventId": "ml4d-2027-berlin-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-12",
 			"sources": [
 				"agentconfs"
@@ -12828,7 +12581,7 @@
 			"decision": "accepted",
 			"eventId": "agentic-coding-studio-hamburg-2027-2027-03-13",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-13",
 			"sources": [
 				"meetup:ai-beavers"
@@ -12850,7 +12603,7 @@
 			"decision": "accepted",
 			"eventId": "hr-analytics-ai-dach-2027-berlin-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-16",
 			"sources": [
 				"agentconfs"
@@ -12872,7 +12625,7 @@
 			"decision": "accepted",
 			"eventId": "4th-trr-318-conference-scaffolding-social-xai-2027-paderborn-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-17",
 			"sources": [
 				"agentconfs"
@@ -12894,7 +12647,7 @@
 			"decision": "accepted",
 			"eventId": "german-robotics-conference-2027-munich-2027",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-19",
 			"sources": [
 				"agentconfs"
@@ -12916,7 +12669,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:dresdenjs-io-javascript-user-group",
@@ -12940,7 +12693,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-30",
 			"sources": [
 				"meetup:ksug-in"
@@ -12962,7 +12715,7 @@
 			"decision": "deferred",
 			"reason": "low-confidence",
 			"firstSeen": "2026-12-05",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"luma-munich"
@@ -12996,7 +12749,7 @@
 			"decision": "accepted",
 			"eventId": "ai-agenten-frankfurt-christmas-market-walk-frankfurt-2026",
 			"firstSeen": "2026-12-06",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-19",
 			"sources": [
 				"meetup:ai-agenten-frankfurt",
@@ -13033,7 +12786,7 @@
 			"decision": "accepted",
 			"eventId": "hannover-messe-2027-hanover-2027",
 			"firstSeen": "2026-12-06",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-08",
 			"sources": [
 				"deutschlandki"
@@ -13055,7 +12808,7 @@
 			"decision": "rejected",
 			"reason": "unclear",
 			"firstSeen": "2026-12-06",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-07",
 			"sources": [
 				"brainberg"
@@ -13099,7 +12852,7 @@
 			"decision": "accepted",
 			"eventId": "munich-build-your-content-machine-with-claude-code-workshop-munich-2026",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-08",
 			"sources": [
 				"luma-munich"
@@ -13121,7 +12874,7 @@
 			"decision": "accepted",
 			"eventId": "munich-building-agents-is-easy-transforming-the-business-is--munich-2026",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-09",
 			"sources": [
 				"luma-munich"
@@ -13143,7 +12896,7 @@
 			"decision": "accepted",
 			"eventId": "ai-automation-for-beginners-christmas-special-berlin-2026",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"luma-berlin"
@@ -13165,7 +12918,7 @@
 			"decision": "accepted",
 			"eventId": "build-your-ai-job-search-assistant-supported-by-lovable-berlin-2027",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-02-20",
 			"sources": [
 				"hackevents-ai"
@@ -13198,7 +12951,7 @@
 			"decision": "accepted",
 			"eventId": "ai-convention-6-augsburg-2027-augsburg-2027",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-06",
 			"sources": [
 				"aieventlist-europe"
@@ -13220,7 +12973,7 @@
 			"decision": "accepted",
 			"eventId": "ocp-emea-summit-2027-hamburg-2027",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-04-08",
 			"sources": [
 				"agentconfs"
@@ -13242,7 +12995,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"hackevents-ai"
@@ -13275,7 +13028,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:ksug-in"
@@ -13323,7 +13076,7 @@
 			"decision": "accepted",
 			"eventId": "ai-tinkerers-munich-last-demos-before-the-code-freeze-munich-2026",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"aieventlist-munich",
@@ -13347,7 +13100,7 @@
 			"decision": "accepted",
 			"eventId": "ai-in-the-enterprise-special-regensburg-2026",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-16",
 			"sources": [
 				"meetup:data-science-regensburg",
@@ -13371,7 +13124,7 @@
 			"decision": "accepted",
 			"eventId": "aidive-ai-transformation-strategist-munich-16-december-munich-2026",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-18",
 			"sources": [
 				"meetup:ai-chill",
@@ -13395,7 +13148,7 @@
 			"decision": "accepted",
 			"eventId": "munich-datageeks-december-edition-munich-2026",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-17",
 			"sources": [
 				"meetup:munich-datageeks"
@@ -13417,7 +13170,7 @@
 			"decision": "accepted",
 			"eventId": "ki-barcamp-ai-meets-shopfloor-denkendorf-2027",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-14",
 			"sources": [
 				"brainberg"
@@ -13439,7 +13192,7 @@
 			"decision": "accepted",
 			"eventId": "aidive-ai-champion-munich-21-january-munich-2027",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-22",
 			"sources": [
 				"meetup:ai-chill"
@@ -13461,7 +13214,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-11",
 			"sources": [
 				"meetup:ai-chill"
@@ -13483,7 +13236,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-10",
 			"sources": [
 				"meetup:ksug-in"
@@ -13505,7 +13258,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-15",
 			"sources": [
 				"meetup:ksug-in"
@@ -13527,7 +13280,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-19",
 			"sources": [
 				"meetup:ai-chill"
@@ -13549,7 +13302,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-21",
 			"sources": [
 				"meetup:ai-chill"
@@ -13571,7 +13324,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-23",
 			"sources": [
 				"meetup:ai-chill"
@@ -13593,7 +13346,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-23",
 			"sources": [
 				"meetup:ai-chill"
@@ -13615,7 +13368,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2026-12-25",
 			"sources": [
 				"meetup:ai-chill"
@@ -13637,7 +13390,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-08",
 			"sources": [
 				"meetup:ai-chill"
@@ -13659,7 +13412,7 @@
 			"decision": "rejected",
 			"reason": "abroad",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-13",
 			"sources": [
 				"meetup:ai-chill"
@@ -13681,7 +13434,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-03-19",
 			"sources": [
 				"hackevents-ai"
@@ -13714,7 +13467,7 @@
 			"decision": "deferred",
 			"reason": "no-city",
 			"firstSeen": "2026-12-07",
-			"lastSeen": "2026-12-07",
+			"lastSeen": "2026-12-08",
 			"end": "2027-01-12",
 			"sources": [
 				"meetup:it-agile-community-events"
@@ -13729,6 +13482,625 @@
 			"end": "2027-01-12",
 			"sources": [
 				"meetup:it-agile-community-events"
+			],
+			"missingDays": 0
+		},
+		"t:building human x agent experiences open panel|2026-12-09": {
+			"decision": "accepted",
+			"eventId": "munich-building-human-x-agent-experiences-munich-2026",
+			"firstSeen": "2026-12-05",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-09",
+			"sources": [
+				"luma-munich"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/ai-friday-d-sseldorf-ki-community-networking-7bjj10r8": {
+			"decision": "accepted",
+			"eventId": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-08",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-cologne",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"t:ai friday dusseldorf ki community networking|2027-01-08": {
+			"decision": "accepted",
+			"eventId": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-08",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-cologne",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/ai-friday-d-sseldorf-ki-community-networking-lhl1bly1": {
+			"decision": "accepted",
+			"eventId": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-12",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-cologne",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"t:ai friday dusseldorf ki community networking|2027-02-12": {
+			"decision": "accepted",
+			"eventId": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-12",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-cologne",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/ai-friday-k-ln-ki-community-networking-6tnh9r4z": {
+			"decision": "accepted",
+			"eventId": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-02",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-cologne",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"t:ai friday ki community networking|2027-04-02": {
+			"decision": "accepted",
+			"eventId": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-02",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-cologne",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/jucba7rh": {
+			"decision": "accepted",
+			"eventId": "codex-shipmas-berlin-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-09",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/codex-shipmas-berlin-45589w2t": {
+			"decision": "accepted",
+			"eventId": "codex-shipmas-berlin-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-09",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:codex shipmas|2026-12-09": {
+			"decision": "accepted",
+			"eventId": "codex-shipmas-berlin-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-09",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/aic-sw-dec08": {
+			"decision": "accepted",
+			"eventId": "better-together-with-base44-w-the-ai-collective-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-14",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/better-together-with-base44-w-the-ai-collective-q4t0ppr6": {
+			"decision": "accepted",
+			"eventId": "better-together-with-base44-w-the-ai-collective-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-14",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:better together base44 w ai collective|2026-12-14": {
+			"decision": "accepted",
+			"eventId": "better-together-with-base44-w-the-ai-collective-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-14",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:dev.events/conferences/ki-transformation-zwischen-cloud-architektur-und-unternehmenskultur-317736470": {
+			"decision": "accepted",
+			"eventId": "ki-transformation-zwischen-cloud-architektur-und-unternehmen-hanover-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-16",
+			"sources": [
+				"devevents"
+			],
+			"missingDays": 0
+		},
+		"t:ki transformation zwischen cloud architektur unternehmenskultur|2026-12-16": {
+			"decision": "accepted",
+			"eventId": "ki-transformation-zwischen-cloud-architektur-und-unternehmen-hanover-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-16",
+			"sources": [
+				"devevents"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/b293gugn": {
+			"decision": "accepted",
+			"eventId": "dvc-data-ai-lunch-meetup-hamburg-hamburg-2027-2027-02-18",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-18",
+			"sources": [
+				"hackevents-ai",
+				"hackevents-data"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/dvc-data-ai-lunch-meetup-hamburg-tolb5joz": {
+			"decision": "accepted",
+			"eventId": "dvc-data-ai-lunch-meetup-hamburg-hamburg-2027-2027-02-18",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-18",
+			"sources": [
+				"hackevents-ai",
+				"hackevents-data"
+			],
+			"missingDays": 0
+		},
+		"t:dvc data ai lunch|2027-02-18": {
+			"decision": "accepted",
+			"eventId": "dvc-data-ai-lunch-meetup-hamburg-hamburg-2027-2027-02-18",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-18",
+			"sources": [
+				"hackevents-ai",
+				"hackevents-data"
+			],
+			"missingDays": 0
+		},
+		"u:aieventlist.ai/events/tantive-ki-abend-nuernberg-2027-03": {
+			"decision": "accepted",
+			"eventId": "tantive-ki-abend-nurnberg-ki-aber-wie-marz-2027-nuremberg-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-03-03",
+			"sources": [
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"t:tantive ki abend nurnberg ki aber wie marz|2027-03-03": {
+			"decision": "accepted",
+			"eventId": "tantive-ki-abend-nurnberg-ki-aber-wie-marz-2027-nuremberg-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-03-03",
+			"sources": [
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:agentconfs.com/events/agentiq-world-berlin-2027": {
+			"decision": "accepted",
+			"eventId": "agentiq-world-berlin-2027-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"agentconfs",
+				"aieventlist-berlin",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"t:agentiq world|2027-04-07": {
+			"decision": "accepted",
+			"eventId": "agentiq-world-berlin-2027-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"agentconfs",
+				"aieventlist-berlin",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:aieventlist.ai/events/agentiq-world-berlin-2027": {
+			"decision": "accepted",
+			"eventId": "agentiq-world-berlin-2027-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"agentconfs",
+				"aieventlist-berlin",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:agentconfs.com/events/chatbot-summit-berlin-2027": {
+			"decision": "accepted",
+			"eventId": "chatbot-summit-berlin-2027-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"agentconfs",
+				"aieventlist-berlin",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"t:chatbot summit|2027-04-07": {
+			"decision": "accepted",
+			"eventId": "chatbot-summit-berlin-2027-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"agentconfs",
+				"aieventlist-berlin",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:aieventlist.ai/events/chatbot-summit-berlin-2027": {
+			"decision": "accepted",
+			"eventId": "chatbot-summit-berlin-2027-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"agentconfs",
+				"aieventlist-berlin",
+				"aieventlist-europe"
+			],
+			"missingDays": 0
+		},
+		"u:dev.events/conferences/open-search-con-europe-d1b6ivoy": {
+			"decision": "accepted",
+			"eventId": "opensearchcon-europe-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"hackevents-data",
+				"brainberg"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/opensearchcon-europe-t35mw8zw": {
+			"decision": "accepted",
+			"eventId": "opensearchcon-europe-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"hackevents-data",
+				"brainberg"
+			],
+			"missingDays": 0
+		},
+		"t:opensearchcon europe|2027-04-07": {
+			"decision": "accepted",
+			"eventId": "opensearchcon-europe-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-08",
+			"sources": [
+				"hackevents-data",
+				"brainberg"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/pirateskills/events/316879885": {
+			"decision": "accepted",
+			"eventId": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2027-2027-04-07",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-07",
+			"sources": [
+				"meetup:pirateskills",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:vibe coding let s learn ai assisted coding|2027-04-07": {
+			"decision": "accepted",
+			"eventId": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2027-2027-04-07",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-07",
+			"sources": [
+				"meetup:pirateskills",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/vibe-coding-cologne-let-s-learn-ai-assisted-coding-q9k2owsq": {
+			"decision": "accepted",
+			"eventId": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2027-2027-04-07",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-04-07",
+			"sources": [
+				"meetup:pirateskills",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:bifold.berlin/news-events/events/view/event-details/ai-and-digital-sovereignty-towards-the-medicine-of-the-future": {
+			"decision": "accepted",
+			"eventId": "8th-national-digital-health-symposium-ndhs-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-15",
+			"sources": [
+				"scrape:bifold"
+			],
+			"missingDays": 0
+		},
+		"t:8th national digital health symposium ndhs|2026-12-15": {
+			"decision": "accepted",
+			"eventId": "8th-national-digital-health-symposium-ndhs-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-15",
+			"sources": [
+				"scrape:bifold"
+			],
+			"missingDays": 0
+		},
+		"u:bifold.berlin/news-events/events/view/event-details/bliss-ai-speaker-series-algorithmic-geometry-of-flexible-cognition-in-brains-and-ai": {
+			"decision": "accepted",
+			"eventId": "bliss-ai-speaker-series-algorithmic-geometry-of-flexible-cog-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-15",
+			"sources": [
+				"scrape:bifold"
+			],
+			"missingDays": 0
+		},
+		"t:bliss ai speaker series algorithmic geometry flexible cognition brains ai|2026-12-15": {
+			"decision": "accepted",
+			"eventId": "bliss-ai-speaker-series-algorithmic-geometry-of-flexible-cog-berlin-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-15",
+			"sources": [
+				"scrape:bifold"
+			],
+			"missingDays": 0
+		},
+		"u:bifold.berlin/news-events/events/view/event-details/bliss-ai-speaker-series-the-importance-of-model-specs-and-constitutions-for-ai-safety": {
+			"decision": "accepted",
+			"eventId": "bliss-ai-speaker-series-the-importance-of-model-specs-and-co-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-12",
+			"sources": [
+				"scrape:bifold"
+			],
+			"missingDays": 0
+		},
+		"t:bliss ai speaker series importance model specs constitutions ai safety|2027-01-12": {
+			"decision": "accepted",
+			"eventId": "bliss-ai-speaker-series-the-importance-of-model-specs-and-co-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-12",
+			"sources": [
+				"scrape:bifold"
+			],
+			"missingDays": 0
+		},
+		"u:bifold.berlin/news-events/events/view/event-details/bliss-ai-speaker-series-understanding-reasoning-from-pretraining-to-post-training": {
+			"decision": "accepted",
+			"eventId": "bliss-ai-speaker-series-understanding-reasoning-from-pretrai-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-02",
+			"sources": [
+				"scrape:bifold"
+			],
+			"missingDays": 0
+		},
+		"t:bliss ai speaker series understanding reasoning from pretraining post training|2027-02-02": {
+			"decision": "accepted",
+			"eventId": "bliss-ai-speaker-series-understanding-reasoning-from-pretrai-berlin-2027",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-02",
+			"sources": [
+				"scrape:bifold"
+			],
+			"missingDays": 0
+		},
+		"u:lamarr-institute.org/events/shemeets-from-lab-to-leadership-gender-llms-and-value-creation": {
+			"decision": "accepted",
+			"eventId": "shemeets-from-lab-to-leadership-gender-llms-and-value-creati-online-de-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-09",
+			"sources": [
+				"scrape:lamarr"
+			],
+			"missingDays": 0
+		},
+		"t:shemeets from lab leadership gender llms value creation|2026-12-09": {
+			"decision": "accepted",
+			"eventId": "shemeets-from-lab-to-leadership-gender-llms-and-value-creati-online-de-2026",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-09",
+			"sources": [
+				"scrape:lamarr"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/prompting-lab/events/317746048": {
+			"decision": "rejected",
+			"reason": "unclear",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-22",
+			"sources": [
+				"meetup:prompting-lab"
+			],
+			"missingDays": 0
+		},
+		"t:prompting lab mein co founder heisst ki|2027-01-22": {
+			"decision": "rejected",
+			"reason": "unclear",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-22",
+			"sources": [
+				"meetup:prompting-lab"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/the-test-tribe-frankfurt-meetup/events/317739799": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-22",
+			"sources": [
+				"meetup:the-test-tribe-frankfurt-meetup"
+			],
+			"missingDays": 0
+		},
+		"t:copilot powered test automation ttt huddle|2026-12-22": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-22",
+			"sources": [
+				"meetup:the-test-tribe-berlin"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/the-test-tribe-berlin/events/317739808": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2026-12-22",
+			"sources": [
+				"meetup:the-test-tribe-berlin"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/5diloixi": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-09",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/ffi-idea-sprint-stuttgart-fm-squared-r9tu2c2a": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-09",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:ffi idea sprint fm squared|2027-01-09": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-01-09",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:themartechsummit.com/summits/the-martech-summit-berlin": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-25",
+			"sources": [
+				"hackevents-ai",
+				"hackevents-data"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/the-martech-summit-berlin-2027-wtjxlsjc": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-25",
+			"sources": [
+				"hackevents-ai",
+				"hackevents-data"
+			],
+			"missingDays": 0
+		},
+		"t:martech summit|2027-02-25": {
+			"decision": "deferred",
+			"reason": "low-confidence",
+			"firstSeen": "2026-12-08",
+			"lastSeen": "2026-12-08",
+			"end": "2027-02-25",
+			"sources": [
+				"hackevents-ai",
+				"hackevents-data"
 			],
 			"missingDays": 0
 		}

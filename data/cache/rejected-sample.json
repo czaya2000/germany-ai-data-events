@@ -1,15 +1,6 @@
 {
 	"dedupeMerges": [
 		{
-			"kept": "AI hackathon @ reply",
-			"merged": "AI Hackathon",
-			"date": "2026-12-07",
-			"sources": [
-				"meetup:maikers-ai-community",
-				"meetup:graphdb-dach"
-			]
-		},
-		{
 			"kept": "#0XX Bastelrunde - Event Driven Development",
 			"merged": "#032 Bastelrunde - Event Driven Development",
 			"date": "2026-12-08",
@@ -37,15 +28,6 @@
 			]
 		},
 		{
-			"kept": "Munich | Claude Conversation",
-			"merged": "Munich | Claude Conversation: Building again: starting from scratch in the AI-native era",
-			"date": "2026-12-08",
-			"sources": [
-				"luma-munich",
-				"luma-munich"
-			]
-		},
-		{
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027 | Data & AI Event",
 			"date": "2027-03-17",
@@ -64,48 +46,12 @@
 			]
 		},
 		{
-			"kept": "Munich | Meet Nando, the Agent Who Ran Claude Community House in Barcelona",
-			"merged": "Claude Community House München 2026",
-			"date": "2026-12-08",
-			"sources": [
-				"luma-munich",
-				"aieventlist-munich"
-			]
-		},
-		{
 			"kept": "KI-Summit Germany 2027",
 			"merged": "KI Summit Stuttgart — Wandel durch Agentic Development",
 			"date": "2027-01-29",
 			"sources": [
 				"agentconfs",
 				"aieventlist-stuttgart"
-			]
-		},
-		{
-			"kept": "AI Coding Summit Berlin Edition",
-			"merged": "AI Coding Summit - Berlin Edition",
-			"date": "2026-12-04",
-			"sources": [
-				"agentconfs",
-				"hackevents-ai"
-			]
-		},
-		{
-			"kept": "Munich | Meet Nando, the Agent Who Ran Claude Community House in Barcelona",
-			"merged": "Claude Community House München 2026",
-			"date": "2026-12-08",
-			"sources": [
-				"luma-munich",
-				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "ScaDS.AI Meetup Community Event – Agentic AI Tech Deep Dive",
-			"merged": "ScaDS.AI Meetup Leipzig — Agentic AI Tech Deep Dive: From Multi-Agent Systems to Optimized Inference",
-			"date": "2026-12-07",
-			"sources": [
-				"meetup:big-data-and-ai-saxony",
-				"aieventlist-europe"
 			]
 		},
 		{

@@ -1,277 +1,5 @@
 [
   {
-    "id": "agi-strategy-self-study-week-berlin-2026",
-    "title": "AGI Strategy Self-Study Week",
-    "date": "2026-11-30",
-    "endDate": "2026-12-04",
-    "time": "13:00",
-    "city": "Berlin",
-    "venue": "CIC Berlin, Berlin",
-    "format": "Workshop",
-    "topics": [
-      "AI strategy",
-      "AGI"
-    ],
-    "organiser": "Trevor Lohrbeer",
-    "cost": "Not listed",
-    "url": "https://luma.com/jv1s3hge",
-    "source": "hackevents.net",
-    "blurb": "A five-day self-study group in Berlin working through the BlueDot Impact AGI Strategy course, one unit per day.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A five-day self-study group in Berlin working through the BlueDot Impact AGI Strategy course, one unit per day.",
-    "blurb_de": "Fünftägige Selbstlerngruppe in Berlin, die den AGI-Strategie-Kurs von BlueDot Impact durcharbeitet, jeden Tag eine Einheit."
-  },
-  {
-    "id": "devopscon-munich-2026-munich-2026",
-    "title": "DevOpsCon Munich 2026",
-    "date": "2026-11-30",
-    "endDate": "2026-12-04",
-    "city": "Munich",
-    "venue": "Munich, Germany + online",
-    "format": "Conference",
-    "topics": [
-      "DevOps"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://agentconfs.com/events/devopscon-munich-2026",
-    "source": "agentconfs.com",
-    "blurb": "A DevOps conference in Munich, Germany, with an online component.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A DevOps conference in Munich, Germany, with an online component.",
-    "blurb_de": "DevOps-Konferenz in München mit einem Online-Teil."
-  },
-  {
-    "id": "cell-press-symposia-decoding-cellular-complexity-single-cell-munich-2026",
-    "title": "Cell Press Symposia: Decoding cellular complexity: Single cell biology in the era of AI",
-    "date": "2026-12-02",
-    "endDate": "2026-12-04",
-    "city": "Munich",
-    "venue": "Munich, Germany",
-    "format": "Conference",
-    "topics": [
-      "Single-cell biology",
-      "AI in life sciences"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://agentconfs.com/events/cell-press-symposia-decoding-cellular-complexity-single-cell-biology-in-the-era-2026",
-    "source": "agentconfs.com",
-    "blurb": "Cell Press symposium in Munich on single-cell biology in the era of AI, taking place on 2 December 2026.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "Cell Press symposium in Munich on single-cell biology in the era of AI, taking place on 2 December 2026.",
-    "blurb_de": "Cell-Press-Symposium in München zur Einzelzellbiologie im Zeitalter der KI, am 2. Dezember 2026."
-  },
-  {
-    "id": "dach-ai-data-in-finance-insurance-summit-2026-frankfurt-2026",
-    "title": "DACH AI, Data in Finance & Insurance Summit 2026",
-    "date": "2026-12-03",
-    "endDate": "2026-12-04",
-    "city": "Frankfurt",
-    "venue": "Mainhaus Stadthotel Frankfurt, Lange Straße 26, Frankfurt am Main",
-    "format": "Conference",
-    "topics": [
-      "AI in finance",
-      "Data platforms",
-      "AI governance"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://aieventlist.ai/events/dach-ai-data-finance-insurance-summit-frankfurt-2026/",
-    "source": "aieventlist.ai",
-    "blurb": "A two-day summit in Frankfurt on AI and data in banking and insurance, covering AI-ready data platforms, GenAI in production and AI governance.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A two-day summit in Frankfurt on AI and data in banking and insurance, covering AI-ready data platforms, GenAI in production and AI governance.",
-    "blurb_de": "Zweitägiger Gipfel in Frankfurt zu KI und Daten in Banken und Versicherungen, mit KI-fähigen Datenplattformen, GenAI im Produktiveinsatz und KI-Governance."
-  },
-  {
-    "id": "ros-industrial-conference-2026-stuttgart-2026",
-    "title": "ROS-Industrial Conference 2026",
-    "date": "2026-12-03",
-    "endDate": "2026-12-04",
-    "city": "Stuttgart",
-    "venue": "Stuttgart, Germany",
-    "format": "Conference",
-    "topics": [
-      "Robotics",
-      "Industrial automation"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://agentconfs.com/events/ros-industrial-conference-2026",
-    "source": "agentconfs.com",
-    "blurb": "A Stuttgart conference on ROS-Industrial robotics.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A Stuttgart conference on ROS-Industrial robotics.",
-    "blurb_de": "Eine Konferenz in Stuttgart zur industriellen Robotik mit ROS-Industrial."
-  },
-  {
-    "id": "ai-coding-summit-berlin-berlin-2026",
-    "title": "AI Coding Summit Berlin",
-    "date": "2026-12-04",
-    "time": "09:00–22:00",
-    "city": "Berlin",
-    "venue": "Berlin, Germany",
-    "format": "Conference",
-    "topics": [
-      "AI coding",
-      "Software engineering"
-    ],
-    "organiser": "Berlin AI",
-    "cost": "Free",
-    "url": "https://www.meetup.com/berlinai/events/317273641/",
-    "source": "Meetup",
-    "blurb": "A summit with 40+ talks and workshops on how engineering teams use AI tools to build, test and ship production software.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A summit with 40+ talks and workshops on how engineering teams use AI tools to build, test and ship production software.",
-    "blurb_de": "Ein Gipfel mit über 40 Vorträgen und Workshops dazu, wie Entwicklungsteams KI-Werkzeuge einsetzen, um produktionsreife Software zu bauen, zu testen und auszuliefern."
-  },
-  {
-    "id": "berlin-claude-workshop-make-a-product-better-together-berlin-2026",
-    "title": "Berlin | Claude Workshop: Make a Product Better, Together",
-    "date": "2026-12-04",
-    "time": "18:00–21:00",
-    "city": "Berlin",
-    "venue": "Donaustraße 44, Berlin",
-    "format": "Workshop",
-    "topics": [
-      "Claude",
-      "Generative AI"
-    ],
-    "organiser": "Claude Community Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/claude-berlin-ws",
-    "source": "Luma",
-    "blurb": "Workshop in Berlin where participants work together on improving a product with Claude, organised by Claude Community Events.",
-    "blurb_en": "Workshop in Berlin where participants work together on improving a product with Claude, organised by Claude Community Events.",
-    "blurb_de": "Workshop in Berlin, in dem die Teilnehmenden gemeinsam mit Claude ein Produkt verbessern. Veranstaltet von Claude Community Events.",
-    "firstSeen": "2026-11-25"
-  },
-  {
-    "id": "beyond-ai-readiness-architecting-the-intelligent-enterprise--berlin-2026",
-    "title": "Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ The AI Collective)",
-    "date": "2026-12-04",
-    "time": "10:00–11:00",
-    "city": "Berlin",
-    "venue": "Berlin",
-    "format": "Meetup",
-    "topics": [
-      "AI readiness",
-      "Enterprise AI"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Free",
-    "url": "https://luma.com/aic-sw-ai-ready-2",
-    "source": "hackevents.net",
-    "blurb": "A Berlin fireside chat on whether organisations are building the foundations that make AI intelligent, contextual and actionable.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A Berlin fireside chat on whether organisations are building the foundations that make AI intelligent, contextual and actionable.",
-    "blurb_de": "Ein Fireside-Chat in Berlin darüber, ob Organisationen die Grundlagen schaffen, damit KI intelligent, kontextbezogen und handlungsfähig wird."
-  },
-  {
-    "id": "career-service-ki-case-workshop-mit-audi-lmu-munich-2026",
-    "title": "Career Service: KI Case Workshop mit AUDI/ LMU",
-    "date": "2026-12-04",
-    "city": "Munich",
-    "format": "Workshop",
-    "topics": [
-      "Applied AI",
-      "Case workshop"
-    ],
-    "organiser": "LMU Munich",
-    "cost": "Not listed",
-    "url": "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/career-service-ki-case-workshop-mit-audi-lmu-270cc08c.html",
-    "source": "LMU Munich",
-    "blurb": "Case workshop on applied AI with Audi at LMU Munich, part of the AI & I seminar series from the university career service.",
-    "blurb_en": "Case workshop on applied AI with Audi at LMU Munich, part of the AI & I seminar series from the university career service.",
-    "blurb_de": "Case-Workshop zu angewandter KI mit Audi an der LMU München, Teil der Seminarreihe AI & I des Career Service.",
-    "firstSeen": "2026-11-29"
-  },
-  {
-    "id": "ellis-sites-neurips-fest-2026-unit-heidelberg-heidelberg-2026",
-    "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Heidelberg",
-    "date": "2026-12-04",
-    "city": "Heidelberg",
-    "venue": "IWR Heidelberg",
-    "format": "Networking",
-    "topics": [
-      "Machine learning",
-      "AI research"
-    ],
-    "organiser": "ELLIS Sites",
-    "cost": "Not listed",
-    "url": "https://ellis.eu/events/ellis-sites-neurips-2026-heidelberg",
-    "source": "ellis",
-    "blurb": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at IWR Heidelberg, one of several decentralised events around NeurIPS.",
-    "blurb_en": "Poster session of the ELLIS Sites NeurIPS Fest 2026 at IWR Heidelberg, one of several decentralised events around NeurIPS.",
-    "blurb_de": "Posterrunde des ELLIS Sites NeurIPS Fest 2026 am IWR Heidelberg, eine von mehreren dezentralen Veranstaltungen rund um die NeurIPS-Konferenz.",
-    "firstSeen": "2026-11-24"
-  },
-  {
-    "id": "langchain-x-hackers-wizards-hackathon-building-with-agent-ha-hamburg-2026",
-    "title": "LangChain x hackers&wizards Hackathon: Building with Agent Harnesses (Hamburg)",
-    "date": "2026-12-04",
-    "time": "17:00–21:00",
-    "city": "Hamburg",
-    "venue": "Hamburg, Germany",
-    "format": "Workshop",
-    "topics": [
-      "AI agents",
-      "LangChain"
-    ],
-    "organiser": "LangChain Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/s77skh49",
-    "source": "Luma",
-    "blurb": "A Hamburg hackathon on building with agent harnesses, organised by LangChain Events.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A Hamburg hackathon on building with agent harnesses, organised by LangChain Events.",
-    "blurb_de": "Ein Hackathon in Hamburg zum Bauen mit Agent Harnesses, veranstaltet von LangChain Events."
-  },
-  {
-    "id": "react-day-berlin-build-apps-not-walls-for-the-ai-era-berlin-2026",
-    "title": "React Day Berlin - Build apps, not walls (for the AI era)",
-    "date": "2026-12-04",
-    "time": "09:00–19:00",
-    "city": "Berlin",
-    "venue": "KOSMOS, Karl-Marx-Allee 131a",
-    "format": "Conference",
-    "topics": [
-      "AI for React",
-      "Frontend"
-    ],
-    "organiser": "React Berlin",
-    "cost": "Free",
-    "url": "https://www.meetup.com/react-berlin-meetup/events/314907086/",
-    "source": "Meetup",
-    "blurb": "A Berlin conference on AI for React developers, with talks on Claude Code, MCP and the Vercel AI SDK.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A Berlin conference on AI for React developers, with talks on Claude Code, MCP and the Vercel AI SDK.",
-    "blurb_de": "Eine Konferenz in Berlin zu KI für React-Entwicklerinnen und -Entwickler, mit Vorträgen zu Claude Code, MCP und dem Vercel AI SDK."
-  },
-  {
-    "id": "software-engineering-starter-lab-chatbots-mit-ki-funktionen-leipzig-2026",
-    "title": "Software Engineering Starter Lab: Chatbots mit KI-Funktionen",
-    "date": "2026-12-04",
-    "time": "18:00–20:30",
-    "city": "Leipzig",
-    "venue": "SAE Institute Leipzig, Petersstraße 15-17, 04109 Leipzig",
-    "format": "Workshop",
-    "topics": [
-      "Chatbots",
-      "Applied AI",
-      "Discord bots"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.co.uk/e/software-engineering-starter-lab-chatbots-mit-ki-funktionen-tickets-1999662444200",
-    "source": "Brainberg",
-    "blurb": "A hands-on Leipzig workshop in which participants program their own Discord bot with AI features.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A hands-on Leipzig workshop in which participants program their own Discord bot with AI features.",
-    "blurb_de": "Ein praktischer Workshop in Leipzig, in dem die Teilnehmenden einen eigenen Discord-Bot mit KI-Funktionen programmieren."
-  },
-  {
     "id": "agentic-coding-studio-hamburg-2026-2026-12-05",
     "title": "agentic coding studio",
     "date": "2026-12-05",
@@ -831,6 +559,27 @@
     "firstSeen": "2026-11-26"
   },
   {
+    "id": "codex-shipmas-berlin-berlin-2026",
+    "title": "Codex Shipmas Berlin",
+    "date": "2026-12-09",
+    "time": "18:00–21:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Codex"
+    ],
+    "organiser": "Max Jendrall",
+    "cost": "Not listed",
+    "url": "https://luma.com/jucba7rh",
+    "source": "hackevents.net",
+    "blurb": "Community meetup in Kreuzberg, Berlin, with live demos of AI agent projects, pizza, snacks and networking before the holidays.",
+    "blurb_en": "Community meetup in Kreuzberg, Berlin, with live demos of AI agent projects, pizza, snacks and networking before the holidays.",
+    "blurb_de": "Community-Treffen in Kreuzberg (Berlin) mit Live-Demos von KI-Agenten-Projekten, Pizza, Snacks und Austausch zum Jahresende.",
+    "firstSeen": "2026-12-08"
+  },
+  {
     "id": "coffee-code-10-berlin-2026",
     "title": "Coffee & Code #10",
     "date": "2026-12-09",
@@ -1080,6 +829,25 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A two-day virtual conference for data scientists and data engineers with keynotes, talks and lightning talks.",
     "blurb_de": "Eine zweitägige virtuelle Konferenz für Data Scientists und Data Engineers mit Keynotes, Vorträgen und Lightning Talks."
+  },
+  {
+    "id": "shemeets-from-lab-to-leadership-gender-llms-and-value-creati-online-de-2026",
+    "title": "SheMeets: From Lab to Leadership – Gender, LLMs and Value Creation",
+    "date": "2026-12-09",
+    "city": "Online (DE)",
+    "format": "Webinar",
+    "topics": [
+      "Gender and AI",
+      "LLM"
+    ],
+    "organiser": "Lamarr Institute",
+    "cost": "Not listed",
+    "url": "https://lamarr-institute.org/events/shemeets-from-lab-to-leadership-gender-llms-and-value-creation/",
+    "source": "lamarr",
+    "blurb": "Online session by the Lamarr Institute on gender, LLMs and value creation, asking how fair artificial intelligence is.",
+    "blurb_en": "Online session by the Lamarr Institute on gender, LLMs and value creation, asking how fair artificial intelligence is.",
+    "blurb_de": "Online-Veranstaltung des Lamarr Institute zu Gender, LLMs und Wertschöpfung und zur Frage, wie fair künstliche Intelligenz ist.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "agent-evals-building-agents-that-get-better-over-time-berlin-2026",
@@ -1584,6 +1352,27 @@
     "blurb_de": "Eine kostenlose Brunch-Session in Frankfurt, die zeigt, wie KI-Helfer auf dem Smartphone bei Reiseplanung, Schreiben, Rezepten und Dokumenten unterstützen, ohne Fachjargon."
   },
   {
+    "id": "better-together-with-base44-w-the-ai-collective-berlin-2026",
+    "title": "Better Together With Base44 (w/ The AI Collective)",
+    "date": "2026-12-14",
+    "time": "16:00–19:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Workshop",
+    "topics": [
+      "AI app building",
+      "Social impact"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-sw-dec08",
+    "source": "hackevents.net",
+    "blurb": "Open-build challenge in Berlin where participants use Base44 and AI tools to solve a local problem with social impact.",
+    "blurb_en": "Open-build challenge in Berlin where participants use Base44 and AI tools to solve a local problem with social impact.",
+    "blurb_de": "Offene Build-Challenge in Berlin, bei der Teilnehmende mit Base44 und KI-Werkzeugen ein lokales Problem mit gesellschaftlicher Wirkung lösen.",
+    "firstSeen": "2026-12-08"
+  },
+  {
     "id": "ki-ringvorlesung-nurnberg-05-quantencomputing-und-ki-nuremberg-2026",
     "title": "KI-Ringvorlesung Nürnberg #05 — Quantencomputing und KI",
     "date": "2026-12-14",
@@ -1641,6 +1430,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A talk by Dora Demszky of Stanford on how much work AI should take on when listening to students' small-group math discussions.",
     "blurb_de": "Ein Vortrag von Dora Demszky von der Stanford University darüber, wie viel Arbeit KI übernehmen sollte, wenn sie mathematische Gespräche in Schülergruppen verfolgt."
+  },
+  {
+    "id": "8th-national-digital-health-symposium-ndhs-berlin-2026",
+    "title": "8th National Digital Health Symposium (NDHS)",
+    "date": "2026-12-15",
+    "time": "10:00–17:00",
+    "city": "Berlin",
+    "venue": "Design Offices Berlin Humboldthafen",
+    "format": "Conference",
+    "topics": [
+      "Digital health",
+      "AI"
+    ],
+    "organiser": "TMF e.V.",
+    "cost": "Not listed",
+    "url": "https://www.bifold.berlin/news-events/events/view/event-details/ai-and-digital-sovereignty-towards-the-medicine-of-the-future",
+    "source": "bifold",
+    "blurb": "Digital health symposium in Berlin on 15 December 2026 under the theme AI and Digital Sovereignty, towards the medicine of the future.",
+    "blurb_en": "Digital health symposium in Berlin on 15 December 2026 under the theme AI and Digital Sovereignty, towards the medicine of the future.",
+    "blurb_de": "Symposium zur Digitalen Gesundheit in Berlin am 15. Dezember 2026 zum Thema KI und digitale Souveränität, auf dem Weg zur Medizin der Zukunft.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "a-cncf-xmas-present-new-location-unlocked-with-mr-anderson-d-freiburg-2026",
@@ -1768,6 +1578,27 @@
     "blurb_en": "Holiday edition of the AI.WOMEN Circle in Hamburg, an evening of exchange for women working with AI or starting in the field.",
     "blurb_de": "Feiertagsausgabe des AI.WOMEN Circle in Hamburg, ein Abend zum Austausch für Frauen, die mit KI arbeiten oder neu einsteigen.",
     "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "bliss-ai-speaker-series-algorithmic-geometry-of-flexible-cog-berlin-2026",
+    "title": "BLISS AI Speaker Series: Algorithmic Geometry of Flexible Cognition in Brains and AI",
+    "date": "2026-12-15",
+    "time": "19:00–21:00",
+    "city": "Berlin",
+    "venue": "Technische Universität Berlin, C130, Institut für Chemie",
+    "format": "Meetup",
+    "topics": [
+      "AI research",
+      "Cognitive science"
+    ],
+    "organiser": "BLISS",
+    "cost": "Not listed",
+    "url": "https://www.bifold.berlin/news-events/events/view/event-details/bliss-ai-speaker-series-algorithmic-geometry-of-flexible-cognition-in-brains-and-ai",
+    "source": "bifold",
+    "blurb": "Talk by Ida Momennejad (Microsoft) on flexible cognition in brains and AI, followed by drinks and pizza.",
+    "blurb_en": "Talk by Ida Momennejad (Microsoft) on flexible cognition in brains and AI, followed by drinks and pizza.",
+    "blurb_de": "Vortrag von Ida Momennejad (Microsoft) über flexible Kognition in Gehirnen und KI, danach Getränke und Pizza.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "claude-meetup-dezember-frankfurt-2026",
@@ -2020,6 +1851,25 @@
     "blurb_en": "Hands-on workshop in Berlin where students build and deploy a first AI app on AWS, starting with Amazon Bedrock; no cloud experience is needed.",
     "blurb_de": "Praktischer Workshop in Berlin, in dem Studierende gemeinsam eine erste KI-App auf AWS bauen und veröffentlichen; Cloud-Vorkenntnisse sind nicht nötig.",
     "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "ki-transformation-zwischen-cloud-architektur-und-unternehmen-hanover-2026",
+    "title": "KI-Transformation zwischen Cloud-Architektur und Unternehmenskultur",
+    "date": "2026-12-16",
+    "city": "Hanover",
+    "format": "Meetup",
+    "topics": [
+      "AI transformation",
+      "Cloud architecture"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://dev.events/conferences/ki-transformation-zwischen-cloud-architektur-und-unternehmenskultur-317736470",
+    "source": "dev.events",
+    "blurb": "Meetup in Hanover on AI transformation, covering cloud architecture and corporate culture.",
+    "blurb_en": "Meetup in Hanover on AI transformation, covering cloud architecture and corporate culture.",
+    "blurb_de": "Meetup in Hannover zur KI-Transformation zwischen Cloud-Architektur und Unternehmenskultur.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "pydata-berlin-2026-december-meetup-berlin-2026",
@@ -2474,6 +2324,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A second afterwork evening focused on women in AI at The Cloud One in Nuremberg, with entry from 17:00 and the start at 18:00.",
     "blurb_de": "Ein zweiter Feierabend-Abend rund um Frauen in der KI im The Cloud One in Nürnberg; Einlass ab 17:00 Uhr, Beginn um 18:00 Uhr."
+  },
+  {
+    "id": "bliss-ai-speaker-series-the-importance-of-model-specs-and-co-berlin-2027",
+    "title": "BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety",
+    "date": "2027-01-12",
+    "time": "19:00–21:00",
+    "city": "Berlin",
+    "venue": "Technische Universität Berlin, Institut für Chemie - C130",
+    "format": "Meetup",
+    "topics": [
+      "AI safety",
+      "AI research"
+    ],
+    "organiser": "BLISS",
+    "cost": "Not listed",
+    "url": "https://www.bifold.berlin/news-events/events/view/event-details/bliss-ai-speaker-series-the-importance-of-model-specs-and-constitutions-for-ai-safety",
+    "source": "bifold",
+    "blurb": "Talk by Robert McCarthy (University College London) on model specs and constitutions for AI safety, followed by drinks and pizza.",
+    "blurb_en": "Talk by Robert McCarthy (University College London) on model specs and constitutions for AI safety, followed by drinks and pizza.",
+    "blurb_de": "Vortrag von Robert McCarthy (University College London) zu Model Specs und Konstitutionen für KI-Sicherheit, danach Getränke und Pizza.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "ki-barcamp-ai-meets-shopfloor-denkendorf-2027",
@@ -3121,6 +2992,27 @@
     "blurb_de": "Vortrag von Pavel Izmailov von Anthropic darüber, wie Reasoning von Pretraining bis Post-Training entsteht, anschließend Networking."
   },
   {
+    "id": "bliss-ai-speaker-series-understanding-reasoning-from-pretrai-berlin-2027",
+    "title": "BLISS AI Speaker Series: Understanding Reasoning from Pretraining to Post-Training",
+    "date": "2027-02-02",
+    "time": "19:00–21:00",
+    "city": "Berlin",
+    "venue": "Technische Universität Berlin -C130, Institut für Chemie",
+    "format": "Meetup",
+    "topics": [
+      "LLM",
+      "AI research"
+    ],
+    "organiser": "BLISS",
+    "cost": "Not listed",
+    "url": "https://www.bifold.berlin/news-events/events/view/event-details/bliss-ai-speaker-series-understanding-reasoning-from-pretraining-to-post-training",
+    "source": "bifold",
+    "blurb": "Talk by Pavel Izmailov (Anthropic) on understanding reasoning from pretraining to post-training, followed by drinks and pizza.",
+    "blurb_en": "Talk by Pavel Izmailov (Anthropic) on understanding reasoning from pretraining to post-training, followed by drinks and pizza.",
+    "blurb_de": "Vortrag von Pavel Izmailov (Anthropic) zum Verständnis von Reasoning vom Pretraining bis zum Post-Training, danach Getränke und Pizza.",
+    "firstSeen": "2026-12-08"
+  },
+  {
     "id": "learntec-2027-karlsruhe-2027",
     "title": "LEARNTEC 2027",
     "date": "2027-02-02",
@@ -3365,6 +3257,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Workshop module on using AI legally in companies, covering rules for business use and training and labelling duties, hosted at August Kreienbaum GmbH.",
     "blurb_de": "Workshop-Modul zur rechtssicheren Nutzung von KI in Unternehmen, mit Regeln für den betrieblichen Einsatz sowie Schulungs- und Kennzeichnungspflichten; Gastgeber ist die August Kreienbaum GmbH."
+  },
+  {
+    "id": "dvc-data-ai-lunch-meetup-hamburg-hamburg-2027-2027-02-18",
+    "title": "DVC Data & AI Lunch Meetup Hamburg",
+    "date": "2027-02-18",
+    "time": "12:30–14:30",
+    "city": "Hamburg",
+    "venue": "Viet Bowl Hamburg, Hamburg",
+    "format": "Networking",
+    "topics": [
+      "Data & AI",
+      "Community"
+    ],
+    "organiser": "Rouven Pampus",
+    "cost": "Not listed",
+    "url": "https://luma.com/b293gugn",
+    "source": "hackevents.net",
+    "blurb": "Relaxed lunch meetup in Hamburg for open conversation about data and AI, with no agenda and no sales pitches.",
+    "blurb_en": "Relaxed lunch meetup in Hamburg for open conversation about data and AI, with no agenda and no sales pitches.",
+    "blurb_de": "Entspannter Mittagstisch in Hamburg für den offenen Austausch über Daten und KI, ohne Agenda und ohne Verkaufsgespräche.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "autoresearch-berlin-conference-berlin-2027",
@@ -3797,6 +3710,25 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Esri conference and expo in Bonn on GeoAI, connected digital twins and spatial data analysis.",
     "blurb_de": "Esri-Konferenz und Ausstellung in Bonn zu GeoAI, vernetzten digitalen Zwillingen und Analyse räumlicher Daten."
+  },
+  {
+    "id": "tantive-ki-abend-nurnberg-ki-aber-wie-marz-2027-nuremberg-2027",
+    "title": "Tantive KI-Abend Nürnberg: KI, aber wie? (März 2027)",
+    "date": "2027-03-03",
+    "city": "Nuremberg",
+    "format": "Workshop",
+    "topics": [
+      "AI use cases",
+      "Leadership"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/tantive-ki-abend-nuernberg-2027-03/",
+    "source": "aieventlist.ai",
+    "blurb": "Interactive AI evening in Nuremberg for decision-makers, limited to 20 places, where small groups work out real AI use cases.",
+    "blurb_en": "Interactive AI evening in Nuremberg for decision-makers, limited to 20 places, where small groups work out real AI use cases.",
+    "blurb_de": "Interaktiver KI-Abend in Nürnberg für Entscheidende (max. 20 Plätze), in dem kleine Gruppen konkrete KI-Anwendungsfälle erarbeiten.",
+    "firstSeen": "2026-12-08"
   },
   {
     "id": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2027-2027-03-03",
@@ -4318,5 +4250,90 @@
     "blurb_en": "EMEA summit of the Open Compute Project in Hamburg on 6 April 2027.",
     "blurb_de": "EMEA-Gipfel des Open Compute Project in Hamburg am 6. April 2027.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "agentiq-world-berlin-2027-berlin-2027",
+    "title": "Agentiq World Berlin 2027",
+    "date": "2027-04-07",
+    "endDate": "2027-04-08",
+    "city": "Berlin",
+    "venue": "Berlin, Germany",
+    "format": "Conference",
+    "topics": [
+      "Agentic AI",
+      "AI events"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/agentiq-world-berlin-2027",
+    "source": "agentconfs.com",
+    "blurb": "Conference in Berlin on 7 April 2027, listed among AI agent events.",
+    "blurb_en": "Conference in Berlin on 7 April 2027, listed among AI agent events.",
+    "blurb_de": "Konferenz in Berlin am 7. April 2027, gelistet unter KI-Agenten-Veranstaltungen.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "chatbot-summit-berlin-2027-berlin-2027",
+    "title": "Chatbot Summit Berlin 2027",
+    "date": "2027-04-07",
+    "endDate": "2027-04-08",
+    "city": "Berlin",
+    "venue": "Berlin, Germany",
+    "format": "Conference",
+    "topics": [
+      "Chatbots",
+      "Conversational AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/chatbot-summit-berlin-2027",
+    "source": "agentconfs.com",
+    "blurb": "Conference in Berlin on 7 April 2027 about chatbots and conversational AI.",
+    "blurb_en": "Conference in Berlin on 7 April 2027 about chatbots and conversational AI.",
+    "blurb_de": "Konferenz in Berlin am 7. April 2027 zu Chatbots und Conversational AI.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "opensearchcon-europe-berlin-2027",
+    "title": "OpenSearchCon Europe",
+    "date": "2027-04-07",
+    "endDate": "2027-04-08",
+    "time": "02:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Conference",
+    "topics": [
+      "Search engines",
+      "Databases"
+    ],
+    "organiser": "The Linux Foundation",
+    "cost": "Free",
+    "url": "https://dev.events/conferences/open-search-con-europe-d1b6ivoy",
+    "source": "hackevents.net",
+    "blurb": "Data and database conference in Berlin on 7 April 2027, organised by The Linux Foundation.",
+    "blurb_en": "Data and database conference in Berlin on 7 April 2027, organised by The Linux Foundation.",
+    "blurb_de": "Konferenz zu Daten und Datenbanken in Berlin am 7. April 2027, organisiert von The Linux Foundation.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "vibe-coding-cologne-let-s-learn-ai-assisted-coding-cologne-2027-2027-04-07",
+    "title": "Vibe Coding Cologne | Let's learn AI assisted coding",
+    "date": "2027-04-07",
+    "time": "18:30–21:00",
+    "city": "Cologne",
+    "venue": "STARTPLATZ, Cologne",
+    "format": "Workshop",
+    "topics": [
+      "AI-assisted coding",
+      "Vibe coding"
+    ],
+    "organiser": "PIRATE SKILLS",
+    "cost": "Free",
+    "url": "https://www.meetup.com/pirateskills/events/316879885/",
+    "source": "Meetup",
+    "blurb": "Free evening session in Cologne to learn AI-assisted coding and get to a working product faster.",
+    "blurb_en": "Free evening session in Cologne to learn AI-assisted coding and get to a working product faster.",
+    "blurb_de": "Kostenloser Abend in Köln, an dem man lernt, mit KI-gestütztem Programmieren schneller zu einem funktionierenden Produkt zu kommen.",
+    "firstSeen": "2026-12-08"
   }
 ]
