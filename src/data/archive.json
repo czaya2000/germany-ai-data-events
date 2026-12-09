@@ -3692,5 +3692,67 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A hands-on Leipzig workshop in which participants program their own Discord bot with AI features.",
     "blurb_de": "Ein praktischer Workshop in Leipzig, in dem die Teilnehmenden einen eigenen Discord-Bot mit KI-Funktionen programmieren."
+  },
+  {
+    "id": "agentic-coding-studio-hamburg-2026-2026-12-05",
+    "title": "agentic coding studio",
+    "date": "2026-12-05",
+    "time": "09:30–13:00",
+    "city": "Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "Agentic coding",
+      "AI tools"
+    ],
+    "organiser": "AI BEAVERS | HAMBURG",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-beavers/events/317437758/",
+    "source": "Meetup",
+    "blurb": "A relaxed coffee-chat evening for AI builders in Hamburg to share new tools, models and workflows and get feedback on projects.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A relaxed coffee-chat evening for AI builders in Hamburg to share new tools, models and workflows and get feedback on projects.",
+    "blurb_de": "Ein entspannter Kaffee-Abend für KI-Entwicklerinnen und -Entwickler in Hamburg, um neue Werkzeuge, Modelle und Workflows zu teilen und Feedback zu Projekten zu holen."
+  },
+  {
+    "id": "devfest-munich-2026-munich-innovates-ai-cloud-beyond-munich-2026",
+    "title": "DevFest Munich 2026 - Munich Innovates: AI, Cloud & Beyond",
+    "date": "2026-12-05",
+    "time": "09:00–17:29",
+    "city": "Munich",
+    "venue": "Google Munich - Safety Engineering Center, 33 Erika-Mann-Straße",
+    "format": "Conference",
+    "topics": [
+      "AI",
+      "Cloud",
+      "Google technologies"
+    ],
+    "organiser": "GDG Munich",
+    "cost": "Free",
+    "url": "https://www.meetup.com/gdg-munich/events/317371676/",
+    "source": "Meetup",
+    "blurb": "A full-day Munich developer event with technical talks, workshops and real-world AI applications alongside cloud and Google technologies.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A full-day Munich developer event with technical talks, workshops and real-world AI applications alongside cloud and Google technologies.",
+    "blurb_de": "Ein ganztägiges Entwicklerevent in München mit fachlichen Vorträgen, Workshops und praktischen KI-Anwendungen, dazu Cloud- und Google-Technologien."
+  },
+  {
+    "id": "play-think-with-ai-berlin-2026",
+    "title": "Play & Think with AI",
+    "date": "2026-12-05",
+    "time": "15:00–18:00",
+    "city": "Berlin",
+    "venue": "Epitech Berlin, Naglerstrasse 4, 10365 Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.de/e/play-think-with-ai-tickets-2005123015917",
+    "source": "Brainberg",
+    "blurb": "A casual Berlin meetup where people explore playful AI tricks together.",
+    "blurb_en": "A casual Berlin meetup where people explore playful AI tricks together.",
+    "blurb_de": "Ein lockeres Treffen in Berlin, bei dem man gemeinsam spielerisch KI-Tricks ausprobiert.",
+    "firstSeen": "2026-12-05"
   }
 ]

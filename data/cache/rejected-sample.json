@@ -1,33 +1,6 @@
 {
 	"dedupeMerges": [
 		{
-			"kept": "#0XX Bastelrunde - Event Driven Development",
-			"merged": "#032 Bastelrunde - Event Driven Development",
-			"date": "2026-12-08",
-			"sources": [
-				"meetup:lorawan-leipzig-usergroup",
-				"meetup:lorawan-leipzig-usergroup"
-			]
-		},
-		{
-			"kept": "#0XX Bastelrunde - Event Driven Development",
-			"merged": "#032 Bastelrunde - Event Driven Development",
-			"date": "2026-12-08",
-			"sources": [
-				"meetup:lorawan-leipzig-usergroup",
-				"meetup:lorawan-leipzig-usergroup"
-			]
-		},
-		{
-			"kept": "#032 Bastelrunde - Event Driven Development",
-			"merged": "#0XX Bastelrunde - Event Driven Development",
-			"date": "2027-01-12",
-			"sources": [
-				"meetup:lorawan-leipzig-usergroup",
-				"meetup:lorawan-leipzig-usergroup"
-			]
-		},
-		{
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027 | Data & AI Event",
 			"date": "2027-03-17",
@@ -88,15 +61,6 @@
 			"sources": [
 				"agentconfs",
 				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "#0XX Bastelrunde - Event Driven Development",
-			"merged": "#032 Bastelrunde - Event Driven Development",
-			"date": "2026-12-08",
-			"sources": [
-				"meetup:lorawan-leipzig-usergroup",
-				"brainberg"
 			]
 		},
 		{
@@ -178,6 +142,15 @@
 			"sources": [
 				"deutschlandki",
 				"aieventlist-munich"
+			]
+		},
+		{
+			"kept": "Abendessen & Austausch: KI-Produkte in der Praxis los",
+			"merged": "Abendessen & Austausch: KI-Produkte in der Praxis",
+			"date": "2026-12-10",
+			"sources": [
+				"meetup:ai-product-people-stuttgart",
+				"brainberg"
 			]
 		},
 		{

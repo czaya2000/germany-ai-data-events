@@ -1,67 +1,5 @@
 [
   {
-    "id": "agentic-coding-studio-hamburg-2026-2026-12-05",
-    "title": "agentic coding studio",
-    "date": "2026-12-05",
-    "time": "09:30–13:00",
-    "city": "Hamburg",
-    "format": "Meetup",
-    "topics": [
-      "Agentic coding",
-      "AI tools"
-    ],
-    "organiser": "AI BEAVERS | HAMBURG",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ai-beavers/events/317437758/",
-    "source": "Meetup",
-    "blurb": "A relaxed coffee-chat evening for AI builders in Hamburg to share new tools, models and workflows and get feedback on projects.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A relaxed coffee-chat evening for AI builders in Hamburg to share new tools, models and workflows and get feedback on projects.",
-    "blurb_de": "Ein entspannter Kaffee-Abend für KI-Entwicklerinnen und -Entwickler in Hamburg, um neue Werkzeuge, Modelle und Workflows zu teilen und Feedback zu Projekten zu holen."
-  },
-  {
-    "id": "devfest-munich-2026-munich-innovates-ai-cloud-beyond-munich-2026",
-    "title": "DevFest Munich 2026 - Munich Innovates: AI, Cloud & Beyond",
-    "date": "2026-12-05",
-    "time": "09:00–17:29",
-    "city": "Munich",
-    "venue": "Google Munich - Safety Engineering Center, 33 Erika-Mann-Straße",
-    "format": "Conference",
-    "topics": [
-      "AI",
-      "Cloud",
-      "Google technologies"
-    ],
-    "organiser": "GDG Munich",
-    "cost": "Free",
-    "url": "https://www.meetup.com/gdg-munich/events/317371676/",
-    "source": "Meetup",
-    "blurb": "A full-day Munich developer event with technical talks, workshops and real-world AI applications alongside cloud and Google technologies.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A full-day Munich developer event with technical talks, workshops and real-world AI applications alongside cloud and Google technologies.",
-    "blurb_de": "Ein ganztägiges Entwicklerevent in München mit fachlichen Vorträgen, Workshops und praktischen KI-Anwendungen, dazu Cloud- und Google-Technologien."
-  },
-  {
-    "id": "play-think-with-ai-berlin-2026",
-    "title": "Play & Think with AI",
-    "date": "2026-12-05",
-    "time": "15:00–18:00",
-    "city": "Berlin",
-    "venue": "Epitech Berlin, Naglerstrasse 4, 10365 Berlin",
-    "format": "Meetup",
-    "topics": [
-      "AI"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.de/e/play-think-with-ai-tickets-2005123015917",
-    "source": "Brainberg",
-    "blurb": "A casual Berlin meetup where people explore playful AI tricks together.",
-    "blurb_en": "A casual Berlin meetup where people explore playful AI tricks together.",
-    "blurb_de": "Ein lockeres Treffen in Berlin, bei dem man gemeinsam spielerisch KI-Tricks ausprobiert.",
-    "firstSeen": "2026-12-05"
-  },
-  {
     "id": "agentic-software-engineering-was-andere-bereiche-daraus-lern-online-de-2026",
     "title": "Agentic Software Engineering: Was andere Bereiche daraus lernen können",
     "date": "2026-12-07",
@@ -850,6 +788,27 @@
     "firstSeen": "2026-12-08"
   },
   {
+    "id": "abendessen-austausch-ki-produkte-in-der-praxis-los-stuttgart-2026",
+    "title": "Abendessen & Austausch: KI-Produkte in der Praxis los",
+    "date": "2026-12-10",
+    "time": "19:00–21:00",
+    "city": "Stuttgart",
+    "venue": "Ristoramre La Commedia, Büchsenstrasse 26, 70174 Stuttgart",
+    "format": "Networking",
+    "topics": [
+      "AI products",
+      "Product management"
+    ],
+    "organiser": "AI Product People Stuttgart",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-product-people-stuttgart/events/316974601/",
+    "source": "Meetup",
+    "blurb": "A shared dinner for product people in Stuttgart to exchange experiences with using AI in their products.",
+    "blurb_en": "A shared dinner for product people in Stuttgart to exchange experiences with using AI in their products.",
+    "blurb_de": "Ein gemeinsames Abendessen für Produktverantwortliche in Stuttgart, um Erfahrungen mit KI in Produkten auszutauschen.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "agent-evals-building-agents-that-get-better-over-time-berlin-2026",
     "title": "Agent Evals: Building Agents That Get Better Over Time",
     "date": "2026-12-10",
@@ -1223,6 +1182,27 @@
     "blurb_en": "Christmas party for Berlin's Python communities at c-base, with food and conversation.",
     "blurb_de": "Weihnachtsfeier der Berliner Python-Communities im c-base mit Essen und Austausch.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "ai-filmmaking-meetup-10-filmhack-recap-and-showcase-berlin-2026",
+    "title": "AI Filmmaking Meetup #10: FILMHACK Recap and showcase",
+    "date": "2026-12-11",
+    "time": "18:00–21:30",
+    "city": "Berlin",
+    "venue": "Chausseestraße 36, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI filmmaking",
+      "Generative AI"
+    ],
+    "organiser": "FILMAKERS.AI",
+    "cost": "Not listed",
+    "url": "https://luma.com/vz41zkpn",
+    "source": "Luma",
+    "blurb": "A Berlin meetup on AI filmmaking with a recap of the FILMHACK event and a showcase of work.",
+    "blurb_en": "A Berlin meetup on AI filmmaking with a recap of the FILMHACK event and a showcase of work.",
+    "blurb_de": "Ein Berliner Meetup zu KI in der Filmproduktion mit Rückblick auf den FILMHACK und einer Präsentation von Arbeiten.",
+    "firstSeen": "2026-12-09"
   },
   {
     "id": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
@@ -1833,6 +1813,27 @@
     "firstSeen": "2026-12-02"
   },
   {
+    "id": "data-literacy-the-people-in-people-analytics-potentiale-und--online-de-2026",
+    "title": "Data Literacy: The People in People Analytics: Potentiale und Risiken von algorithmischen Systemen in der Personalführun",
+    "date": "2026-12-16",
+    "time": "15:45–17:15",
+    "city": "Online (DE)",
+    "venue": "online (ZOOM)",
+    "format": "Webinar",
+    "topics": [
+      "People analytics",
+      "Algorithmic systems"
+    ],
+    "organiser": "Karlsruher Institut für Technologie (KIT)",
+    "cost": "Not listed",
+    "url": "https://www.kit.edu/kit/veranstaltungskalender.php/event/63015#calendar_top",
+    "source": "kit",
+    "blurb": "An online talk at KIT on the potential and risks of algorithmic people-analytics systems in personnel management.",
+    "blurb_en": "An online talk at KIT on the potential and risks of algorithmic people-analytics systems in personnel management.",
+    "blurb_de": "Online-Vortrag am KIT über Chancen und Risiken algorithmischer People-Analytics-Systeme in der Personalführung.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "hands-on-workshop-build-your-first-ai-app-on-aws-berlin-2026",
     "title": "Hands-on Workshop: Build Your First AI App on AWS",
     "date": "2026-12-16",
@@ -1851,6 +1852,27 @@
     "blurb_en": "Hands-on workshop in Berlin where students build and deploy a first AI app on AWS, starting with Amazon Bedrock; no cloud experience is needed.",
     "blurb_de": "Praktischer Workshop in Berlin, in dem Studierende gemeinsam eine erste KI-App auf AWS bauen und veröffentlichen; Cloud-Vorkenntnisse sind nicht nötig.",
     "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "ki-mensch-bremen-2026",
+    "title": "KI & Mensch",
+    "date": "2026-12-16",
+    "time": "15:00–18:00",
+    "city": "Bremen",
+    "venue": "DIGITAL HUB INDUSTRY Bremen, Konrad-Zuse-Straße 6a, 28359 Bremen",
+    "format": "Workshop",
+    "topics": [
+      "AI basics",
+      "Applied AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://www.eventbrite.de/e/ki-mensch-tickets-1997565129074",
+    "source": "Brainberg",
+    "blurb": "A session in Bremen on the basics for using AI successfully.",
+    "blurb_en": "A session in Bremen on the basics for using AI successfully.",
+    "blurb_de": "Ein Termin in Bremen zu den Grundlagen für den erfolgreichen Einsatz von KI.",
+    "firstSeen": "2026-12-09"
   },
   {
     "id": "ki-transformation-zwischen-cloud-architektur-und-unternehmen-hanover-2026",
@@ -2102,6 +2124,27 @@
     "firstSeen": "2026-12-07"
   },
   {
+    "id": "research-check-in-keeping-your-ai-safety-research-relevant-i-berlin-2026",
+    "title": "Research Check-in: Keeping Your AI Safety Research Relevant in a Fast-Moving Field",
+    "date": "2026-12-17",
+    "time": "11:30–13:00",
+    "city": "Berlin",
+    "venue": "CIC Berlin, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI safety",
+      "AI research"
+    ],
+    "organiser": "Trevor Lohrbeer",
+    "cost": "Not listed",
+    "url": "https://luma.com/7d128x11",
+    "source": "hackevents.net",
+    "blurb": "A recurring informal check-in in Berlin where participants discuss recent AI safety research and developments.",
+    "blurb_en": "A recurring informal check-in in Berlin where participants discuss recent AI safety research and developments.",
+    "blurb_de": "Ein regelmäßiges, informelles Treffen in Berlin, bei dem aktuelle Forschung und Entwicklungen zur KI-Sicherheit besprochen werden.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "wie-ich-agentische-softwareentwicklung-lieben-lernte-hamburg-2026",
     "title": "Wie ich agentische Softwareentwicklung lieben lernte",
     "date": "2026-12-17",
@@ -2347,6 +2390,48 @@
     "firstSeen": "2026-12-08"
   },
   {
+    "id": "data-literacy-informationssouveranitat-nach-dem-generativen--karlsruhe-2027",
+    "title": "Data Literacy: Informationssouveränität nach dem generativen Turn: KI-Kompetenzvermittlung an der KIT-Bibliothek",
+    "date": "2027-01-13",
+    "time": "15:45–17:15",
+    "city": "Karlsruhe",
+    "venue": "Geb. 50.28 InformatiKOM II, R 010 (SR 2)",
+    "format": "Meetup",
+    "topics": [
+      "AI literacy",
+      "Information literacy"
+    ],
+    "organiser": "KIT-Bibliothek",
+    "cost": "Not listed",
+    "url": "https://www.kit.edu/kit/veranstaltungskalender.php/event/63016#calendar_top",
+    "source": "kit",
+    "blurb": "A talk at KIT in Karlsruhe on information sovereignty and AI literacy for scientific work with generative AI.",
+    "blurb_en": "A talk at KIT in Karlsruhe on information sovereignty and AI literacy for scientific work with generative AI.",
+    "blurb_de": "Vortrag am KIT in Karlsruhe über Informationssouveränität und KI-Kompetenz beim wissenschaftlichen Arbeiten mit generativer KI.",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "jan-13-physical-ai-meetup-general-purpose-robots-online-de-2027",
+    "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
+    "date": "2027-01-13",
+    "time": "18:00–20:00",
+    "city": "Online (DE)",
+    "format": "Meetup",
+    "topics": [
+      "Physical AI",
+      "Robotics",
+      "Computer vision"
+    ],
+    "organiser": "München AI, Machine Learning and Computer Vision Meetup",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317750306/",
+    "source": "Meetup",
+    "blurb": "An online session of the Munich Physical AI and computer vision meetup series on how robots learn to take on many jobs.",
+    "blurb_en": "An online session of the Munich Physical AI and computer vision meetup series on how robots learn to take on many jobs.",
+    "blurb_de": "Eine Online-Sitzung der Münchner Meetup-Reihe zu Physical AI und Computer Vision, wie Roboter lernen, viele Aufgaben zu übernehmen.",
+    "firstSeen": "2026-12-09"
+  },
+  {
     "id": "ki-barcamp-ai-meets-shopfloor-denkendorf-2027",
     "title": "KI-Barcamp | AI meets shopfloor",
     "date": "2027-01-13",
@@ -2367,6 +2452,48 @@
     "blurb_en": "Two-day barcamp in Denkendorf, starting 13 January 2027, where interdisciplinary teams tackle real production problems with industrial AI.",
     "blurb_de": "Zweitägiges Barcamp in Denkendorf ab dem 13. Januar 2027, bei dem interdisziplinäre Teams reale Produktionsprobleme mit Industrial AI lösen.",
     "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "smarte-recherche-ki-tools-sinnvoll-im-rechercheprozess-nutze-online-de-2027",
+    "title": "Smarte Recherche: KI-Tools sinnvoll im Rechercheprozess nutzen",
+    "date": "2027-01-13",
+    "time": "11:00–12:30",
+    "city": "Online (DE)",
+    "venue": "Online",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Research tools"
+    ],
+    "organiser": "Karlsruher Institut für Technologie (KIT)",
+    "cost": "Not listed",
+    "url": "https://www.kit.edu/kit/veranstaltungskalender.php/event/62578#calendar_top",
+    "source": "kit",
+    "blurb": "An interactive online workshop on which AI tools suit scientific literature research, with practical tips for responsible use.",
+    "blurb_en": "An interactive online workshop on which AI tools suit scientific literature research, with practical tips for responsible use.",
+    "blurb_de": "Interaktiver Online-Workshop, welche KI-Werkzeuge sich für die wissenschaftliche Literaturrecherche eignen, mit praktischen Tipps zum verantwortungsvollen Einsatz.",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "colloquium-fundamentale-humanoide-roboter-verkorperte-kunstl-karlsruhe-2027",
+    "title": "Colloquium Fundamentale: Humanoide Roboter: Verkörperte Künstliche Intelligenz als Assistenz in der Pflege",
+    "date": "2027-01-14",
+    "time": "18:00–19:30",
+    "city": "Karlsruhe",
+    "venue": "InformatiKOM, Geb. 50.19, KIT Campus Süd, Adenauerring 12",
+    "format": "Meetup",
+    "topics": [
+      "Humanoid robots",
+      "AI in care"
+    ],
+    "organiser": "Karlsruher Institut für Technologie (KIT)",
+    "cost": "Not listed",
+    "url": "https://www.kit.edu/kit/veranstaltungskalender.php/event/63052#calendar_top",
+    "source": "kit",
+    "blurb": "A public lecture at KIT in Karlsruhe on humanoid robots with embodied AI as assistance in nursing care.",
+    "blurb_en": "A public lecture at KIT in Karlsruhe on humanoid robots with embodied AI as assistance in nursing care.",
+    "blurb_de": "Öffentlicher Vortrag am KIT in Karlsruhe über humanoide Roboter mit verkörperter KI als Assistenz in der Pflege.",
+    "firstSeen": "2026-12-09"
   },
   {
     "id": "dld-munich-2027-munich-2027",
@@ -4335,5 +4462,47 @@
     "blurb_en": "Free evening session in Cologne to learn AI-assisted coding and get to a working product faster.",
     "blurb_de": "Kostenloser Abend in Köln, an dem man lernt, mit KI-gestütztem Programmieren schneller zu einem funktionierenden Produkt zu kommen.",
     "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "finovai-summit-2027-munich-2027",
+    "title": "FINOVAI Summit 2027",
+    "date": "2027-04-08",
+    "endDate": "2027-04-09",
+    "city": "Munich",
+    "venue": "Munich, Germany",
+    "format": "Conference",
+    "topics": [
+      "AI",
+      "Finance"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/finovai-summit-2027",
+    "source": "agentconfs.com",
+    "blurb": "A 2027 summit in Munich on finance and AI; further details are on the organiser's official website.",
+    "blurb_en": "A 2027 summit in Munich on finance and AI; further details are on the organiser's official website.",
+    "blurb_de": "Ein Gipfeltreffen 2027 in München zu Finanzen und KI; Details stehen auf der offiziellen Website des Veranstalters.",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "medizinprodukte-im-kontext-der-ki-verordnung-regulatorische--online-de-2027",
+    "title": "Medizinprodukte im Kontext der KI-Verordnung: Regulatorische Herausforderungen im Zusammenspiel der Regelwerke",
+    "date": "2027-04-08",
+    "time": "09:00–13:00",
+    "city": "Online (DE)",
+    "venue": "Berlin",
+    "format": "Webinar",
+    "topics": [
+      "AI Act",
+      "Medical devices"
+    ],
+    "organiser": "bwcon",
+    "cost": "Not listed",
+    "url": "https://events.bwcon.de/events/medizinprodukte-im-kontext-der-ki-verordnung-regulatorische-herausforderungen-im-zusammenspiel-der-regelwerke-2/",
+    "source": "bwcon",
+    "blurb": "An online seminar on how the EU AI Act and medical device rules interact.",
+    "blurb_en": "An online seminar on how the EU AI Act and medical device rules interact.",
+    "blurb_de": "Online-Seminar zum Zusammenspiel von KI-Verordnung und Regeln für Medizinprodukte.",
+    "firstSeen": "2026-12-09"
   }
 ]

@@ -1672,6 +1672,55 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-07"
+		},
+		"ai-builder-in-lulu-und-umgebung": {
+			"firstSeen": "2026-12-09",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-09"
+		},
+		"ai-product-people-stuttgart": {
+			"firstSeen": "2026-12-09",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-09"
+		},
+		"ai-beavers-kiel": {
+			"firstSeen": "2026-12-09",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-09"
+		},
+		"owasp_muenchen_stammtisch": {
+			"firstSeen": "2026-12-09",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-09"
+		},
+		"aws-usergroup-hannover": {
+			"firstSeen": "2026-12-09",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-09"
+		},
+		"cocoaheads_ac": {
+			"firstSeen": "2026-12-09",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-09"
+		},
+		"aws-bonn": {
+			"firstSeen": "2026-12-09",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-09"
 		}
 	}
 }
