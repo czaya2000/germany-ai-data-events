@@ -19,6 +19,24 @@
 			]
 		},
 		{
+			"kept": "Hackers Want In. The EU Wants Secure Products",
+			"merged": "Munich | Hackers want in. The EU wants secure products.",
+			"date": "2026-12-16",
+			"sources": [
+				"aieventlist-munich",
+				"hackevents-ai"
+			]
+		},
+		{
+			"kept": "Hackers Want In. The EU Wants Secure Products",
+			"merged": "Munich | Hackers want in. The EU wants secure products.",
+			"date": "2026-12-16",
+			"sources": [
+				"aieventlist-munich",
+				"hackevents-data"
+			]
+		},
+		{
 			"kept": "KI-Summit Germany 2027",
 			"merged": "KI Summit Stuttgart — Wandel durch Agentic Development",
 			"date": "2027-01-29",
@@ -82,15 +100,6 @@
 			]
 		},
 		{
-			"kept": "KI ausbilden – Was sind Essentials?",
-			"merged": "KI ausbilden - Was sind Essentials?",
-			"date": "2026-12-10",
-			"sources": [
-				"aieventlist-stuttgart",
-				"hackevents-ai"
-			]
-		},
-		{
 			"kept": "AI Builders Monthly - Berlin",
 			"merged": "AI Builders Monthly — Berlin (Dezember 2026)",
 			"date": "2026-12-15",
@@ -145,15 +154,6 @@
 			]
 		},
 		{
-			"kept": "Abendessen & Austausch: KI-Produkte in der Praxis los",
-			"merged": "Abendessen & Austausch: KI-Produkte in der Praxis",
-			"date": "2026-12-10",
-			"sources": [
-				"meetup:ai-product-people-stuttgart",
-				"brainberg"
-			]
-		},
-		{
 			"kept": "AI Agents Summit 2027",
 			"merged": "AI Agents Summit Berlin 2027",
 			"date": "2027-03-11",
@@ -205,15 +205,6 @@
 			"sources": [
 				"meetup:ai-nights-nurnberg",
 				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "Munich | Hackers want in. The EU wants secure products.",
-			"merged": "Hackers Want In. The EU Wants Secure Products",
-			"date": "2026-12-16",
-			"sources": [
-				"hackevents-ai",
-				"brainberg"
 			]
 		}
 	],

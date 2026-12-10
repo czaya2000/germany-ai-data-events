@@ -1721,6 +1721,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-09"
+		},
+		"ms-cloud-collaboration-community-hannover-msccch": {
+			"firstSeen": "2026-12-10",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-10"
 		}
 	}
 }
