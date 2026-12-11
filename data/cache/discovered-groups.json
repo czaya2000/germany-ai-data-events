@@ -1728,6 +1728,76 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-10"
+		},
+		"owasp-berlin": {
+			"firstSeen": "2026-12-11",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"frankfurt-am-main-kubernetes-meetup": {
+			"firstSeen": "2026-12-11",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"aws-user-group-dusseldorf": {
+			"firstSeen": "2026-12-11",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"kotlin-berlin": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"seo-meetup-hamburg": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"flutter-dach": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"cocoaheads-berlin": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"web-and-wine": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"aws-sbg-at-paderborn-university-warburger-strasse-campus": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
+		},
+		"nurnberg-wordpress-meetup": {
+			"firstSeen": "2026-12-11",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-11"
 		}
 	}
 }

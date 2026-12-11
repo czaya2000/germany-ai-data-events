@@ -3754,5 +3754,148 @@
     "blurb_en": "A casual Berlin meetup where people explore playful AI tricks together.",
     "blurb_de": "Ein lockeres Treffen in Berlin, bei dem man gemeinsam spielerisch KI-Tricks ausprobiert.",
     "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "agentic-software-engineering-was-andere-bereiche-daraus-lern-online-de-2026",
+    "title": "Agentic Software Engineering: Was andere Bereiche daraus lernen können",
+    "date": "2026-12-07",
+    "time": "17:00–18:30",
+    "city": "Online (DE)",
+    "format": "Webinar",
+    "topics": [
+      "AI agents",
+      "Software engineering"
+    ],
+    "organiser": "AI Transformation Camp",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-transformation-camp/events/317553533/",
+    "source": "Meetup",
+    "blurb": "An online session on how companies can restructure software development around AI agents, and what other areas can learn from it.",
+    "blurb_en": "An online session on how companies can restructure software development around AI agents, and what other areas can learn from it.",
+    "blurb_de": "Online-Session darüber, wie Unternehmen ihre Softwareentwicklung mit KI-Agenten umbauen und was andere Bereiche daraus lernen können.",
+    "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "ai-hackathon-reply-munich-2026",
+    "title": "AI hackathon @ reply",
+    "date": "2026-12-07",
+    "time": "08:00–20:00",
+    "city": "Munich",
+    "venue": "Munich",
+    "format": "Workshop",
+    "topics": [
+      "AI hackathon",
+      "Industry challenges"
+    ],
+    "organiser": "mAIkers AI Community",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/maikers-ai-community/events/317057123/",
+    "source": "Meetup",
+    "blurb": "A Munich hackathon at Reply's office in which teams build prototypes for real industry challenges, shared a month ahead.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Munich hackathon at Reply's office in which teams build prototypes for real industry challenges, shared a month ahead.",
+    "blurb_de": "Ein Hackathon in München in den Räumen von Reply, in dem Teams Prototypen für reale Herausforderungen aus der Industrie entwickeln; die Aufgaben werden einen Monat vorher geteilt."
+  },
+  {
+    "id": "brisa-reading-group-09-robostriker-hierarchical-decision-mak-berlin-2026",
+    "title": "BRISA Reading Group 09 - RoboStriker: Hierarchical Decision-Making for Autonomous Humanoid Boxing",
+    "date": "2026-12-07",
+    "time": "18:30–20:00",
+    "city": "Berlin",
+    "venue": "Merantix AI Campus, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "Reinforcement learning",
+      "Robotics"
+    ],
+    "organiser": "BRISA Events",
+    "cost": "Not listed",
+    "url": "https://luma.com/qau08syd",
+    "source": "hackevents.net",
+    "blurb": "A Berlin reading group discussing RoboStriker, a paper on hierarchical decision-making for autonomous humanoid boxing.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Berlin reading group discussing RoboStriker, a paper on hierarchical decision-making for autonomous humanoid boxing.",
+    "blurb_de": "Eine Lesegruppe in Berlin diskutiert RoboStriker, ein Paper zur hierarchischen Entscheidungsfindung für autonomes humanoides Boxen."
+  },
+  {
+    "id": "christmas-for-good-ai-community-event-munich-2026",
+    "title": "Christmas for Good: AI Community Event",
+    "date": "2026-12-07",
+    "time": "18:00–21:00",
+    "city": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI community"
+    ],
+    "organiser": "Cerebras",
+    "cost": "Not listed",
+    "url": "https://luma.com/x4sk06r2",
+    "source": "Luma",
+    "blurb": "Community event titled Christmas for Good, organised by Cerebras with Diyi Zhu as host, in Munich on 7 December.",
+    "blurb_en": "Community event titled Christmas for Good, organised by Cerebras with Diyi Zhu as host, in Munich on 7 December.",
+    "blurb_de": "Community-Veranstaltung „Christmas for Good“ von Cerebras mit Diyi Zhu als Host in München am 7. Dezember.",
+    "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "designing-the-exit-ready-tech-stack-invite-only-tech-forum-berlin-2026",
+    "title": "Designing the Exit-Ready Tech Stack: Invite-Only Tech Forum",
+    "date": "2026-12-07",
+    "time": "16:30–20:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Conference",
+    "topics": [
+      "AI sovereignty",
+      "Banking AI"
+    ],
+    "organiser": "HoFT Berlin",
+    "cost": "Not listed",
+    "url": "https://luma.com/exit-ready-tech-stack",
+    "source": "hackevents.net",
+    "blurb": "An invite-only Berlin forum on how banks can keep control of their AI stack, from data and model weights to encryption keys and compute.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An invite-only Berlin forum on how banks can keep control of their AI stack, from data and model weights to encryption keys and compute.",
+    "blurb_de": "Ein Forum in Berlin nur auf Einladung darüber, wie Banken die Kontrolle über ihren KI-Stack behalten, von Daten und Modellgewichten bis zu Verschlüsselungsschlüsseln und Rechenleistung."
+  },
+  {
+    "id": "elevencreative-session-hamburg-hamburg-2026",
+    "title": "ElevenCreative Session: Hamburg",
+    "date": "2026-12-07",
+    "time": "18:00–21:30",
+    "city": "Hamburg",
+    "venue": "House of AI Hamburg, Hamburg",
+    "format": "Workshop",
+    "topics": [
+      "Generative audio",
+      "Creative AI"
+    ],
+    "organiser": "AI BEAVERS",
+    "cost": "Not listed",
+    "url": "https://luma.com/958swowk",
+    "source": "hackevents.net",
+    "blurb": "A Hamburg evening for creators to see ElevenLabs music, voice and sound tools in showcases, then make something in small groups.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Hamburg evening for creators to see ElevenLabs music, voice and sound tools in showcases, then make something in small groups.",
+    "blurb_de": "Ein Abend in Hamburg für Kreative: Musik-, Stimm- und Klangwerkzeuge von ElevenLabs werden in Showcases vorgestellt, danach entstehen in kleinen Gruppen eigene Arbeiten."
+  },
+  {
+    "id": "scads-ai-meetup-leipzig-agentic-ai-tech-deep-dive-from-multi-leipzig-2026",
+    "title": "ScaDS.AI Meetup Leipzig — Agentic AI Tech Deep Dive: From Multi-Agent Systems to Optimized Inference",
+    "date": "2026-12-07",
+    "city": "Leipzig",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "Multi-agent systems",
+      "LLM inference"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/scads-ai-meetup-leipzig-2026-12-07/",
+    "source": "aieventlist.ai",
+    "blurb": "Year-end ScaDS.AI meetup in Leipzig with a tech deep dive into a locally run multi-agent system, plus talks on voice AI and inference performance.",
+    "blurb_en": "Year-end ScaDS.AI meetup in Leipzig with a tech deep dive into a locally run multi-agent system, plus talks on voice AI and inference performance.",
+    "blurb_de": "Jahresabschluss-Meetup von ScaDS.AI in Leipzig mit einem Tech-Deep-Dive zu einem lokal laufenden Multi-Agenten-System sowie Vorträgen zu Voice AI und Inferenz-Performance.",
+    "firstSeen": "2026-12-03"
   }
 ]

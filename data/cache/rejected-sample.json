@@ -1,6 +1,15 @@
 {
 	"dedupeMerges": [
 		{
+			"kept": "build fridays - work on your startup alongside other founders (bring laptop)",
+			"merged": "build fridays hamburg - work on your startup alongside others (bring laptop)",
+			"date": "2026-12-11",
+			"sources": [
+				"meetup:ai-beavers",
+				"luma-hamburg"
+			]
+		},
+		{
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027 | Data & AI Event",
 			"date": "2027-03-17",
