@@ -1,91 +1,5 @@
 [
   {
-    "id": "workshop-wissensmanagement-mit-generativer-ki-warendorf-2026-2026-12-08",
-    "title": "// Workshop „Wissensmanagement mit generativer KI“",
-    "date": "2026-12-08",
-    "time": "13:00–17:00",
-    "city": "Warendorf",
-    "venue": "gfw – Gesellschaft für Wirtschaftsförderung im Kreis Warendorf mbH, Vorhelmer Str. 81, Beckum, 59269, Deutschland",
-    "format": "Workshop",
-    "topics": [
-      "Generative AI",
-      "Knowledge management"
-    ],
-    "organiser": "gfw-waf.de",
-    "cost": "Not listed",
-    "url": "https://gfw-waf.de/veranstaltungen/workshop-wissensmanagement-mit-generativer-ki-3/",
-    "source": "GFW Warendorf",
-    "blurb": "Workshop on knowledge management with generative AI, listed by GFW Warendorf.",
-    "blurb_en": "Workshop on knowledge management with generative AI, listed by GFW Warendorf.",
-    "blurb_de": "Workshop zu Wissensmanagement mit generativer KI, von der GFW Warendorf angekündigt.",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "id": "agents-dragons-once-upon-agentic-ai-workshop-stuttgart-2026",
-    "title": "Agents & Dragons: Once Upon Agentic AI Workshop",
-    "date": "2026-12-08",
-    "time": "18:00–21:00",
-    "city": "Stuttgart",
-    "venue": "Zoi, Stuttgart",
-    "format": "Workshop",
-    "topics": [
-      "Agentic AI",
-      "MCP",
-      "Strands Agents"
-    ],
-    "organiser": "AWS UserGroup Stuttgart",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/aws-usergroup-stuttgart/events/317580004/",
-    "source": "Meetup",
-    "blurb": "A hands-on workshop in which participants build an AI game master, a multi-agent system, using Strands Agents and MCP.",
-    "blurb_en": "A hands-on workshop in which participants build an AI game master, a multi-agent system, using Strands Agents and MCP.",
-    "blurb_de": "Praxisworkshop, in dem ein eigener KI-Spielleiter entsteht, ein Multi-Agenten-System mit Strands Agents und MCP.",
-    "firstSeen": "2026-11-27"
-  },
-  {
-    "id": "aws-user-group-berlin-session-december-2026-berlin-2026",
-    "title": "AWS User Group Berlin Session - December 2026",
-    "date": "2026-12-08",
-    "time": "18:30–21:00",
-    "city": "Berlin",
-    "venue": "WeWork - Alexanderplatz - Private Büroflächen und Coworking, Berlin",
-    "format": "Meetup",
-    "topics": [
-      "Data privacy",
-      "Data security",
-      "AWS"
-    ],
-    "organiser": "Berlin AWS User Group",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/berlinawsug/events/317512393/",
-    "source": "Meetup",
-    "blurb": "A Berlin AWS User Group evening with two talks on data, privacy and security, hosted by Exasol at the AWS Builder Loft.",
-    "blurb_en": "A Berlin AWS User Group evening with two talks on data, privacy and security, hosted by Exasol at the AWS Builder Loft.",
-    "blurb_de": "Ein Abend der AWS User Group Berlin mit zwei Vorträgen zu Daten, Datenschutz und Sicherheit, ausgerichtet von Exasol im AWS Builder Loft.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "claude-code-anonymous-bielefeld-2026",
-    "title": "Claude Code Anonymous",
-    "date": "2026-12-08",
-    "time": "18:00–21:00",
-    "city": "Bielefeld",
-    "venue": "Neue Schmiede, Freizeit- und Kulturzentrum, Handwerkerstraße 7, 33617 Bielefeld, Germany",
-    "format": "Meetup",
-    "topics": [
-      "Agentic coding",
-      "Claude Code"
-    ],
-    "organiser": "Claude Code Anonymous Bielefeld",
-    "cost": "Free",
-    "url": "https://www.meetup.com/claude-code-anonymous-bielefeld/events/317669394/",
-    "source": "Meetup",
-    "blurb": "A community meetup in Bielefeld for developers moving to agentic coding, with a shared meal, a warm-up round and tech talks.",
-    "blurb_en": "A community meetup in Bielefeld for developers moving to agentic coding, with a shared meal, a warm-up round and tech talks.",
-    "blurb_de": "Ein Community-Treffen in Bielefeld für Entwickler:innen, die auf agentisches Coding umsteigen, mit gemeinsamem Essen und Fachvorträgen.",
-    "firstSeen": "2026-12-05"
-  },
-  {
     "id": "claude-community-house-munchen-2026-munich-2026",
     "title": "Claude Community House München 2026",
     "date": "2026-12-08",
@@ -105,171 +19,6 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Three days of free Claude and Claude Code sessions in Munich, including coffee mornings, evening conversations and a build day.",
     "blurb_de": "Drei Tage mit kostenlosen Sessions zu Claude und Claude Code in München, mit Kaffee am Morgen, Gesprächen am Abend und einem Build-Tag."
-  },
-  {
-    "id": "computers-that-plan-pub-quiz-data-engineering-meetup-berlin-2026",
-    "title": "Computers that Plan + Pub Quiz | Data Engineering Meetup",
-    "date": "2026-12-08",
-    "time": "18:30–21:30",
-    "city": "Berlin",
-    "venue": "diconium GmbH Berlin Office, Skalitzer Straße 126, 10999",
-    "format": "Meetup",
-    "topics": [
-      "Data engineering",
-      "Decision support"
-    ],
-    "organiser": "applydata Berlin",
-    "cost": "Free",
-    "url": "https://www.meetup.com/applydata-berlin/events/317495954/",
-    "source": "Meetup",
-    "blurb": "Data engineering meetup with a talk on how enterprise computers increasingly support planning and decisions, followed by a pub quiz.",
-    "blurb_en": "Data engineering meetup with a talk on how enterprise computers increasingly support planning and decisions, followed by a pub quiz.",
-    "blurb_de": "Data-Engineering-Meetup mit einem Vortrag darüber, wie Computer in Unternehmen bei Planung und Entscheidungen helfen, danach ein Pub Quiz.",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "id": "five2nine-ai-in-banking-meetup-frankfurt-2026",
-    "title": "Five2Nine - AI in Banking Meetup",
-    "date": "2026-12-08",
-    "time": "17:30–22:00",
-    "city": "Frankfurt",
-    "venue": "Am Steinernen Stock 1, Frankfurt-Mitte-Nord",
-    "format": "Meetup",
-    "topics": [
-      "AI in banking"
-    ],
-    "organiser": "Personal",
-    "cost": "Not listed",
-    "url": "https://luma.com/av9qh8l3",
-    "source": "Luma",
-    "blurb": "A Frankfurt meetup on AI in banking, hosted by Andreas von Hirschhausen.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A Frankfurt meetup on AI in banking, hosted by Andreas von Hirschhausen.",
-    "blurb_de": "Ein Meetup in Frankfurt zu KI im Bankwesen, moderiert von Andreas von Hirschhausen."
-  },
-  {
-    "id": "monster-meeting-rhein-main-dezember-2026-frankfurt-2026",
-    "title": "Monster-Meeting Rhein-Main Dezember 2026",
-    "date": "2026-12-08",
-    "time": "18:00–21:00",
-    "city": "Frankfurt",
-    "venue": "MesseTurm, Frankfurt",
-    "format": "Meetup",
-    "topics": [
-      "Microsoft data platform",
-      "Data platforms"
-    ],
-    "organiser": "Datamonster.io Microsoft Data Platform Usergroup Rhein-Main",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/pass-usergroup-rhein-main/events/313296806/",
-    "source": "Meetup",
-    "blurb": "A meetup of the Rhein-Main Microsoft data platform user group at Microsoft's Frankfurt office in the MesseTurm; attendees must register in advance.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A meetup of the Rhein-Main Microsoft data platform user group at Microsoft's Frankfurt office in the MesseTurm; attendees must register in advance.",
-    "blurb_de": "Ein Treffen der Usergroup Rhein-Main zur Microsoft-Datenplattform im Frankfurter Microsoft-Büro im MesseTurm; die Teilnahme erfordert eine vorherige Anmeldung."
-  },
-  {
-    "id": "munich-build-your-content-machine-with-claude-code-workshop-munich-2026",
-    "title": "Munich | Build your content machine with Claude Code - Workshop",
-    "date": "2026-12-08",
-    "time": "15:00–17:00",
-    "city": "Munich",
-    "venue": "Sederanger 5, München",
-    "format": "Workshop",
-    "topics": [
-      "Claude Code",
-      "Content automation"
-    ],
-    "organiser": "Claude Community Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/claude-ry6s",
-    "source": "Luma",
-    "blurb": "Hands-on workshop in Munich on building a content workflow with Claude Code, hosted by Claude Community Events.",
-    "blurb_en": "Hands-on workshop in Munich on building a content workflow with Claude Code, hosted by Claude Community Events.",
-    "blurb_de": "Praxis-Workshop in München zum Aufbau eines Content-Workflows mit Claude Code, veranstaltet von Claude Community Events.",
-    "firstSeen": "2026-12-07"
-  },
-  {
-    "id": "munich-claude-and-coffee-munich-2026",
-    "title": "Munich | Claude and Coffee",
-    "date": "2026-12-08",
-    "time": "09:00–11:00",
-    "city": "Munich",
-    "format": "Meetup",
-    "topics": [
-      "Claude",
-      "Community"
-    ],
-    "organiser": "Claude Community Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/claude-qn3x",
-    "source": "Luma",
-    "blurb": "A morning coffee meetup in Munich for the Claude community.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A morning coffee meetup in Munich for the Claude community.",
-    "blurb_de": "Ein Kaffee-Treffen am Morgen in München für die Claude-Community."
-  },
-  {
-    "id": "munich-claude-conversation-munich-2026",
-    "title": "Munich | Claude Conversation",
-    "date": "2026-12-08",
-    "time": "18:00–21:00",
-    "city": "Munich",
-    "format": "Meetup",
-    "topics": [
-      "Claude",
-      "Community"
-    ],
-    "organiser": "Claude Community Events",
-    "cost": "Not listed",
-    "url": "https://luma.com/claude-5cc7",
-    "source": "Luma",
-    "blurb": "An evening Claude Conversation meetup in Munich run by the Claude community.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "An evening Claude Conversation meetup in Munich run by the Claude community.",
-    "blurb_de": "Ein abendliches Treffen im Format Claude Conversation in München, organisiert von der Claude-Community."
-  },
-  {
-    "id": "unconference-special-edition-engineering-product-gtm-beyond-berlin-2026",
-    "title": "UNCONFERENCE Special Edition: Engineering, Product, GTM & Beyond",
-    "date": "2026-12-08",
-    "time": "18:00–21:00",
-    "city": "Berlin",
-    "venue": "Merantix AI Campus, Berlin",
-    "format": "Meetup",
-    "topics": [
-      "AI",
-      "Product and GTM"
-    ],
-    "organiser": "Merantix Aicampus",
-    "cost": "Not listed",
-    "url": "https://luma.com/unconference_special_edition",
-    "source": "hackevents.net",
-    "blurb": "A special Berlin unconference evening at Merantix, open to engineers, ML practitioners, founders and product and GTM people shaping AI.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A special Berlin unconference evening at Merantix, open to engineers, ML practitioners, founders and product and GTM people shaping AI.",
-    "blurb_de": "Ein besonderer Unconference-Abend bei Merantix in Berlin, offen für Ingenieurinnen und Ingenieure, ML-Praktikerinnen und -Praktiker, Gründende sowie Menschen aus Produkt und GTM, die KI mitgestalten."
-  },
-  {
-    "id": "xtc-berlin-integrating-agents-into-agile-swe-collaboration-berlin-2026",
-    "title": "XTC Berlin: Integrating Agents Into Agile SWE Collaboration",
-    "date": "2026-12-08",
-    "time": "19:00–21:00",
-    "city": "Berlin",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "Software engineering",
-      "Team collaboration"
-    ],
-    "organiser": "eXtreme Tuesday Club Berlin",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/extreme-tuesday-club-berlin-xtc-berlin/events/316455019/",
-    "source": "Meetup",
-    "blurb": "A group discussion on how teams and organisations can use AI agents collaboratively rather than only individually, and how to put this into practice.",
-    "blurb_en": "A group discussion on how teams and organisations can use AI agents collaboratively rather than only individually, and how to put this into practice.",
-    "blurb_de": "Gruppengespräch darüber, wie Teams und Organisationen KI-Agenten gemeinsam einsetzen können, statt sie nur einzeln zu nutzen, und wie sich das praktisch umsetzen lässt.",
-    "firstSeen": "2026-12-04"
   },
   {
     "id": "ai-breakfast-ask-us-anything-edition-navigating-the-idea-maz-berlin-2026",
@@ -4422,6 +4171,27 @@
     "blurb_en": "A research conference and trade fair in Dresden from 22 to 24 March 2027 on AI hardware, embedded intelligence, autonomous systems and chip test.",
     "blurb_de": "Forschungskonferenz und Fachausstellung in Dresden vom 22. bis 24. März 2027 zu KI-Hardware, eingebetteter Intelligenz, autonomen Systemen und Chip-Test.",
     "firstSeen": "2026-11-22"
+  },
+  {
+    "id": "agentic-coding-studio-hamburg-2027-2027-03-27",
+    "title": "agentic coding studio",
+    "date": "2027-03-27",
+    "time": "09:30–13:00",
+    "city": "Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "AI engineering",
+      "AI tools"
+    ],
+    "organiser": "AI BEAVERS | HAMBURG",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-beavers/events/jgnbbvykcfbkc/",
+    "source": "Meetup",
+    "blurb": "A community evening for advanced AI practitioners in Hamburg with a relaxed coffee chat, new AI tools and workflows, and feedback on real engineering projects.",
+    "blurb_en": "A community evening for advanced AI practitioners in Hamburg with a relaxed coffee chat, new AI tools and workflows, and feedback on real engineering projects.",
+    "blurb_de": "Ein Community-Abend für fortgeschrittene KI-Praktikerinnen und -Praktiker in Hamburg mit lockerem Kaffeetreffen, neuen KI-Werkzeugen und Workflows sowie Feedback zu echten Engineering-Projekten.",
+    "firstSeen": "2026-12-12"
   },
   {
     "id": "eurogp-2027-mainz-2027",
