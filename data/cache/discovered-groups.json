@@ -1798,6 +1798,41 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-11"
+		},
+		"codecentric-berlin": {
+			"firstSeen": "2026-12-13",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-13"
+		},
+		"attraktor": {
+			"firstSeen": "2026-12-13",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-13"
+		},
+		"cologne-rb": {
+			"firstSeen": "2026-12-13",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-13"
+		},
+		"agentic-engineering-muenster": {
+			"firstSeen": "2026-12-13",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-13"
+		},
+		"agile-leipzig": {
+			"firstSeen": "2026-12-13",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-13"
 		}
 	}
 }
