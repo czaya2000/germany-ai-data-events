@@ -1,6 +1,15 @@
 {
 	"dedupeMerges": [
 		{
+			"kept": "build fridays - work on your startup alongside other founders (bring laptop)",
+			"merged": "build fridays hamburg - work on your startup alongside others (bring laptop)",
+			"date": "2026-12-18",
+			"sources": [
+				"meetup:ai-beavers",
+				"luma-hamburg"
+			]
+		},
+		{
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027 | Data & AI Event",
 			"date": "2027-03-17",
@@ -160,6 +169,24 @@
 			"sources": [
 				"hackevents-ai",
 				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "AI Friday Düsseldorf — KI-Community & Networking (Januar 2027)",
+			"merged": "AI Friday Düsseldorf: KI-Community & Networking",
+			"date": "2027-01-08",
+			"sources": [
+				"aieventlist-europe",
+				"hackevents-ai"
+			]
+		},
+		{
+			"kept": "AI Friday Köln — KI-Community & Networking (März 2027)",
+			"merged": "AI Friday Köln: KI-Community & Networking",
+			"date": "2027-03-05",
+			"sources": [
+				"aieventlist-cologne",
+				"hackevents-ai"
 			]
 		},
 		{

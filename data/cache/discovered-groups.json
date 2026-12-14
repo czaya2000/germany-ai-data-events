@@ -1833,6 +1833,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-13"
+		},
+		"mucplusplus": {
+			"firstSeen": "2026-12-14",
+			"via": "hackevents-data",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-14"
 		}
 	}
 }
