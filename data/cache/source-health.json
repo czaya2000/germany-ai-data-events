@@ -2,7 +2,7 @@
 	"sources": {
 		"scrape:allai": {
 			"lastSuccess": "2026-12-07",
-			"consecutiveFailures": 3,
+			"consecutiveFailures": 4,
 			"lastError": "HTTP 403"
 		},
 		"scrape:frankeundschwarz": {
@@ -917,7 +917,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 44,
+			"lastCount": 43,
 			"lastCountDate": "2026-12-14"
 		},
 		"brainberg": {
@@ -939,7 +939,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 270,
+			"lastCount": 264,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-berlin": {
@@ -983,7 +983,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 15,
+			"lastCount": 14,
 			"lastCountDate": "2026-12-14"
 		},
 		"luma-hamburg": {
@@ -1027,7 +1027,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 5,
+			"lastCount": 7,
 			"lastCountDate": "2026-12-14"
 		},
 		"eventbrite-berlin": {
@@ -1091,7 +1091,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 2,
+			"lastCount": 3,
 			"lastCountDate": "2026-12-14"
 		},
 		"hessian-ai": {
@@ -1113,7 +1113,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 2,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"lmu": {
@@ -1421,7 +1421,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 16,
+			"lastCount": 17,
 			"lastCountDate": "2026-12-14"
 		},
 		"gfw-warendorf": {
@@ -2895,7 +2895,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 2,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:uxchange": {
@@ -4171,7 +4171,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:aws-usergroup-munsterland": {
@@ -5561,7 +5561,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 2,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:identibeer": {
@@ -5715,7 +5715,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 1,
+			"lastCount": 0,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:bitcoin-munich": {
@@ -5928,7 +5928,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 1,
+			"lastCount": 0,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:women-in-big-data-nrw": {
@@ -6512,7 +6512,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-14",
-			"lastCount": 1,
+			"lastCount": 0,
 			"lastCountDate": "2026-12-14"
 		},
 		"meetup:hannover-gophers": {
@@ -6926,12 +6926,12 @@
 	},
 	"etags": {
 		"https://mcml.ai/events/index.xml": {
-			"etag": "\"1156-662929b70b210-gzip\"",
-			"lastModified": "Mon, 14 Dec 2026 07:01:12 GMT"
+			"etag": "\"16e0-6629e9f1838e6-gzip\"",
+			"lastModified": "Mon, 14 Dec 2026 21:21:13 GMT"
 		},
 		"https://www.lmu.de/de/newsroom/rss-feed-events.xml": {
-			"etag": "\"2e12-6628cc0185c47-gzip\"",
-			"lastModified": "Mon, 14 Dec 2026 00:01:58 GMT"
+			"etag": "\"2e12-662982cbd9f8a-gzip\"",
+			"lastModified": "Mon, 14 Dec 2026 13:39:45 GMT"
 		},
 		"https://caiml.events/feed.xml": {
 			"etag": "\"6d19-660a3d1d973c0\"",
@@ -6981,7 +6981,7 @@
 	"pageHashes": {
 		"scrape:allai": "c5801c477787aea45dd988cb81715ca8b8f608f6",
 		"scrape:frankeundschwarz": "b3077a913e14c83b6b8753463a33237add3aab02",
-		"scrape:eventseye": "06c7084ef52ff8ff2f80992829984ba6b36a6052",
+		"scrape:eventseye": "3bf015bff3ee292ab23a27440874be6f87cc573e",
 		"scrape:conferenceindex": "a555c6663087180e28482eae0e04e7f8212bbbde",
 		"scrape:bifold": "402a43b3daab3f9bd2d388126106289a41f47b04",
 		"scrape:lamarr": "e43c678cbc47dd402b1e0d6a4829701cd8afd55c",

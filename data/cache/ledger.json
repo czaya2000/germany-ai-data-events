@@ -5043,7 +5043,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
+			"lastSeen": "2026-12-14",
 			"end": "2027-01-14",
 			"sources": [
 				"meetup:rust-berlin"
@@ -5131,7 +5131,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
+			"lastSeen": "2026-12-14",
 			"end": "2027-01-28",
 			"sources": [
 				"meetup:rust-berlin"
@@ -5197,7 +5197,7 @@
 			"decision": "rejected",
 			"reason": "offtopic",
 			"firstSeen": "2026-11-21",
-			"lastSeen": "2026-11-21",
+			"lastSeen": "2026-12-14",
 			"end": "2027-02-11",
 			"sources": [
 				"meetup:rust-berlin"
@@ -12079,6 +12079,204 @@
 			"end": "2027-01-14",
 			"sources": [
 				"meetup:lean-coffee-karlsruhe-frankfurt"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/rust-berlin/events/317822136": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-14",
+			"sources": [
+				"meetup:rust-berlin"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/rust-berlin/events/317822138": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-28",
+			"sources": [
+				"meetup:rust-berlin"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/rust-berlin/events/317822140": {
+			"decision": "rejected",
+			"reason": "offtopic",
+			"firstSeen": "2026-11-21",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-11",
+			"sources": [
+				"meetup:rust-berlin"
+			],
+			"missingDays": 0
+		},
+		"u:mcml.ai/events/2026-12-17-munich-ai-lecture-gall": {
+			"decision": "accepted",
+			"eventId": "munich-ai-lecture-forecasting-actions-videos-and-weather-ext-munich-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-17",
+			"sources": [
+				"mcml"
+			],
+			"missingDays": 0
+		},
+		"t:ai lecture forecasting actions videos weather extremes|2026-12-17": {
+			"decision": "accepted",
+			"eventId": "munich-ai-lecture-forecasting-actions-videos-and-weather-ext-munich-2026",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2026-12-17",
+			"sources": [
+				"mcml"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/gm5ycl0m": {
+			"decision": "accepted",
+			"eventId": "ai-engineering-night-frankfurt-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-07",
+			"sources": [
+				"luma-frankfurt"
+			],
+			"missingDays": 0
+		},
+		"t:ai engineering night|2027-01-07": {
+			"decision": "accepted",
+			"eventId": "ai-engineering-night-frankfurt-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-07",
+			"sources": [
+				"luma-frankfurt"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/vppi1co1": {
+			"decision": "accepted",
+			"eventId": "hamburg-legal-ai-buildathon-hamburg-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-13",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/hamburg-legal-ai-buildathon-mvqxnppu": {
+			"decision": "accepted",
+			"eventId": "hamburg-legal-ai-buildathon-hamburg-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-13",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:legal ai buildathon|2027-01-13": {
+			"decision": "accepted",
+			"eventId": "hamburg-legal-ai-buildathon-hamburg-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-13",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:meetup.com/dortmund-aws-user-group/events/317799539": {
+			"decision": "accepted",
+			"eventId": "re-invent-re-cap-2026-quiz-claude-code-on-amazon-bedrock-wor-dortmund-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-28",
+			"sources": [
+				"meetup:dortmund-aws-user-group"
+			],
+			"missingDays": 0
+		},
+		"t:re invent re cap quiz claude code on amazon bedrock workshop|2027-01-28": {
+			"decision": "accepted",
+			"eventId": "re-invent-re-cap-2026-quiz-claude-code-on-amazon-bedrock-wor-dortmund-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-01-28",
+			"sources": [
+				"meetup:dortmund-aws-user-group"
+			],
+			"missingDays": 0
+		},
+		"u:events.bwcon.de/events/ihk-zertifikatskurs-ki-business-development-manager-ihk-8": {
+			"decision": "accepted",
+			"eventId": "ihk-zertifikatskurs-ki-business-development-manager-ihk-berlin-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-02",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/ihk-zertifikatskurs-ki-business-development-manager-ihk-xfq0wbnm": {
+			"decision": "accepted",
+			"eventId": "ihk-zertifikatskurs-ki-business-development-manager-ihk-berlin-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-02",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:ihk zertifikatskurs ki business development manager ihk|2027-02-02": {
+			"decision": "accepted",
+			"eventId": "ihk-zertifikatskurs-ki-business-development-manager-ihk-berlin-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-02",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:wfm-muenster.events/ticket/ki-scouting27": {
+			"decision": "accepted",
+			"eventId": "ki-scouting-workshop-2027-munster-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-02",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/ki-scouting-workshop-2027-994vz0nj": {
+			"decision": "accepted",
+			"eventId": "ki-scouting-workshop-2027-munster-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-02",
+			"sources": [
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"t:ki scouting workshop|2027-02-02": {
+			"decision": "accepted",
+			"eventId": "ki-scouting-workshop-2027-munster-2027",
+			"firstSeen": "2026-12-14",
+			"lastSeen": "2026-12-14",
+			"end": "2027-02-02",
+			"sources": [
+				"hackevents-ai"
 			],
 			"missingDays": 0
 		}
