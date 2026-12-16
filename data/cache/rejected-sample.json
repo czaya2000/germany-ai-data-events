@@ -109,12 +109,12 @@
 			]
 		},
 		{
-			"kept": "AI Builders Monthly - Berlin",
-			"merged": "AI Builders Monthly — Berlin (Dezember 2026)",
-			"date": "2026-12-15",
+			"kept": "Claude Meetup Januar",
+			"merged": "Claude-Meetup Frankfurt — Januar 2027",
+			"date": "2027-01-05",
 			"sources": [
-				"brainberg",
-				"aieventlist-berlin"
+				"meetup:claude-meetup-frankfurt",
+				"aieventlist-frankfurt"
 			]
 		},
 		{
@@ -136,6 +136,15 @@
 			]
 		},
 		{
+			"kept": "Claude Meetup Januar",
+			"merged": "Claude-Meetup Frankfurt — Januar 2027",
+			"date": "2027-01-05",
+			"sources": [
+				"meetup:claude-meetup-frankfurt",
+				"aieventlist-europe"
+			]
+		},
+		{
 			"kept": "KI-X PR 2027",
 			"merged": "KI-X PR 2027 — Die KI-Konferenz für Kommunikation",
 			"date": "2027-03-02",
@@ -145,21 +154,21 @@
 			]
 		},
 		{
-			"kept": "AI Builders Monthly - Berlin",
-			"merged": "AI Builders Monthly — Berlin (Dezember 2026)",
-			"date": "2026-12-15",
-			"sources": [
-				"brainberg",
-				"aieventlist-europe"
-			]
-		},
-		{
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
 			"sources": [
 				"deutschlandki",
 				"aieventlist-munich"
+			]
+		},
+		{
+			"kept": "AI Day 2027",
+			"merged": "AI Day 2027 Frankfurt",
+			"date": "2027-04-14",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-frankfurt"
 			]
 		},
 		{
@@ -193,6 +202,15 @@
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "AI Day 2027",
+			"merged": "AI Day 2027 Frankfurt",
+			"date": "2027-04-14",
 			"sources": [
 				"deutschlandki",
 				"aieventlist-europe"

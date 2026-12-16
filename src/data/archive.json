@@ -4338,6 +4338,27 @@
     "firstSeen": "2026-12-03"
   },
   {
+    "id": "iwclul-2026-munich-2026",
+    "title": "IWCLUL 2026",
+    "date": "2026-12-09",
+    "endDate": "2026-12-11",
+    "city": "Munich",
+    "venue": "Munich, Germany",
+    "format": "Workshop",
+    "topics": [
+      "Computational linguistics",
+      "NLP"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/iwclul-2026",
+    "source": "agentconfs.com",
+    "blurb": "A listed event in Munich on 9 December 2026 on computational linguistics, with an official site.",
+    "blurb_en": "A listed event in Munich on 9 December 2026 on computational linguistics, with an official site.",
+    "blurb_de": "Gelistete Veranstaltung in München am 9. Dezember 2026 zur Computerlinguistik, mit offizieller Seite.",
+    "firstSeen": "2026-12-05"
+  },
+  {
     "id": "kunstliche-intelligenz-in-der-medizintechnik-wie-geht-das-re-online-de-2026",
     "title": "Künstliche Intelligenz in der Medizintechnik – wie geht das regulatorisch konform?",
     "date": "2026-12-09",
@@ -4917,5 +4938,67 @@
     "blurb_en": "Christmas party for Berlin's Python communities at c-base, with food and conversation.",
     "blurb_de": "Weihnachtsfeier der Berliner Python-Communities im c-base mit Essen und Austausch.",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "ai-filmmaking-meetup-10-filmhack-recap-and-showcase-berlin-2026",
+    "title": "AI Filmmaking Meetup #10: FILMHACK Recap and showcase",
+    "date": "2026-12-11",
+    "time": "18:00–21:30",
+    "city": "Berlin",
+    "venue": "Chausseestraße 36, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI filmmaking",
+      "Generative AI"
+    ],
+    "organiser": "FILMAKERS.AI",
+    "cost": "Not listed",
+    "url": "https://luma.com/vz41zkpn",
+    "source": "Luma",
+    "blurb": "A Berlin meetup on AI filmmaking with a recap of the FILMHACK event and a showcase of work.",
+    "blurb_en": "A Berlin meetup on AI filmmaking with a recap of the FILMHACK event and a showcase of work.",
+    "blurb_de": "Ein Berliner Meetup zu KI in der Filmproduktion mit Rückblick auf den FILMHACK und einer Präsentation von Arbeiten.",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "ai-friday-dusseldorf-ki-community-networking-cologne-2026",
+    "title": "AI Friday Düsseldorf: KI-Community & Networking",
+    "date": "2026-12-11",
+    "time": "15:00–17:00",
+    "city": "Cologne",
+    "venue": "Dusseldorf",
+    "format": "Meetup",
+    "topics": [
+      "AI agents"
+    ],
+    "organiser": "AI Hub Community",
+    "cost": "Not listed",
+    "url": "https://www.startplatz.de/events?tag=ai#evt-aifridaydusseldorfkicommunitynetworking-2026-12-11",
+    "source": "hackevents.net",
+    "blurb": "A Cologne meetup by Agents Anonymous; the listing gives no programme details.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Cologne meetup by Agents Anonymous; the listing gives no programme details.",
+    "blurb_de": "Ein Meetup in Köln von Agents Anonymous; die Ankündigung nennt keine Details zum Programm."
+  },
+  {
+    "id": "wids-munich-2026-women-in-data-science-munich-2026",
+    "title": "WiDS Munich 2026 — Women in Data Science",
+    "date": "2026-12-11",
+    "city": "Munich",
+    "venue": "Ludwig-Maximilians-Universität München, Geschwister-Scholl-Platz 1, 80539 München",
+    "format": "Conference",
+    "topics": [
+      "Data science",
+      "Machine learning",
+      "Careers"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/wids-munich-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "A Munich Women in Data Science day at LMU covering AI in society, uncertainty in machine learning and data science careers.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Munich Women in Data Science day at LMU covering AI in society, uncertainty in machine learning and data science careers.",
+    "blurb_de": "Ein Women-in-Data-Science-Tag an der LMU in München zu KI in der Gesellschaft, Unsicherheit beim maschinellen Lernen und Karrieren in der Datenwissenschaft."
   }
 ]

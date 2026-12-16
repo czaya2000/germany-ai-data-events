@@ -1840,6 +1840,69 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-14"
+		},
+		"jugstuttgart": {
+			"firstSeen": "2026-12-16",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"azure-stuttgart": {
+			"firstSeen": "2026-12-16",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"owasp-hamburg-stammtisch": {
+			"firstSeen": "2026-12-16",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"munich-rubyshift-ruby-user-group": {
+			"firstSeen": "2026-12-16",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"ulm-k8s": {
+			"firstSeen": "2026-12-16",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"agentic-software-engineering-meetup-paderborn": {
+			"firstSeen": "2026-12-16",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"agentic-ai-in-mannheim": {
+			"firstSeen": "2026-12-16",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"aws-cologne": {
+			"firstSeen": "2026-12-16",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
+		},
+		"ms-ignite-localhost": {
+			"firstSeen": "2026-12-16",
+			"via": "meetup:azure-bonn-meetup",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-16"
 		}
 	}
 }
