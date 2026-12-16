@@ -2362,7 +2362,7 @@
 			"decision": "accepted",
 			"eventId": "ki-x-pr-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
+			"lastSeen": "2026-12-16",
 			"end": "2027-03-03",
 			"sources": [
 				"deutschlandki",
@@ -2669,7 +2669,7 @@
 			"decision": "accepted",
 			"eventId": "data-festival-2027-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-11-20",
+			"lastSeen": "2026-12-16",
 			"end": "2027-03-18",
 			"sources": [
 				"deutschlandki",
@@ -4001,7 +4001,8 @@
 			"lastSeen": "2026-12-16",
 			"end": "2027-02-09",
 			"sources": [
-				"meetup:bliss-speaker-series"
+				"meetup:bliss-speaker-series",
+				"hackevents-ai"
 			],
 			"missingDays": 0
 		},
@@ -4944,7 +4945,7 @@
 			"decision": "accepted",
 			"eventId": "date-2027-dresden-2027",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-11-22",
+			"lastSeen": "2026-12-16",
 			"end": "2027-03-24",
 			"sources": [
 				"deutschlandki",
@@ -10946,7 +10947,7 @@
 			"decision": "accepted",
 			"eventId": "data-unplugged-2027-munster-2027",
 			"firstSeen": "2026-12-14",
-			"lastSeen": "2026-12-14",
+			"lastSeen": "2026-12-16",
 			"end": "2027-04-14",
 			"sources": [
 				"deutschlandki",
@@ -12193,6 +12194,62 @@
 			"end": "2027-04-14",
 			"sources": [
 				"meetup:pycologne"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/ai-series-google-deepmind-u-berdica-njg06l8d": {
+			"decision": "deferred",
+			"reason": "no-city",
+			"firstSeen": "2026-11-20",
+			"lastSeen": "2026-12-16",
+			"end": "2027-02-09",
+			"sources": [
+				"meetup:bliss-speaker-series",
+				"hackevents-ai"
+			],
+			"missingDays": 0
+		},
+		"u:hackevents.net/de/events/data-to-value-bessere-entscheidungen-f-r-agrartechnik-und-co-t5k0bvow": {
+			"decision": "accepted",
+			"eventId": "data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarb-berlin-2027",
+			"firstSeen": "2026-12-03",
+			"lastSeen": "2026-12-16",
+			"end": "2027-03-15",
+			"sources": [
+				"hackevents-data"
+			],
+			"missingDays": 0
+		},
+		"t:data value bessere entscheidungen agrartechnik co|2027-03-15": {
+			"decision": "accepted",
+			"eventId": "data-to-value-wie-wird-aus-daten-echter-mehrwert-datenverarb-berlin-2027",
+			"firstSeen": "2026-12-03",
+			"lastSeen": "2026-12-16",
+			"end": "2027-03-15",
+			"sources": [
+				"hackevents-data"
+			],
+			"missingDays": 0
+		},
+		"u:luma.com/jdw17gyg": {
+			"decision": "rejected",
+			"reason": "unclear",
+			"firstSeen": "2026-12-16",
+			"lastSeen": "2026-12-16",
+			"end": "2027-01-28",
+			"sources": [
+				"luma-munich"
+			],
+			"missingDays": 0
+		},
+		"t:tum ai e lab final pitch|2027-01-28": {
+			"decision": "rejected",
+			"reason": "unclear",
+			"firstSeen": "2026-12-16",
+			"lastSeen": "2026-12-16",
+			"end": "2027-01-28",
+			"sources": [
+				"luma-munich"
 			],
 			"missingDays": 0
 		}

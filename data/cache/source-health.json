@@ -895,7 +895,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 182,
+			"lastCount": 181,
 			"lastCountDate": "2026-12-16"
 		},
 		"hackevents-data": {
@@ -917,7 +917,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 39,
+			"lastCount": 40,
 			"lastCountDate": "2026-12-16"
 		},
 		"brainberg": {
@@ -939,7 +939,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 246,
+			"lastCount": 245,
 			"lastCountDate": "2026-12-16"
 		},
 		"luma-berlin": {
@@ -961,7 +961,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 32,
+			"lastCount": 35,
 			"lastCountDate": "2026-12-16"
 		},
 		"luma-munich": {
@@ -1111,7 +1111,7 @@
 				2,
 				2
 			],
-			"consecutiveFailures": 1,
+			"consecutiveFailures": 2,
 			"lastSuccess": "2026-12-14",
 			"lastCount": 1,
 			"lastCountDate": "2026-12-14",
@@ -1178,10 +1178,11 @@
 				50,
 				50
 			],
-			"consecutiveFailures": 0,
+			"consecutiveFailures": 1,
 			"lastSuccess": "2026-12-16",
 			"lastCount": 50,
-			"lastCountDate": "2026-12-16"
+			"lastCountDate": "2026-12-16",
+			"lastError": "fetch failed"
 		},
 		"aieventlist-europe": {
 			"recentCounts": [
@@ -1202,7 +1203,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 175,
+			"lastCount": 171,
 			"lastCountDate": "2026-12-16"
 		},
 		"aieventlist-berlin": {
@@ -1224,7 +1225,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 17,
+			"lastCount": 16,
 			"lastCountDate": "2026-12-16"
 		},
 		"aieventlist-munich": {
@@ -1246,7 +1247,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 9,
+			"lastCount": 8,
 			"lastCountDate": "2026-12-16"
 		},
 		"aieventlist-frankfurt": {
@@ -1334,7 +1335,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 2,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-16"
 		},
 		"agentconfs": {
@@ -1378,7 +1379,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 38,
+			"lastCount": 49,
 			"lastCountDate": "2026-12-16"
 		},
 		"confstech": {
@@ -1444,7 +1445,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 10,
+			"lastCount": 11,
 			"lastCountDate": "2026-12-16"
 		},
 		"startupcity-hamburg": {
@@ -2962,7 +2963,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 6,
+			"lastCount": 5,
 			"lastCountDate": "2026-12-16"
 		},
 		"meetup:modern-work-munster": {
@@ -3138,7 +3139,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-16"
 		},
 		"meetup:rewe-digital-events-cologne": {
@@ -3380,7 +3381,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-16"
 		},
 		"meetup:hackergarten-stuttgart": {
@@ -3996,7 +3997,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-16",
-			"lastCount": 2,
+			"lastCount": 3,
 			"lastCountDate": "2026-12-16"
 		},
 		"meetup:aws-user-group-bodensee": {
@@ -7076,8 +7077,8 @@
 	},
 	"etags": {
 		"https://mcml.ai/events/index.xml": {
-			"etag": "\"1110-662b564908be7-gzip\"",
-			"lastModified": "Wed, 16 Dec 2026 00:31:16 GMT"
+			"etag": "\"11a5-662c1f6fd8aef-gzip\"",
+			"lastModified": "Wed, 16 Dec 2026 15:31:12 GMT"
 		},
 		"https://www.lmu.de/de/newsroom/rss-feed-events.xml": {
 			"etag": "\"2d35-662b4fc0b1919-gzip\"",
@@ -7091,28 +7092,28 @@
 			"etag": "\"358745c5b425c49f21a401f1cc2ecaa7d5b25a2d2b35a4a6302143688e514a26\""
 		},
 		"https://aieventlist.ai/feed.xml": {
-			"etag": "W/\"6b20dbe5-1d867\"",
-			"lastModified": "Tue, 15 Dec 2026 06:19:17 GMT"
+			"etag": "W/\"6b221260-1cc2f\"",
+			"lastModified": "Wed, 16 Dec 2026 04:24:00 GMT"
 		},
 		"https://aieventlist.ai/cities/berlin/events.ics": {
-			"etag": "\"6b20dbc6-2fcb\"",
-			"lastModified": "Tue, 15 Dec 2026 06:18:46 GMT"
+			"etag": "\"6b221242-2ce9\"",
+			"lastModified": "Wed, 16 Dec 2026 04:23:30 GMT"
 		},
 		"https://aieventlist.ai/cities/munich/events.ics": {
-			"etag": "\"6b20dbc6-1a84\"",
-			"lastModified": "Tue, 15 Dec 2026 06:18:46 GMT"
+			"etag": "\"6b221242-1766\"",
+			"lastModified": "Wed, 16 Dec 2026 04:23:30 GMT"
 		},
 		"https://aieventlist.ai/cities/frankfurt/events.ics": {
-			"etag": "\"6b20dbc7-dff\"",
-			"lastModified": "Tue, 15 Dec 2026 06:18:47 GMT"
+			"etag": "\"6b221242-dff\"",
+			"lastModified": "Wed, 16 Dec 2026 04:23:30 GMT"
 		},
 		"https://aieventlist.ai/cities/hamburg/events.ics": {
-			"etag": "\"6b20dbc7-5da\"",
-			"lastModified": "Tue, 15 Dec 2026 06:18:47 GMT"
+			"etag": "\"6b221242-5da\"",
+			"lastModified": "Wed, 16 Dec 2026 04:23:30 GMT"
 		},
 		"https://aieventlist.ai/cities/cologne/events.ics": {
-			"etag": "\"6b20dbc6-702\"",
-			"lastModified": "Tue, 15 Dec 2026 06:18:46 GMT"
+			"etag": "\"6b221242-702\"",
+			"lastModified": "Wed, 16 Dec 2026 04:23:30 GMT"
 		},
 		"https://agentconfs.com/feeds/all.ics": {
 			"etag": "\"15ab90a7eb681420ea10d504edb22010\""
@@ -7121,8 +7122,8 @@
 			"etag": "W/\"242010912ec8a33580bf7b8d96a28af619d1c0a6bbd82e307c5c06649dc960e4\""
 		},
 		"https://aieventlist.ai/cities/stuttgart/events.ics": {
-			"etag": "\"6b20dbc7-843\"",
-			"lastModified": "Tue, 15 Dec 2026 06:18:47 GMT"
+			"etag": "\"6b221243-3e6\"",
+			"lastModified": "Wed, 16 Dec 2026 04:23:31 GMT"
 		},
 		"https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/data.json": {
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
@@ -7137,7 +7138,7 @@
 		"scrape:lamarr": "e43c678cbc47dd402b1e0d6a4829701cd8afd55c",
 		"scrape:appliedai": "a066142dce6a6c2849a21a55a92a8f6a13add28b",
 		"scrape:ellis": "211318e57c743f72d34e9dd7ee332d33becc5568",
-		"scrape:kit": "0cde7579c6f3db081befb7609a1d56ced9093d4f",
+		"scrape:kit": "82ff8bf7a9257e0b241ebe449e7431cf19fb5101",
 		"scrape:unternehmertum": "fe8da3bc1e65e4b377abcab134a892551b161f10",
 		"scrape:nextmedia-hamburg": "aa2f8d6b9b67ddbd6d7ee20af3fe93a12dfc296a",
 		"scrape:starthub-hessen": "11411acc6f1265a88b1ee5776f82584b47e71fdf",

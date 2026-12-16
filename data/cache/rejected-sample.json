@@ -10,15 +10,6 @@
 			]
 		},
 		{
-			"kept": "DATA festival 2027",
-			"merged": "DATA festival Munich 2027 | Data & AI Event",
-			"date": "2027-03-17",
-			"sources": [
-				"deutschlandki",
-				"agentconfs"
-			]
-		},
-		{
 			"kept": "AI Series: UCL - Robert McCarthy",
 			"merged": "BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety - Robert McCarthy",
 			"date": "2027-01-12",
@@ -64,20 +55,20 @@
 			]
 		},
 		{
-			"kept": "DATA festival 2027",
+			"kept": "DATA festival Munich 2027 | Data & AI Event",
 			"merged": "Data Festival 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"deutschlandki",
+				"agentconfs",
 				"hackevents-ai"
 			]
 		},
 		{
-			"kept": "DATA festival 2027",
+			"kept": "DATA festival Munich 2027 | Data & AI Event",
 			"merged": "Data Festival 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"deutschlandki",
+				"agentconfs",
 				"hackevents-data"
 			]
 		},
@@ -145,30 +136,12 @@
 			]
 		},
 		{
-			"kept": "KI-X PR 2027",
-			"merged": "KI-X PR 2027 — Die KI-Konferenz für Kommunikation",
-			"date": "2027-03-02",
-			"sources": [
-				"deutschlandki",
-				"aieventlist-berlin"
-			]
-		},
-		{
-			"kept": "DATA festival 2027",
+			"kept": "DATA festival Munich 2027 | Data & AI Event",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"deutschlandki",
+				"agentconfs",
 				"aieventlist-munich"
-			]
-		},
-		{
-			"kept": "AI Day 2027",
-			"merged": "AI Day 2027 Frankfurt",
-			"date": "2027-04-14",
-			"sources": [
-				"deutschlandki",
-				"aieventlist-frankfurt"
 			]
 		},
 		{
@@ -199,30 +172,12 @@
 			]
 		},
 		{
-			"kept": "DATA festival 2027",
+			"kept": "DATA festival Munich 2027 | Data & AI Event",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"deutschlandki",
+				"agentconfs",
 				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "AI Day 2027",
-			"merged": "AI Day 2027 Frankfurt",
-			"date": "2027-04-14",
-			"sources": [
-				"deutschlandki",
-				"aieventlist-europe"
-			]
-		},
-		{
-			"kept": "DATE 2027",
-			"merged": "Date",
-			"date": "2027-03-22",
-			"sources": [
-				"deutschlandki",
-				"brainberg"
 			]
 		},
 		{
