@@ -4981,6 +4981,28 @@
     "blurb_de": "Ein Meetup in Köln von Agents Anonymous; die Ankündigung nennt keine Details zum Programm."
   },
   {
+    "id": "csee-x-openai-hackathon-munich-2026",
+    "title": "CSEE x OpenAI Hackathon",
+    "date": "2026-12-11",
+    "endDate": "2026-12-13",
+    "time": "13:30",
+    "city": "Munich",
+    "venue": "Center for Software Engineering Excellence (CSEE), Munich",
+    "format": "Workshop",
+    "topics": [
+      "OpenAI",
+      "Hackathon"
+    ],
+    "organiser": "EVA",
+    "cost": "Not listed",
+    "url": "https://luma.com/x73mq3l9",
+    "source": "hackevents.net",
+    "blurb": "Three-day CSEE x OpenAI hackathon in Munich at the Center for Software Engineering Excellence, built around real partner challenges.",
+    "blurb_en": "Three-day CSEE x OpenAI hackathon in Munich at the Center for Software Engineering Excellence, built around real partner challenges.",
+    "blurb_de": "Dreitägiger CSEE x OpenAI Hackathon in München mit echten Herausforderungen von Partnerunternehmen.",
+    "firstSeen": "2026-11-26"
+  },
+  {
     "id": "wids-munich-2026-women-in-data-science-munich-2026",
     "title": "WiDS Munich 2026 — Women in Data Science",
     "date": "2026-12-11",
@@ -5000,5 +5022,69 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A Munich Women in Data Science day at LMU covering AI in society, uncertainty in machine learning and data science careers.",
     "blurb_de": "Ein Women-in-Data-Science-Tag an der LMU in München zu KI in der Gesellschaft, Unsicherheit beim maschinellen Lernen und Karrieren in der Datenwissenschaft."
+  },
+  {
+    "id": "ai-beavers-christmas-party-hamburg-2026",
+    "title": "AI BEAVERS christmas party",
+    "date": "2026-12-12",
+    "endDate": "2026-12-13",
+    "time": "18:00",
+    "city": "Hamburg",
+    "venue": "House of AI Hamburg, Hamburg",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Networking"
+    ],
+    "organiser": "AI BEAVERS",
+    "cost": "Not listed",
+    "url": "https://luma.com/m7f9qg3k",
+    "source": "hackevents.net",
+    "blurb": "Christmas party for the AI BEAVERS community in Hamburg with drinks, food and music and no talks.",
+    "blurb_en": "Christmas party for the AI BEAVERS community in Hamburg with drinks, food and music and no talks.",
+    "blurb_de": "Weihnachtsfeier der Community AI BEAVERS in Hamburg mit Glühwein, Essen und Musik, ohne Vorträge.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "agentic-coding-studio-hamburg-2026-2026-12-13",
+    "title": "agentic coding studio",
+    "date": "2026-12-13",
+    "time": "09:30–13:00",
+    "city": "Hamburg",
+    "venue": "Mittelweg 130, 20148 Hamburg, Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "Agentic coding",
+      "AI agents"
+    ],
+    "organiser": "Rodrigo R. Espitia",
+    "cost": "Not listed",
+    "url": "https://luma.com/0e3wm6bm",
+    "source": "hackevents.net",
+    "blurb": "A Sunday Hamburg meetup where builders of AI agents exchange ideas and build together.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Sunday Hamburg meetup where builders of AI agents exchange ideas and build together.",
+    "blurb_de": "Ein Sonntags-Meetup in Hamburg, bei dem Entwickelnde von KI-Agenten Ideen austauschen und gemeinsam bauen."
+  },
+  {
+    "id": "ai-agents-in-action-brunch-build-at-extrablatt-bockenheimer--frankfurt-2026-2026-12-13",
+    "title": "AI Agents in Action – Brunch & Build at Extrablatt, Bockenheimer Warte",
+    "date": "2026-12-13",
+    "time": "10:00–13:00",
+    "city": "Frankfurt",
+    "venue": "Cafe Extrablatt Frankfurt Bockenheim, Frankfurt",
+    "format": "Workshop",
+    "topics": [
+      "AI assistants",
+      "Everyday AI"
+    ],
+    "organiser": "AI Agenten Frankfurt - Practical AI for Everyday Life",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-agenten-frankfurt/events/317186849/",
+    "source": "Meetup",
+    "blurb": "A free Frankfurt brunch session showing smartphone AI helpers for travel planning, writing, recipes and documents, without technical jargon.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A free Frankfurt brunch session showing smartphone AI helpers for travel planning, writing, recipes and documents, without technical jargon.",
+    "blurb_de": "Eine kostenlose Brunch-Session in Frankfurt, die zeigt, wie KI-Helfer auf dem Smartphone bei Reiseplanung, Schreiben, Rezepten und Dokumenten unterstützen, ohne Fachjargon."
   }
 ]

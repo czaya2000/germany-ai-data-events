@@ -1903,6 +1903,90 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-16"
+		},
+		"objektforumka": {
+			"firstSeen": "2026-12-17",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"hamburger-ms-sql-server-usergroup-by-pass-deutschland-e-v": {
+			"firstSeen": "2026-12-17",
+			"via": "hackevents-data",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"elab-makerspace": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"prenzlauer-berg-software-engineers": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"what-are-you-building": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"digitalwomennight": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"rosenheimer-new-work-meetup": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"nixos-hamburg": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"aws-meetup-karlsruhe": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"agentic-shift": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"muenchen-aiot-meetup": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
+		},
+		"openclaw-munich": {
+			"firstSeen": "2026-12-17",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-17"
 		}
 	}
 }
