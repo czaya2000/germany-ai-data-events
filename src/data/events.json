@@ -1,85 +1,5 @@
 [
   {
-    "id": "better-together-with-base44-w-the-ai-collective-berlin-2026",
-    "title": "Better Together With Base44 (w/ The AI Collective)",
-    "date": "2026-12-14",
-    "time": "16:00–19:00",
-    "city": "Berlin",
-    "venue": "Berlin",
-    "format": "Workshop",
-    "topics": [
-      "AI app building",
-      "Social impact"
-    ],
-    "organiser": "The AI Collective",
-    "cost": "Not listed",
-    "url": "https://luma.com/aic-sw-dec08",
-    "source": "hackevents.net",
-    "blurb": "Open-build challenge in Berlin where participants use Base44 and AI tools to solve a local problem with social impact.",
-    "blurb_en": "Open-build challenge in Berlin where participants use Base44 and AI tools to solve a local problem with social impact.",
-    "blurb_de": "Offene Build-Challenge in Berlin, bei der Teilnehmende mit Base44 und KI-Werkzeugen ein lokales Problem mit gesellschaftlicher Wirkung lösen.",
-    "firstSeen": "2026-12-08"
-  },
-  {
-    "id": "ki-ringvorlesung-nurnberg-05-quantencomputing-und-ki-nuremberg-2026",
-    "title": "KI-Ringvorlesung Nürnberg #05 — Quantencomputing und KI",
-    "date": "2026-12-14",
-    "city": "Nuremberg",
-    "format": "Meetup",
-    "topics": [
-      "Quantum computing",
-      "AI"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://aieventlist.ai/events/ki-ringvorlesung-nuernberg-05-2026/",
-    "source": "aieventlist.ai",
-    "blurb": "A free public evening lecture by Martin Braun on quantum computing and AI at TH Nürnberg, followed by questions and a get-together.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A free public evening lecture by Martin Braun on quantum computing and AI at TH Nürnberg, followed by questions and a get-together.",
-    "blurb_de": "Ein kostenloser öffentlicher Abendvortrag von Martin Braun zu Quantencomputing und KI an der TH Nürnberg, danach Fragen und ein gemeinsames Get-together."
-  },
-  {
-    "id": "robotics-physical-ai-club-hamburg-2026",
-    "title": "robotics & physical ai CLUB",
-    "date": "2026-12-14",
-    "time": "18:00–22:00",
-    "city": "Hamburg",
-    "venue": "Digital Hub Logistics & Commerce, Hamburg",
-    "format": "Networking",
-    "topics": [
-      "Robotics",
-      "Physical AI"
-    ],
-    "organiser": "Shrouk Ehab",
-    "cost": "Not listed",
-    "url": "https://luma.com/zeu0em8s",
-    "source": "hackevents.net",
-    "blurb": "A low-key Hamburg evening where people in robotics and physical AI meet and bring what they are building, with no fixed agenda.",
-    "blurb_en": "A low-key Hamburg evening where people in robotics and physical AI meet and bring what they are building, with no fixed agenda.",
-    "blurb_de": "Ein zwangloser Abend in Hamburg, an dem sich Menschen aus Robotik und Physical AI treffen und mitbringen, woran sie gerade arbeiten, ohne festes Programm.",
-    "firstSeen": "2026-11-21"
-  },
-  {
-    "id": "who-s-listening-levels-of-automation-for-ai-that-hears-stude-munich-2026",
-    "title": "Who’s Listening? Levels of Automation for AI That Hears Students’ Math Talk",
-    "date": "2026-12-14",
-    "city": "Munich",
-    "format": "Meetup",
-    "topics": [
-      "AI in education",
-      "Speech analysis"
-    ],
-    "organiser": "Munich Center for Machine Learning",
-    "cost": "Not listed",
-    "url": "https://mcml.ai/events/2026-12-14-demszky-guest-talk/",
-    "source": "mcml.ai",
-    "blurb": "A talk by Dora Demszky of Stanford on how much work AI should take on when listening to students' small-group math discussions.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A talk by Dora Demszky of Stanford on how much work AI should take on when listening to students' small-group math discussions.",
-    "blurb_de": "Ein Vortrag von Dora Demszky von der Stanford University darüber, wie viel Arbeit KI übernehmen sollte, wenn sie mathematische Gespräche in Schülergruppen verfolgt."
-  },
-  {
     "id": "8th-national-digital-health-symposium-ndhs-berlin-2026",
     "title": "8th National Digital Health Symposium (NDHS)",
     "date": "2026-12-15",
@@ -1184,6 +1104,28 @@
     "firstSeen": "2026-12-16"
   },
   {
+    "id": "tech-test-what-are-you-building-berlin-2027",
+    "title": "Tech&Test - what are you building?",
+    "date": "2027-01-09",
+    "time": "14:00–15:30",
+    "city": "Berlin",
+    "venue": "Panoramastraße 1, Panoramastraße 1, 10178 Berlin, Germany",
+    "format": "Meetup",
+    "topics": [
+      "Vibe coding",
+      "AI tools",
+      "Prototyping"
+    ],
+    "organiser": "What Are You Building?",
+    "cost": "Free",
+    "url": "https://www.meetup.com/what-are-you-building/events/317353049/",
+    "source": "Meetup",
+    "blurb": "Relaxed coffee meetup in Berlin where people share app and product ideas and build things with AI and modern coding tools.",
+    "blurb_en": "Relaxed coffee meetup in Berlin where people share app and product ideas and build things with AI and modern coding tools.",
+    "blurb_de": "Entspanntes Kaffee-Treffen in Berlin, bei dem Menschen Ideen für Apps und Produkte teilen und mit KI- und modernen Programmierwerkzeugen umsetzen.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "agentic-engineering-meetup-v4-0-0-munster-2027",
     "title": "Agentic Engineering Meetup v4.0.0",
     "date": "2027-01-11",
@@ -1265,6 +1207,27 @@
     "blurb_en": "A hands-on workshop on creating social media posts, marketing videos and landing page concepts with AI tools for early-stage start-ups.",
     "blurb_de": "Praxis-Workshop für junge Start-ups: Social-Media-Beiträge, Marketingvideos und Landingpage-Konzepte mit KI-Werkzeugen erstellen.",
     "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "agentic-coding-meetup-hamburg-10-wps-hamburg-2027",
+    "title": "Agentic Coding Meetup Hamburg #10 @ WPS",
+    "date": "2027-01-12",
+    "time": "18:00–22:00",
+    "city": "Hamburg",
+    "venue": "Dorotheenstraße 60, Hamburg-Nord",
+    "format": "Meetup",
+    "topics": [
+      "Agentic coding",
+      "AI"
+    ],
+    "organiser": "Agentic Coding Hamburg",
+    "cost": "Not listed",
+    "url": "https://luma.com/agentic-egql",
+    "source": "Luma",
+    "blurb": "Tenth Agentic Coding Hamburg meetup, held at WPS in Hamburg.",
+    "blurb_en": "Tenth Agentic Coding Hamburg meetup, held at WPS in Hamburg.",
+    "blurb_de": "Zehntes Treffen der Agentic Coding Hamburg bei WPS in Hamburg.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "agentic-software-engineering-meetup-paderborn-januar-paderborn-2027",
@@ -1520,6 +1483,28 @@
     "firstSeen": "2026-12-09"
   },
   {
+    "id": "beer-pizza-and-aiot-concept-reply-talks-by-huditech-and-pent-munich-2027",
+    "title": "Beer, Pizza and AIoT @ Concept Reply (Talks by Huditech and PentaVision)",
+    "date": "2027-01-14",
+    "time": "18:30–22:00",
+    "city": "Munich",
+    "venue": "Luise-Ullrich-Straße 14, Luise-Ullrich-Straße 14",
+    "format": "Meetup",
+    "topics": [
+      "AIoT",
+      "Industrial AI",
+      "Message brokers"
+    ],
+    "organiser": "Munich AIoT Meetup",
+    "cost": "Free",
+    "url": "https://www.meetup.com/muenchen-aiot-meetup/events/317732261/",
+    "source": "Meetup",
+    "blurb": "Munich AIoT meetup with two talks, one on a message broker and one on industrial AI agents in business processes, then networking. Talks in English.",
+    "blurb_en": "Munich AIoT meetup with two talks, one on a message broker and one on industrial AI agents in business processes, then networking. Talks in English.",
+    "blurb_de": "Munich AIoT-Treffen mit zwei Vorträgen, einer zu einem Message Broker und einer zu industriellen KI-Agenten in Geschäftsprozessen, danach Networking. Vorträge auf Englisch.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "berlin-langchain-meetup-with-zed-berlin-2027",
     "title": "Berlin LangChain Meetup with Zed",
     "date": "2027-01-14",
@@ -1561,6 +1546,48 @@
     "firstSeen": "2026-12-09"
   },
   {
+    "id": "die-virtuelle-marketingabteilung-ki-agenten-im-marketing-kolbermoor-2027",
+    "title": "Die virtuelle Marketingabteilung - KI Agenten im Marketing",
+    "date": "2027-01-14",
+    "time": "18:00–21:00",
+    "city": "Kolbermoor",
+    "venue": "TechDivision GmbH, An d. Alten Spinnerei 2 a, 83059 Kolbermoor, Germany",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Marketing"
+    ],
+    "organiser": "Rosenheimer New Work Meetup",
+    "cost": "Free",
+    "url": "https://www.meetup.com/rosenheimer-new-work-meetup/events/317733770/",
+    "source": "Meetup",
+    "blurb": "Meetup on how several specialised AI agents, coordinated by one agent, can handle research, writing, review and analysis in marketing, at TechDivision.",
+    "blurb_en": "Meetup on how several specialised AI agents, coordinated by one agent, can handle research, writing, review and analysis in marketing, at TechDivision.",
+    "blurb_de": "Treffen dazu, wie mehrere spezialisierte KI-Agenten, koordiniert von einem übergeordneten Agenten, Recherche, Texte, Prüfung und Auswertung im Marketing übernehmen. Ort: TechDivision.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "digital-women-night-designing-an-ai-assistant-s-personality-nuremberg-2027",
+    "title": "Digital Women* Night: Designing an AI Assistant’s Personality",
+    "date": "2027-01-14",
+    "time": "17:30–19:30",
+    "city": "Nuremberg",
+    "venue": "Coworking Nürnberg, Josephspl. 8, 90403 Nürnberg, Germany",
+    "format": "Meetup",
+    "topics": [
+      "AI assistants",
+      "Conversational AI"
+    ],
+    "organiser": "Digital Women Night",
+    "cost": "Free",
+    "url": "https://www.meetup.com/digitalwomennight/events/317381046/",
+    "source": "Meetup",
+    "blurb": "Evening with a talk on designing the personality of an AI assistant, followed by Q&A and speed networking. The talk is in English.",
+    "blurb_en": "Evening with a talk on designing the personality of an AI assistant, followed by Q&A and speed networking. The talk is in English.",
+    "blurb_de": "Abend mit einem Vortrag über die Gestaltung der Persönlichkeit eines KI-Assistenten, danach Fragen und Speed-Networking. Der Vortrag ist auf Englisch.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "dld-munich-2027-munich-2027",
     "title": "DLD Munich 2027",
     "date": "2027-01-14",
@@ -1579,6 +1606,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A three-day innovation conference in Munich on digital society, technology and business, where AI has been a leading theme for years; the 2027 venue is not yet confirmed.",
     "blurb_de": "Dreitägige Innovationskonferenz in München zu digitaler Gesellschaft, Technologie und Wirtschaft, auf der KI seit Jahren ein Leitthema ist; der Veranstaltungsort für 2027 steht noch nicht fest."
+  },
+  {
+    "id": "how-green-is-your-ai-dortmund-2027",
+    "title": "How green is your AI?",
+    "date": "2027-01-14",
+    "time": "18:00–20:00",
+    "city": "Dortmund",
+    "venue": "Storm Reply - Stadtkrone Ost, Freie Vogel Straße 371",
+    "format": "Meetup",
+    "topics": [
+      "Green AI",
+      "AI infrastructure"
+    ],
+    "organiser": "Agentic Shift - Where AI meets Software, Business & People",
+    "cost": "Free",
+    "url": "https://www.meetup.com/agentic-shift/events/316934501/",
+    "source": "Meetup",
+    "blurb": "Evening meetup in Dortmund on the energy and water footprint of AI, with arrival, talks and networking.",
+    "blurb_en": "Evening meetup in Dortmund on the energy and water footprint of AI, with arrival, talks and networking.",
+    "blurb_de": "Abendtreffen in Dortmund zum Energie- und Wasserbedarf von KI, mit Vorträgen und Austausch.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "jan-14-mcp-agents-and-skills-meetup-online-de-2027",
@@ -1643,6 +1691,27 @@
     "firstSeen": "2026-12-05"
   },
   {
+    "id": "open-claw-agentic-ai-your-review-2026-munich-2027",
+    "title": "Open Claw & Agentic AI - Your Review 2026",
+    "date": "2027-01-15",
+    "time": "18:00–21:00",
+    "city": "Munich",
+    "venue": "PresseClub München e. V., Marienplatz 22, 80331 München-Altstadt-Lehel, Germany",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "OpenClaw"
+    ],
+    "organiser": "OpenClaw Munich ❤️ Luma.com/openclawmunich 🦞",
+    "cost": "Free",
+    "url": "https://www.meetup.com/openclaw-munich/events/317738234/",
+    "source": "Meetup",
+    "blurb": "Munich community meetup on OpenClaw and agentic AI where members review their 2026 projects and setbacks at PresseClub München.",
+    "blurb_en": "Munich community meetup on OpenClaw and agentic AI where members review their 2026 projects and setbacks at PresseClub München.",
+    "blurb_de": "Community-Treffen in München zu OpenClaw und agentischer KI, bei dem die Teilnehmenden ihre Projekte und Rückschläge aus 2026 besprechen. Ort: PresseClub München.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "agentic-coding-studio-hamburg-2027-2027-01-16",
     "title": "agentic coding studio",
     "date": "2027-01-16",
@@ -1680,6 +1749,48 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A four-day AI build sprint in Cambridge, co-organised by MCML, where 100 students and researchers form teams to build AI projects.",
     "blurb_de": "Ein viertägiger KI-Build-Sprint in Cambridge, mitorganisiert vom MCML, bei dem sich 100 Studierende und Forschende zu Teams formen, um KI-Projekte zu entwickeln."
+  },
+  {
+    "id": "industrial-ai-mit-ki-eigene-software-entwickeln-und-unterneh-online-de-2027",
+    "title": "Industrial AI – Mit KI eigene Software entwickeln und Unternehmensprozesse automatisieren",
+    "date": "2027-01-19",
+    "city": "Online (DE)",
+    "venue": "Hannover",
+    "format": "Workshop",
+    "topics": [
+      "Industrial AI",
+      "Applied AI",
+      "Process automation"
+    ],
+    "organiser": "Franz Harke",
+    "cost": "Not listed",
+    "url": "https://luma.com/3xyjcw0d",
+    "source": "hackevents.net",
+    "blurb": "Six-week online course in which participants build their own AI prototype for a business challenge from their company. Up to 100 % is fundable.",
+    "blurb_en": "Six-week online course in which participants build their own AI prototype for a business challenge from their company. Up to 100 % is fundable.",
+    "blurb_de": "Sechswöchige Online-Weiterbildung, in der Teilnehmende einen eigenen KI-Prototyp für eine Herausforderung aus ihrem Unternehmen entwickeln. Bis zu 100 % förderfähig.",
+    "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "qr-codes-mit-logo-farbe-und-fehlerkorrektur-in-reinem-t-sql-hamburg-2027",
+    "title": "QR-Codes mit Logo, Farbe und Fehlerkorrektur – in reinem T-SQL",
+    "date": "2027-01-19",
+    "time": "18:00–21:00",
+    "city": "Hamburg",
+    "venue": "ERGON Datenprojekte GmbH, Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "SQL Server",
+      "T-SQL"
+    ],
+    "organiser": "Microsoft Data Platform Community Hamburg - DataMonster e.V.",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/hamburger-ms-sql-server-usergroup-by-pass-deutschland-e-v/events/317850364/",
+    "source": "Meetup",
+    "blurb": "Hamburg SQL Server community evening with a talk on QR codes with logo, colour and error correction in pure T-SQL, hosted by ERGON Datenprojekte.",
+    "blurb_en": "Hamburg SQL Server community evening with a talk on QR codes with logo, colour and error correction in pure T-SQL, hosted by ERGON Datenprojekte.",
+    "blurb_de": "Abend der SQL-Server-Community in Hamburg mit einem Fachvortrag zu QR-Codes mit Logo, Farbe und Fehlerkorrektur in reinem T-SQL, bei ERGON Datenprojekte.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "advanced-humanoid-forum-2027-munich-2027",
@@ -1745,6 +1856,27 @@
     "blurb_en": "A hands-on session for non-programmers on building your own app with Claude or ChatGPT by describing the idea in plain language.",
     "blurb_de": "Praxisnahe Veranstaltung für Einsteiger ohne Programmierkenntnisse: eine eigene App mit Claude oder ChatGPT entwickeln, indem man die Idee in normaler Sprache beschreibt.",
     "firstSeen": "2026-12-04"
+  },
+  {
+    "id": "automotive-reloaded-2-ki-level-0-5-hanover-2027",
+    "title": "Automotive Reloaded #2 - KI Level 0 -> 5",
+    "date": "2027-01-20",
+    "time": "16:45–20:00",
+    "city": "Hanover",
+    "venue": "Hannover",
+    "format": "Meetup",
+    "topics": [
+      "Industrial AI",
+      "AI maturity levels"
+    ],
+    "organiser": "Franz Harke",
+    "cost": "Not listed",
+    "url": "https://luma.com/yfgny7rf",
+    "source": "hackevents.net",
+    "blurb": "Hanover event on the six AI maturity levels for industrial companies, from single AI tools to networked company-wide AI.",
+    "blurb_en": "Hanover event on the six AI maturity levels for industrial companies, from single AI tools to networked company-wide AI.",
+    "blurb_de": "Veranstaltung in Hannover zu den sechs KI-Entwicklungsstufen für Industrieunternehmen, von einzelnen KI-Tools bis zur vernetzten Unternehmens-KI.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "data-literacy-datenintensives-rechnen-und-ki-anwendungen-erm-karlsruhe-2027",
@@ -1915,6 +2047,24 @@
     "firstSeen": "2026-12-16"
   },
   {
+    "id": "let-s-meet-ai-das-ki-meetup-bei-1e9-munich-2027",
+    "title": "Let’s meet, AI – Das KI-Meetup bei 1E9",
+    "date": "2027-01-21",
+    "city": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://dev.events/conferences/let-s-meet-ai-das-ki-meetup-bei-1-e9-gd8bxjox",
+    "source": "dev.events",
+    "blurb": "AI meetup in Munich at 1E9, listed on dev.events.",
+    "blurb_en": "AI meetup in Munich at 1E9, listed on dev.events.",
+    "blurb_de": "KI-Meetup in München bei 1E9, gelistet auf dev.events.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "open-house-connact-factory-chemnitz-2027",
     "title": "Open House connACT FACTORY",
     "date": "2027-01-21",
@@ -2018,6 +2168,28 @@
     "firstSeen": "2026-12-05"
   },
   {
+    "id": "it-ki-forum-ortenau-herausforderungen-und-best-practices-fur-berlin-2027",
+    "title": "IT & KI Forum Ortenau - Herausforderungen und Best Practices für KI in der Fertigung",
+    "date": "2027-01-26",
+    "time": "16:00–19:00",
+    "city": "Berlin",
+    "venue": "Hochschule Offenburg Winfried-Lieber-Hörsaal, Badstraße 24, Offenburg, 77652 , Deutschland",
+    "format": "Conference",
+    "topics": [
+      "AI in manufacturing",
+      "Industrial AI",
+      "IT"
+    ],
+    "organiser": "bwcon",
+    "cost": "Not listed",
+    "url": "https://events.bwcon.de/events/it-ki-forum-ortenau-herausforderungen-und-best-practices-fuer-ki-in-der-fertigung-3/",
+    "source": "bwcon",
+    "blurb": "Forum in Offenburg with talks from industry and academia on AI in manufacturing and IT, with networking between professionals and students.",
+    "blurb_en": "Forum in Offenburg with talks from industry and academia on AI in manufacturing and IT, with networking between professionals and students.",
+    "blurb_de": "Forum in Offenburg mit Vorträgen aus Industrie und Wissenschaft zu KI in der Fertigung und zur IT, mit Vernetzung von Fachleuten und Studierenden.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "the-pizza-party-of-the-future-software-in-the-age-of-coding--regensburg-2027",
     "title": "The pizza party of the future - Software in the age of coding agents",
     "date": "2027-01-26",
@@ -2036,6 +2208,27 @@
     "blurb_en": "Regensburg meetup by Code Talks with a talk on how coding agents may change software teams and architecture.",
     "blurb_de": "Meetup in Regensburg mit Code Talks: Vortrag darüber, wie Coding-Agenten Softwareteams und Architektur verändern können.",
     "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "unconference-engineering-ai-together-13-berlin-2027",
+    "title": "UNCONFERENCE: Engineering AI Together #13",
+    "date": "2027-01-26",
+    "time": "18:00–21:00",
+    "city": "Berlin",
+    "venue": "Merantix AI Campus, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI engineering",
+      "Machine learning"
+    ],
+    "organiser": "Merantix Aicampus",
+    "cost": "Not listed",
+    "url": "https://luma.com/unconference_13",
+    "source": "hackevents.net",
+    "blurb": "Thirteenth unconference at Merantix AI Campus in Berlin: an evening without a set agenda or speakers, where software engineers and ML practitioners propose the sessions.",
+    "blurb_en": "Thirteenth unconference at Merantix AI Campus in Berlin: an evening without a set agenda or speakers, where software engineers and ML practitioners propose the sessions.",
+    "blurb_de": "Die 13. Unkonferenz im Merantix AI Campus in Berlin: ein Abend ohne festes Programm, in dem Softwareentwickler:innen und ML-Praktiker:innen die Sessions selbst vorschlagen.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "workshop-wissensmanagement-mit-generativer-ki-warendorf-2027",
@@ -2245,6 +2438,28 @@
     "blurb_en": "Developers meetup in Munich on AI agent security, with talks on guardrails for coding agents and attack surfaces.",
     "blurb_de": "Entwicklertreffen in München zur Sicherheit von KI-Agenten, mit Vorträgen zu Guardrails für Coding-Agenten und Angriffsflächen.",
     "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "betreute-intelligenz-in-nurnberg-mobelkollektiv-newsflash-ba-nuremberg-2027",
+    "title": "Betreute Intelligenz in Nürnberg - Möbelkollektiv (Newsflash + Barcamp)",
+    "date": "2027-01-28",
+    "time": "17:00–19:00",
+    "city": "Nuremberg",
+    "venue": "Möbelkollektiv, Nuremberg",
+    "format": "Meetup",
+    "topics": [
+      "AI news",
+      "Barcamp",
+      "AI discussion"
+    ],
+    "organiser": "KI-Community Betreute Intelligenz",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/betreute-intelligenz/events/317858929/",
+    "source": "Meetup",
+    "blurb": "Community evening in Nuremberg with an AI news flash and a barcamp on AI topics, at Möbelkollektiv.",
+    "blurb_en": "Community evening in Nuremberg with an AI news flash and a barcamp on AI topics, at Möbelkollektiv.",
+    "blurb_de": "Community-Abend in Nürnberg mit einem KI-Newsflash und einem Barcamp zu KI-Themen im Möbelkollektiv.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "ki-summit-stuttgart-wandel-durch-agentic-development-stuttgart-2027",
@@ -2643,6 +2858,24 @@
     "firstSeen": "2026-12-16"
   },
   {
+    "id": "show-your-stuff-das-ki-meetup-bei-1e9-munich-2027",
+    "title": "Show your stuff! Das KI-Meetup bei 1E9",
+    "date": "2027-02-04",
+    "city": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://dev.events/conferences/show-your-stuff-das-ki-meetup-bei-1-e9-5hizans",
+    "source": "dev.events",
+    "blurb": "AI meetup in Munich at 1E9, listed on dev.events.",
+    "blurb_en": "AI meetup in Munich at 1E9, listed on dev.events.",
+    "blurb_de": "KI-Meetup in München bei 1E9, gelistet auf dev.events.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "feb-9-mcp-agents-and-skills-meetup-online-de-2027",
     "title": "Feb 9 - MCP, Agents and Skills Meetup",
     "date": "2027-02-09",
@@ -2807,6 +3040,28 @@
     "blurb_de": "Workshop-Modul zur rechtssicheren Nutzung von KI in Unternehmen, mit Regeln für den betrieblichen Einsatz sowie Schulungs- und Kennzeichnungspflichten; Gastgeber ist die August Kreienbaum GmbH."
   },
   {
+    "id": "betreute-intelligenz-in-nurnberg-ihk-nurnberg-newsflash-barc-nuremberg-2027",
+    "title": "Betreute Intelligenz in Nürnberg - IHK Nürnberg (Newsflash + Barcamp)",
+    "date": "2027-02-18",
+    "time": "17:00–19:00",
+    "city": "Nuremberg",
+    "venue": "IHK Nürnberg für Mittelfranken, Nuremberg",
+    "format": "Meetup",
+    "topics": [
+      "AI news",
+      "Barcamp",
+      "AI discussion"
+    ],
+    "organiser": "KI-Community Betreute Intelligenz",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/betreute-intelligenz/events/317858941/",
+    "source": "Meetup",
+    "blurb": "Community evening in Nuremberg with an AI news flash and a barcamp on AI topics, at IHK Nürnberg für Mittelfranken.",
+    "blurb_en": "Community evening in Nuremberg with an AI news flash and a barcamp on AI topics, at IHK Nürnberg für Mittelfranken.",
+    "blurb_de": "Community-Abend in Nürnberg mit einem KI-Newsflash und einem Barcamp zu KI-Themen bei der IHK Nürnberg für Mittelfranken.",
+    "firstSeen": "2026-12-18"
+  },
+  {
     "id": "dvc-data-ai-lunch-meetup-hamburg-hamburg-2027-2027-02-18",
     "title": "DVC Data & AI Lunch Meetup Hamburg",
     "date": "2027-02-18",
@@ -2826,6 +3081,27 @@
     "blurb_en": "Relaxed lunch meetup in Hamburg for open conversation about data and AI, with no agenda and no sales pitches.",
     "blurb_de": "Entspannter Mittagstisch in Hamburg für den offenen Austausch über Daten und KI, ohne Agenda und ohne Verkaufsgespräche.",
     "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "wer-braucht-noch-programmierer-der-ki-hype-nuchtern-betracht-karlsruhe-2027",
+    "title": "Wer braucht noch Programmierer? Der KI-Hype, nüchtern betrachtet",
+    "date": "2027-02-18",
+    "time": "18:00–20:00",
+    "city": "Karlsruhe",
+    "venue": "andrena objects ag, Karlsruhe",
+    "format": "Meetup",
+    "topics": [
+      "AI and software development",
+      "AI hype"
+    ],
+    "organiser": "ObjektForum Karlsruhe",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/objektforumka/events/317846809/",
+    "source": "Meetup",
+    "blurb": "ObjektForum special in Karlsruhe at andrena objects on whether AI will replace programmers, looked at soberly.",
+    "blurb_en": "ObjektForum special in Karlsruhe at andrena objects on whether AI will replace programmers, looked at soberly.",
+    "blurb_de": "Sonderausgabe des ObjektForums in Karlsruhe bei andrena objects zur Frage, was KI für Programmierer:innen bedeutet, nüchtern betrachtet.",
+    "firstSeen": "2026-12-18"
   },
   {
     "id": "autoresearch-berlin-conference-berlin-2027",
@@ -4326,5 +4602,27 @@
     "blurb_en": "Conference and exhibition on AI applications in everyday work, with trends, keynotes and exhibitors, in Frankfurt am Main.",
     "blurb_de": "Konferenz und Ausstellung zu KI-Anwendungen im Arbeitsalltag mit Trends, Keynotes und Ausstellern in Frankfurt am Main.",
     "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "q2-dataride-2027-mannheim-2027",
+    "title": "Q2 DataRide 2027",
+    "date": "2027-04-16",
+    "endDate": "2027-04-17",
+    "time": "02:00",
+    "city": "Mannheim",
+    "venue": "Mannheim, Germany",
+    "format": "Workshop",
+    "topics": [
+      "Data science",
+      "Hackathon"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://dev.events/conferences/q2-data-ride-2027-fslcvit8",
+    "source": "Brainberg",
+    "blurb": "Data science hackathon in Mannheim.",
+    "blurb_en": "Data science hackathon in Mannheim.",
+    "blurb_de": "Data-Science-Hackathon in Mannheim.",
+    "firstSeen": "2026-12-18"
   }
 ]

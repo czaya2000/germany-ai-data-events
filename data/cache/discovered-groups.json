@@ -1987,6 +1987,13 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-17"
+		},
+		"munchen-drupal-user-group-meetup": {
+			"firstSeen": "2026-12-18",
+			"via": "hackevents-ai",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-18"
 		}
 	}
 }

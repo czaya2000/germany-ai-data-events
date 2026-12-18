@@ -5086,5 +5086,85 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A free Frankfurt brunch session showing smartphone AI helpers for travel planning, writing, recipes and documents, without technical jargon.",
     "blurb_de": "Eine kostenlose Brunch-Session in Frankfurt, die zeigt, wie KI-Helfer auf dem Smartphone bei Reiseplanung, Schreiben, Rezepten und Dokumenten unterstützen, ohne Fachjargon."
+  },
+  {
+    "id": "better-together-with-base44-w-the-ai-collective-berlin-2026",
+    "title": "Better Together With Base44 (w/ The AI Collective)",
+    "date": "2026-12-14",
+    "time": "16:00–19:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Workshop",
+    "topics": [
+      "AI app building",
+      "Social impact"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-sw-dec08",
+    "source": "hackevents.net",
+    "blurb": "Open-build challenge in Berlin where participants use Base44 and AI tools to solve a local problem with social impact.",
+    "blurb_en": "Open-build challenge in Berlin where participants use Base44 and AI tools to solve a local problem with social impact.",
+    "blurb_de": "Offene Build-Challenge in Berlin, bei der Teilnehmende mit Base44 und KI-Werkzeugen ein lokales Problem mit gesellschaftlicher Wirkung lösen.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "ki-ringvorlesung-nurnberg-05-quantencomputing-und-ki-nuremberg-2026",
+    "title": "KI-Ringvorlesung Nürnberg #05 — Quantencomputing und KI",
+    "date": "2026-12-14",
+    "city": "Nuremberg",
+    "format": "Meetup",
+    "topics": [
+      "Quantum computing",
+      "AI"
+    ],
+    "organiser": "Not listed",
+    "cost": "Free",
+    "url": "https://aieventlist.ai/events/ki-ringvorlesung-nuernberg-05-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "A free public evening lecture by Martin Braun on quantum computing and AI at TH Nürnberg, followed by questions and a get-together.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A free public evening lecture by Martin Braun on quantum computing and AI at TH Nürnberg, followed by questions and a get-together.",
+    "blurb_de": "Ein kostenloser öffentlicher Abendvortrag von Martin Braun zu Quantencomputing und KI an der TH Nürnberg, danach Fragen und ein gemeinsames Get-together."
+  },
+  {
+    "id": "robotics-physical-ai-club-hamburg-2026",
+    "title": "robotics & physical ai CLUB",
+    "date": "2026-12-14",
+    "time": "18:00–22:00",
+    "city": "Hamburg",
+    "venue": "Digital Hub Logistics & Commerce, Hamburg",
+    "format": "Networking",
+    "topics": [
+      "Robotics",
+      "Physical AI"
+    ],
+    "organiser": "Shrouk Ehab",
+    "cost": "Not listed",
+    "url": "https://luma.com/zeu0em8s",
+    "source": "hackevents.net",
+    "blurb": "A low-key Hamburg evening where people in robotics and physical AI meet and bring what they are building, with no fixed agenda.",
+    "blurb_en": "A low-key Hamburg evening where people in robotics and physical AI meet and bring what they are building, with no fixed agenda.",
+    "blurb_de": "Ein zwangloser Abend in Hamburg, an dem sich Menschen aus Robotik und Physical AI treffen und mitbringen, woran sie gerade arbeiten, ohne festes Programm.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "who-s-listening-levels-of-automation-for-ai-that-hears-stude-munich-2026",
+    "title": "Who’s Listening? Levels of Automation for AI That Hears Students’ Math Talk",
+    "date": "2026-12-14",
+    "city": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI in education",
+      "Speech analysis"
+    ],
+    "organiser": "Munich Center for Machine Learning",
+    "cost": "Not listed",
+    "url": "https://mcml.ai/events/2026-12-14-demszky-guest-talk/",
+    "source": "mcml.ai",
+    "blurb": "A talk by Dora Demszky of Stanford on how much work AI should take on when listening to students' small-group math discussions.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A talk by Dora Demszky of Stanford on how much work AI should take on when listening to students' small-group math discussions.",
+    "blurb_de": "Ein Vortrag von Dora Demszky von der Stanford University darüber, wie viel Arbeit KI übernehmen sollte, wenn sie mathematische Gespräche in Schülergruppen verfolgt."
   }
 ]
