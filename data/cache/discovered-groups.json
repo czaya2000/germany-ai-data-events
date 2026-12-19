@@ -1994,6 +1994,41 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-18"
+		},
+		"hamburg-hubspot-users-group-meetup-group": {
+			"firstSeen": "2026-12-19",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-19"
+		},
+		"cppusergrouphamburg": {
+			"firstSeen": "2026-12-19",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-19"
+		},
+		"oose-events": {
+			"firstSeen": "2026-12-19",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-19"
+		},
+		"pass-germany-regional-group-ruhrgebiet": {
+			"firstSeen": "2026-12-19",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-19"
+		},
+		"agile-monday-nurnberg": {
+			"firstSeen": "2026-12-19",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-19"
 		}
 	}
 }

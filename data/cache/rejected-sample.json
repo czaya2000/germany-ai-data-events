@@ -1,12 +1,12 @@
 {
 	"dedupeMerges": [
 		{
-			"kept": "build fridays - work on your startup alongside other founders (bring laptop)",
-			"merged": "build fridays hamburg - work on your startup alongside others (bring laptop)",
-			"date": "2026-12-18",
+			"kept": "DATA festival 2027",
+			"merged": "DATA festival Munich 2027 | Data & AI Event",
+			"date": "2027-03-17",
 			"sources": [
-				"meetup:ai-beavers",
-				"luma-hamburg"
+				"deutschlandki",
+				"agentconfs"
 			]
 		},
 		{
@@ -37,20 +37,20 @@
 			]
 		},
 		{
-			"kept": "DATA festival Munich 2027 | Data & AI Event",
+			"kept": "DATA festival 2027",
 			"merged": "Data Festival 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"hackevents-ai"
 			]
 		},
 		{
-			"kept": "DATA festival Munich 2027 | Data & AI Event",
+			"kept": "DATA festival 2027",
 			"merged": "Data Festival 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"hackevents-data"
 			]
 		},
@@ -70,6 +70,15 @@
 			"sources": [
 				"meetup:bliss-speaker-series",
 				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "LEARNTEC 2027",
+			"merged": "LearnTec 2027",
+			"date": "2027-02-02",
+			"sources": [
+				"deutschlandki",
+				"hackevents-ai"
 			]
 		},
 		{
@@ -109,12 +118,30 @@
 			]
 		},
 		{
-			"kept": "DATA festival Munich 2027 | Data & AI Event",
+			"kept": "KI-X PR 2027",
+			"merged": "KI-X PR 2027 — Die KI-Konferenz für Kommunikation",
+			"date": "2027-03-02",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"aieventlist-munich"
+			]
+		},
+		{
+			"kept": "AI Day 2027",
+			"merged": "AI Day 2027 Frankfurt",
+			"date": "2027-04-14",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-frankfurt"
 			]
 		},
 		{
@@ -145,21 +172,30 @@
 			]
 		},
 		{
-			"kept": "DATA festival Munich 2027 | Data & AI Event",
+			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"aieventlist-europe"
 			]
 		},
 		{
-			"kept": "build fridays - work on your startup alongside other founders (bring laptop)",
-			"merged": "build fridays hamburg - work on your startup alongside others (bring laptop)",
-			"date": "2026-12-18",
+			"kept": "AI Day 2027",
+			"merged": "AI Day 2027 Frankfurt",
+			"date": "2027-04-14",
 			"sources": [
-				"meetup:ai-beavers",
-				"hackevents-ai"
+				"deutschlandki",
+				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "DATE 2027",
+			"merged": "Date",
+			"date": "2027-03-22",
+			"sources": [
+				"deutschlandki",
+				"brainberg"
 			]
 		},
 		{

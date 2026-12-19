@@ -5166,5 +5166,362 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A talk by Dora Demszky of Stanford on how much work AI should take on when listening to students' small-group math discussions.",
     "blurb_de": "Ein Vortrag von Dora Demszky von der Stanford University darüber, wie viel Arbeit KI übernehmen sollte, wenn sie mathematische Gespräche in Schülergruppen verfolgt."
+  },
+  {
+    "id": "8th-national-digital-health-symposium-ndhs-berlin-2026",
+    "title": "8th National Digital Health Symposium (NDHS)",
+    "date": "2026-12-15",
+    "time": "10:00–17:00",
+    "city": "Berlin",
+    "venue": "Design Offices Berlin Humboldthafen",
+    "format": "Conference",
+    "topics": [
+      "Digital health",
+      "AI"
+    ],
+    "organiser": "TMF e.V.",
+    "cost": "Not listed",
+    "url": "https://www.bifold.berlin/news-events/events/view/event-details/ai-and-digital-sovereignty-towards-the-medicine-of-the-future",
+    "source": "bifold",
+    "blurb": "Digital health symposium in Berlin on 15 December 2026 under the theme AI and Digital Sovereignty, towards the medicine of the future.",
+    "blurb_en": "Digital health symposium in Berlin on 15 December 2026 under the theme AI and Digital Sovereignty, towards the medicine of the future.",
+    "blurb_de": "Symposium zur Digitalen Gesundheit in Berlin am 15. Dezember 2026 zum Thema KI und digitale Souveränität, auf dem Weg zur Medizin der Zukunft.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "a-cncf-xmas-present-new-location-unlocked-with-mr-anderson-d-freiburg-2026",
+    "title": "A CNCF XMas present - New Location Unlocked, with: Mr. Anderson & DevOps Mindset",
+    "date": "2026-12-15",
+    "time": "18:00–22:00",
+    "city": "Freiburg",
+    "venue": "Heinrich-von-Stephan-Straße 8, Heinrich-von-Stephan-Straße 8, 79100 Freiburg im Breisgau-Süd, Germany",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Sandboxing",
+      "DevOps"
+    ],
+    "organiser": "Docker Freiburg and Black Forest",
+    "cost": "Free",
+    "url": "https://www.meetup.com/docker-black-forest/events/317468992/",
+    "source": "Meetup",
+    "blurb": "A first local meetup with talks on sandboxing AI coding agents and on a DevOps mindset, at the E+H offices in Freiburg.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A first local meetup with talks on sandboxing AI coding agents and on a DevOps mindset, at the E+H offices in Freiburg.",
+    "blurb_de": "Ein erstes lokales Meetup mit Vorträgen zum Sandboxing von KI-Coding-Agenten und zu einer DevOps-Denkweise, in den Büros von E+H in Freiburg."
+  },
+  {
+    "id": "agentic-commerce-stuttgart-2026",
+    "title": "Agentic Commerce",
+    "date": "2026-12-15",
+    "time": "17:45–19:45",
+    "city": "Stuttgart",
+    "venue": "codecentric AG, Stuttgart",
+    "format": "Meetup",
+    "topics": [
+      "Agentic commerce",
+      "Agentic coding"
+    ],
+    "organiser": "tech&talk Stuttgart",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/tech-talk-stuttgart/events/317701417/",
+    "source": "Meetup",
+    "blurb": "A tech&talk Stuttgart meetup at codecentric with German-language talks on AI agents in shopping and on agentic coding frameworks.",
+    "blurb_en": "A tech&talk Stuttgart meetup at codecentric with German-language talks on AI agents in shopping and on agentic coding frameworks.",
+    "blurb_de": "Meetup von tech&talk Stuttgart bei codecentric mit deutschsprachigen Vorträgen zu KI-Agenten im Einkauf und zu Frameworks für agentisches Coding.",
+    "firstSeen": "2026-12-05"
+  },
+  {
+    "id": "ai-builders-monthly-berlin-berlin-2026",
+    "title": "AI Builders Monthly - Berlin",
+    "date": "2026-12-15",
+    "time": "18:00–21:30",
+    "city": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI dev tools",
+      "RAG",
+      "AI agents"
+    ],
+    "organiser": "AI Builders",
+    "cost": "Free",
+    "url": "https://lu.ma/ber-dec15",
+    "source": "Brainberg",
+    "blurb": "An informal monthly Berlin meetup for people building with AI, covering AI dev tools, agent frameworks and RAG, with time for networking.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An informal monthly Berlin meetup for people building with AI, covering AI dev tools, agent frameworks and RAG, with time for networking.",
+    "blurb_de": "Ein informelles monatliches Meetup in Berlin für Menschen, die mit KI bauen, zu KI-Entwicklungswerkzeugen, Agent-Frameworks und RAG, mit Zeit zum Netzwerken."
+  },
+  {
+    "id": "ai-collective-berlin-christmas-edition-w-the-ai-collective-berlin-2026",
+    "title": "AI Collective Berlin Christmas Edition (w/ The AI Collective)",
+    "date": "2026-12-15",
+    "time": "18:30–21:00",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI community",
+      "Year in review"
+    ],
+    "organiser": "The AI Collective",
+    "cost": "Not listed",
+    "url": "https://luma.com/aic-berlin-xmas-2026",
+    "source": "hackevents.net",
+    "blurb": "An evening before Christmas for the Berlin AI community to look back at AI in Europe in 2026 and plan together for 2027.",
+    "blurb_en": "An evening before Christmas for the Berlin AI community to look back at AI in Europe in 2026 and plan together for 2027.",
+    "blurb_de": "Ein Abend vor Weihnachten für die Berliner KI-Community: Rückblick auf KI in Europa im Jahr 2026 und gemeinsame Pläne für 2027.",
+    "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "ai-series-microsoft-ida-momennejad-berlin-2026",
+    "title": "AI Series: Microsoft - Ida Momennejad",
+    "date": "2026-12-15",
+    "time": "19:00–21:00",
+    "city": "Berlin",
+    "venue": "C130, Institut für Chemie, Technische Universität Berlin, Chemiegebäude, Str. des 17. Juni 115, 10623 Berlin, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI research",
+      "Cognition"
+    ],
+    "organiser": "BLISS AI Speaker Series 2026/2027",
+    "cost": "Free",
+    "url": "https://www.meetup.com/bliss-speaker-series/events/316827574/",
+    "source": "Meetup",
+    "blurb": "A talk by Ida Momennejad, Principal Researcher at Microsoft, on the algorithmic geometry of flexible cognition in brains and AI, followed by networking.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A talk by Ida Momennejad, Principal Researcher at Microsoft, on the algorithmic geometry of flexible cognition in brains and AI, followed by networking.",
+    "blurb_de": "Ein Vortrag von Ida Momennejad, Principal Researcher bei Microsoft, über die algorithmische Geometrie flexibler Kognition in Gehirnen und KI, danach Networking."
+  },
+  {
+    "id": "ai-tinkerers-munich-last-demos-before-the-code-freeze-munich-2026",
+    "title": "AI Tinkerers Munich — Last Demos Before the Code Freeze",
+    "date": "2026-12-15",
+    "city": "Munich",
+    "venue": "Predium",
+    "format": "Meetup",
+    "topics": [
+      "Generative AI",
+      "AI agents",
+      "Live demos"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/ai-tinkerers-muenchen-2026-12/",
+    "source": "aieventlist.ai",
+    "blurb": "Last AI Tinkerers Munich meetup of the year on 15 December 2026, 18:30 to 22:00 at Predium, with live demos without slides, Q&A, food, drinks and networking.",
+    "blurb_en": "Last AI Tinkerers Munich meetup of the year on 15 December 2026, 18:30 to 22:00 at Predium, with live demos without slides, Q&A, food, drinks and networking.",
+    "blurb_de": "Letztes AI-Tinkerers-Treffen des Jahres in München am 15. Dezember 2026, 18:30 bis 22 Uhr bei Predium: Live-Demos ohne Folien, Q&A, Essen, Getränke und Networking.",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "ai-women-circle-holiday-edition-hamburg-2026",
+    "title": "AI.WOMEN Circle - Holiday Edition",
+    "date": "2026-12-15",
+    "time": "18:00–21:00",
+    "city": "Hamburg",
+    "venue": "Hamburg",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Women in AI"
+    ],
+    "organiser": "AI.GROUP|AI.HAMBURG",
+    "cost": "Not listed",
+    "url": "https://luma.com/1ydyzs3c",
+    "source": "hackevents.net",
+    "blurb": "Holiday edition of the AI.WOMEN Circle in Hamburg, an evening of exchange for women working with AI or starting in the field.",
+    "blurb_en": "Holiday edition of the AI.WOMEN Circle in Hamburg, an evening of exchange for women working with AI or starting in the field.",
+    "blurb_de": "Feiertagsausgabe des AI.WOMEN Circle in Hamburg, ein Abend zum Austausch für Frauen, die mit KI arbeiten oder neu einsteigen.",
+    "firstSeen": "2026-11-29"
+  },
+  {
+    "id": "bliss-ai-speaker-series-algorithmic-geometry-of-flexible-cog-berlin-2026",
+    "title": "BLISS AI Speaker Series: Algorithmic Geometry of Flexible Cognition in Brains and AI",
+    "date": "2026-12-15",
+    "time": "19:00–21:00",
+    "city": "Berlin",
+    "venue": "Technische Universität Berlin, C130, Institut für Chemie",
+    "format": "Meetup",
+    "topics": [
+      "AI research",
+      "Cognitive science"
+    ],
+    "organiser": "BLISS",
+    "cost": "Not listed",
+    "url": "https://www.bifold.berlin/news-events/events/view/event-details/bliss-ai-speaker-series-algorithmic-geometry-of-flexible-cognition-in-brains-and-ai",
+    "source": "bifold",
+    "blurb": "Talk by Ida Momennejad (Microsoft) on flexible cognition in brains and AI, followed by drinks and pizza.",
+    "blurb_en": "Talk by Ida Momennejad (Microsoft) on flexible cognition in brains and AI, followed by drinks and pizza.",
+    "blurb_de": "Vortrag von Ida Momennejad (Microsoft) über flexible Kognition in Gehirnen und KI, danach Getränke und Pizza.",
+    "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "claude-meetup-dezember-frankfurt-2026",
+    "title": "Claude Meetup Dezember",
+    "date": "2026-12-15",
+    "time": "17:30–21:00",
+    "city": "Frankfurt",
+    "venue": "byte5 GmbH, Frankfurt",
+    "format": "Meetup",
+    "topics": [
+      "Claude",
+      "LLM"
+    ],
+    "organiser": "byte5 GmbH",
+    "cost": "Not listed",
+    "url": "https://luma.com/ynexf0n3",
+    "source": "hackevents.net",
+    "blurb": "A December community meetup in Frankfurt about Claude, with the talk topic still to be announced, a pizza break and networking.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A December community meetup in Frankfurt about Claude, with the talk topic still to be announced, a pizza break and networking.",
+    "blurb_de": "Ein Community-Treffen im Dezember in Frankfurt rund um Claude; das Vortragsthema steht noch nicht fest. Es gibt eine Pizzapause und Networking."
+  },
+  {
+    "id": "digital-ai-cafe-by-hessian-ai-service-center-every-1st-and-3-online-de-2026-2026-12-15",
+    "title": "Digital AI-Café by hessian.AI Service Center | Every 1st and 3rd Tuesday!",
+    "date": "2026-12-15",
+    "time": "13:30–14:30",
+    "city": "Online (DE)",
+    "format": "Webinar",
+    "topics": [
+      "AI consulting",
+      "AI methods"
+    ],
+    "organiser": "hessian.AI",
+    "cost": "Not listed",
+    "url": "https://www.hessian.ai/event/digital-ai-cafe-by-hessian-ai-service-center-every-1st-and-3rd-tuesday-2/",
+    "source": "hessian.AI",
+    "blurb": "An open online consultation on AI topics via Zoom, held on the first and third Tuesday of each month from 1:30 to 2:30 pm.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "An open online consultation on AI topics via Zoom, held on the first and third Tuesday of each month from 1:30 to 2:30 pm.",
+    "blurb_de": "Eine offene Online-Sprechstunde zu KI-Themen per Zoom, jeweils am ersten und dritten Dienstag im Monat von 13:30 bis 14:30 Uhr."
+  },
+  {
+    "id": "infrastructure-to-keep-ai-running-5-infrastructure-security-berlin-2026",
+    "title": "Infrastructure to keep AI running #5 - Infrastructure Security",
+    "date": "2026-12-15",
+    "time": "11:00–12:30",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI infrastructure",
+      "Security"
+    ],
+    "organiser": "KI Park Expert Groups",
+    "cost": "Not listed",
+    "url": "https://luma.com/3fdwc381",
+    "source": "hackevents.net",
+    "blurb": "Fifth session of the AI Infrastructure Expert Group on infrastructure security, built around short practitioner inputs; the group alternates online and in-person meetings in Berlin.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "Fifth session of the AI Infrastructure Expert Group on infrastructure security, built around short practitioner inputs; the group alternates online and in-person meetings in Berlin.",
+    "blurb_de": "Fünfte Sitzung der Expertengruppe KI-Infrastruktur zur Sicherheit der Infrastruktur, mit kurzen Impulsen aus der Praxis; die Gruppe wechselt in Berlin zwischen Online- und Präsenztreffen."
+  },
+  {
+    "id": "ki-robotik-und-wir-10-jahre-cyber-valley-stuttgart-2026",
+    "title": "KI! Robotik! Und wir? — 10 Jahre Cyber Valley",
+    "date": "2026-12-15",
+    "city": "Stuttgart",
+    "venue": "Landesmuseum Württemberg, Altes Schloss, Schillerplatz 6, 70173 Stuttgart",
+    "format": "Conference",
+    "topics": [
+      "AI and society",
+      "Robotics",
+      "Public discussion"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://aieventlist.ai/events/ki-robotik-und-wir-cyber-valley-stuttgart-2026/",
+    "source": "aieventlist.ai",
+    "blurb": "A public discussion evening marking ten years of Cyber Valley, on AI, robotics and their effect on everyday life, with speakers from science, politics and education.",
+    "blurb_en": "A public discussion evening marking ten years of Cyber Valley, on AI, robotics and their effect on everyday life, with speakers from science, politics and education.",
+    "blurb_de": "Öffentlicher Diskussionsabend zu zehn Jahren Cyber Valley über KI, Robotik und ihre Wirkung auf Alltag und Gesellschaft, mit Stimmen aus Wissenschaft, Politik und Bildung.",
+    "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "nrw-hub-battle-ki-spezial-munster-2026",
+    "title": "NRW Hub-Battle KI-Spezial",
+    "date": "2026-12-15",
+    "time": "17:00–22:00",
+    "city": "Münster",
+    "venue": "Digital Hub münsterLAND, Hafenweg 16, 48155 Münster, Münster",
+    "format": "Meetup",
+    "topics": [
+      "AI startups",
+      "Pitch competition"
+    ],
+    "organiser": "Digital Hub münsterLAND",
+    "cost": "Not listed",
+    "url": "https://www.digitalhub.ms/events/nrw-hubbattle-spezial",
+    "source": "hackevents.net",
+    "blurb": "The AI special of the NRW Hub-Battle in Münster, where eight startups from eight regions each pitch for three minutes to a jury and audience.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "The AI special of the NRW Hub-Battle in Münster, where eight startups from eight regions each pitch for three minutes to a jury and audience.",
+    "blurb_de": "Das KI-Spezial des NRW Hub-Battles in Münster: acht Startups aus acht Regionen präsentieren sich jeweils drei Minuten vor Jury und Publikum."
+  },
+  {
+    "id": "stuttgart-claude-workshop-stuttgart-2026",
+    "title": "Stuttgart | Claude Workshop",
+    "date": "2026-12-15",
+    "time": "17:30–20:30",
+    "city": "Stuttgart",
+    "venue": "Stuttgart",
+    "format": "Workshop",
+    "topics": [
+      "Claude",
+      "Applied AI"
+    ],
+    "organiser": "Aydin Can Polatkan",
+    "cost": "Not listed",
+    "url": "https://luma.com/claude-es9s",
+    "source": "hackevents.net",
+    "blurb": "A hands-on Claude community workshop in Stuttgart where people from local Mittelstand companies explain how they use Claude in everyday work.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A hands-on Claude community workshop in Stuttgart where people from local Mittelstand companies explain how they use Claude in everyday work.",
+    "blurb_de": "Ein praktischer Claude-Community-Workshop in Stuttgart, in dem Menschen aus lokalen Mittelstandsunternehmen erklären, wie sie Claude im Arbeitsalltag einsetzen."
+  },
+  {
+    "id": "talk-max-hellrigel-holderbaum-about-instrumental-convergence-nuremberg-2026",
+    "title": "Talk: Max Hellrigel-Holderbaum about Instrumental Convergence and Goals",
+    "date": "2026-12-15",
+    "time": "18:00–19:00",
+    "city": "Nuremberg",
+    "venue": "Möbelkollektiv GmbH, Nuremberg",
+    "format": "Meetup",
+    "topics": [
+      "AI safety",
+      "Misalignment"
+    ],
+    "organiser": "Julia Hagen",
+    "cost": "Not listed",
+    "url": "https://luma.com/sh0hs3h5",
+    "source": "hackevents.net",
+    "blurb": "A talk by Max Hellrigel-Holderbaum on instrumental convergence and goals in AI systems, held at Möbelkollektiv in Nuremberg.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A talk by Max Hellrigel-Holderbaum on instrumental convergence and goals in AI systems, held at Möbelkollektiv in Nuremberg.",
+    "blurb_de": "Ein Vortrag von Max Hellrigel-Holderbaum über instrumentelle Konvergenz und Ziele in KI-Systemen, im Möbelkollektiv in Nürnberg."
+  },
+  {
+    "id": "wibdnrw-christmas-market-gluhwein-get-together-dusseldorf-2026",
+    "title": "WiBDNRW Christmas Market - Glühwein Get-Together",
+    "date": "2026-12-15",
+    "time": "18:30–20:30",
+    "city": "Düsseldorf",
+    "venue": "Bratapfelhaus/outside Poccino Espresso, Köningsalle 2b,",
+    "format": "Networking",
+    "topics": [
+      "Data and AI community",
+      "Networking"
+    ],
+    "organiser": "Women in Big Data NRW",
+    "cost": "Free",
+    "url": "https://www.meetup.com/women-in-big-data-nrw/events/317619648/",
+    "source": "Meetup",
+    "blurb": "Christmas afterwork of the Women in Big Data NRW community in Düsseldorf, with conversation and no talks.",
+    "blurb_en": "Christmas afterwork of the Women in Big Data NRW community in Düsseldorf, with conversation and no talks.",
+    "blurb_de": "Weihnachtlicher Afterwork der Community Women in Big Data NRW in Düsseldorf, mit Gesprächen und ohne Vorträge.",
+    "firstSeen": "2026-12-02"
   }
 ]
