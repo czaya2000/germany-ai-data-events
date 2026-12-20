@@ -1761,7 +1761,7 @@
 			"decision": "accepted",
 			"eventId": "ki-x-pr-2027-berlin-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-18",
+			"lastSeen": "2026-12-20",
 			"end": "2027-03-03",
 			"sources": [
 				"deutschlandki",
@@ -2068,7 +2068,7 @@
 			"decision": "accepted",
 			"eventId": "data-festival-2027-munich-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-18",
+			"lastSeen": "2026-12-20",
 			"end": "2027-03-18",
 			"sources": [
 				"deutschlandki",
@@ -3908,7 +3908,7 @@
 			"decision": "accepted",
 			"eventId": "date-2027-dresden-2027",
 			"firstSeen": "2026-11-22",
-			"lastSeen": "2026-12-18",
+			"lastSeen": "2026-12-20",
 			"end": "2027-03-24",
 			"sources": [
 				"deutschlandki",
@@ -8918,7 +8918,7 @@
 			"decision": "accepted",
 			"eventId": "data-unplugged-2027-munster-2027",
 			"firstSeen": "2026-12-14",
-			"lastSeen": "2026-12-18",
+			"lastSeen": "2026-12-20",
 			"end": "2027-04-14",
 			"sources": [
 				"deutschlandki",
@@ -9993,7 +9993,7 @@
 			"decision": "accepted",
 			"eventId": "ai-day-2027-frankfurt-2027",
 			"firstSeen": "2026-12-16",
-			"lastSeen": "2026-12-18",
+			"lastSeen": "2026-12-20",
 			"end": "2027-04-14",
 			"sources": [
 				"deutschlandki",
@@ -10231,7 +10231,7 @@
 			"decision": "accepted",
 			"eventId": "learntec-2027-karlsruhe-2027",
 			"firstSeen": "2026-11-20",
-			"lastSeen": "2026-12-18",
+			"lastSeen": "2026-12-20",
 			"end": "2027-02-04",
 			"sources": [
 				"deutschlandki",

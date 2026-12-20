@@ -895,7 +895,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 202,
+			"lastCount": 200,
 			"lastCountDate": "2026-12-20"
 		},
 		"hackevents-data": {
@@ -917,7 +917,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 41,
+			"lastCount": 40,
 			"lastCountDate": "2026-12-20"
 		},
 		"brainberg": {
@@ -939,7 +939,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 239,
+			"lastCount": 238,
 			"lastCountDate": "2026-12-20"
 		},
 		"luma-berlin": {
@@ -961,7 +961,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 24,
+			"lastCount": 21,
 			"lastCountDate": "2026-12-20"
 		},
 		"luma-munich": {
@@ -1111,7 +1111,7 @@
 				2,
 				2
 			],
-			"consecutiveFailures": 6,
+			"consecutiveFailures": 7,
 			"lastSuccess": "2026-12-14",
 			"lastCount": 1,
 			"lastCountDate": "2026-12-14",
@@ -1178,10 +1178,11 @@
 				50,
 				50
 			],
-			"consecutiveFailures": 0,
+			"consecutiveFailures": 1,
 			"lastSuccess": "2026-12-20",
 			"lastCount": 50,
-			"lastCountDate": "2026-12-20"
+			"lastCountDate": "2026-12-20",
+			"lastError": "fetch failed"
 		},
 		"aieventlist-europe": {
 			"recentCounts": [
@@ -3798,7 +3799,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 2,
+			"lastCount": 0,
 			"lastCountDate": "2026-12-20"
 		},
 		"meetup:tubingen-postgresql-meetup-group": {
@@ -4480,7 +4481,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-20",
-			"lastCount": 4,
+			"lastCount": 2,
 			"lastCountDate": "2026-12-20"
 		},
 		"meetup:berlinawsug": {
@@ -7484,8 +7485,8 @@
 	},
 	"etags": {
 		"https://mcml.ai/events/index.xml": {
-			"etag": "\"e5a-6630df604b4ca-gzip\"",
-			"lastModified": "Sun, 20 Dec 2026 10:11:13 GMT"
+			"etag": "\"e5a-663169f10bbd0-gzip\"",
+			"lastModified": "Sun, 20 Dec 2026 20:31:09 GMT"
 		},
 		"https://www.lmu.de/de/newsroom/rss-feed-events.xml": {
 			"etag": "\"2d2c-663057358786c-gzip\"",
@@ -7536,7 +7537,7 @@
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
 		},
 		"https://dev.events/rss.xml": {
-			"lastModified": "Sun, 20 Dec 2026 09:48:37 GMT"
+			"lastModified": "Sun, 20 Dec 2026 20:16:32 GMT"
 		}
 	},
 	"pageHashes": {
