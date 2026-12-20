@@ -91,6 +91,15 @@
 			]
 		},
 		{
+			"kept": "Agentic Coding Meetup Hamburg #10 @ WPS",
+			"merged": "Agentic Hamburg — Agentic Coding Meetup #10",
+			"date": "2027-01-12",
+			"sources": [
+				"luma-hamburg",
+				"aieventlist-hamburg"
+			]
+		},
+		{
 			"kept": "prompt:UX 2027",
 			"merged": "prompt:UX Conference 2027",
 			"date": "2027-02-24",
@@ -133,6 +142,15 @@
 			"sources": [
 				"deutschlandki",
 				"aieventlist-munich"
+			]
+		},
+		{
+			"kept": "Agentic Coding Meetup Hamburg #10 @ WPS",
+			"merged": "Agentic Hamburg — Agentic Coding Meetup #10",
+			"date": "2027-01-12",
+			"sources": [
+				"luma-hamburg",
+				"aieventlist-europe"
 			]
 		},
 		{

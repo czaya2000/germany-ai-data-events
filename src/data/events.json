@@ -1,47 +1,5 @@
 [
   {
-    "id": "agentic-data-night-vol-2-munich-2026",
-    "title": "Agentic Data Night, Vol. 2",
-    "date": "2026-12-16",
-    "time": "19:30–22:30",
-    "city": "Munich",
-    "venue": "Friedenstraße 22A, München-Berg am Laim",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "Data"
-    ],
-    "organiser": "Personal",
-    "cost": "Not listed",
-    "url": "https://luma.com/n2eesryj",
-    "source": "Luma",
-    "blurb": "Second edition of the Agentic Data Night in Munich, hosted by Elena Gonzalo.",
-    "blurb_en": "Second edition of the Agentic Data Night in Munich, hosted by Elena Gonzalo.",
-    "blurb_de": "Zweite Ausgabe der Agentic Data Night in München, ausgerichtet von Elena Gonzalo.",
-    "firstSeen": "2026-12-13"
-  },
-  {
-    "id": "ai-in-the-enterprise-special-regensburg-2026",
-    "title": "AI-in-the-Enterprise Special",
-    "date": "2026-12-16",
-    "time": "18:00–20:00",
-    "city": "Regensburg",
-    "venue": "University of Regensburg, Universitätsstraße 31",
-    "format": "Meetup",
-    "topics": [
-      "AI in enterprise",
-      "Data science"
-    ],
-    "organiser": "Data Science @ Regensburg",
-    "cost": "Free",
-    "url": "https://www.meetup.com/data-science-regensburg/events/317702751/",
-    "source": "Meetup",
-    "blurb": "Data Science @ Regensburg meetup on 16 December 2026 at the University of Regensburg, with talks on AI and data science in enterprise settings.",
-    "blurb_en": "Data Science @ Regensburg meetup on 16 December 2026 at the University of Regensburg, with talks on AI and data science in enterprise settings.",
-    "blurb_de": "Treffen von Data Science @ Regensburg am 16. Dezember 2026 an der Universität Regensburg mit Vorträgen zu KI und Data Science im Unternehmensumfeld.",
-    "firstSeen": "2026-12-07"
-  },
-  {
     "id": "aidive-ai-transformation-strategist-munich-16-december-munich-2026",
     "title": "AIDIVE AI Transformation Strategist | Munich · 16 December",
     "date": "2026-12-16",
@@ -63,171 +21,6 @@
     "blurb_en": "A three-day in-person certification programme in Munich from 16 to 18 December 2026 on assessing enterprise AI maturity and building a transformation roadmap, with one online session.",
     "blurb_de": "Dreitägiges Präsenz-Zertifikatsprogramm in München vom 16. bis 18. Dezember 2026 zur Bewertung der KI-Reife von Unternehmen und zum Aufbau einer Transformations-Roadmap, mit einer Online-Sitzung.",
     "firstSeen": "2026-12-07"
-  },
-  {
-    "id": "build-night-2-claude-and-hardware-berlin-2026",
-    "title": "Build Night #2: Claude and Hardware",
-    "date": "2026-12-16",
-    "time": "18:00–21:30",
-    "city": "Berlin",
-    "venue": "The Delta Campus, Berlin",
-    "format": "Workshop",
-    "topics": [
-      "Applied AI",
-      "Hardware prototyping"
-    ],
-    "organiser": "The Delta",
-    "cost": "Not listed",
-    "url": "https://luma.com/unfair_hardware_build_2",
-    "source": "hackevents.net",
-    "blurb": "Hands-on build night in Berlin where participants pair with Claude to program a real board with their own ideas.",
-    "blurb_en": "Hands-on build night in Berlin where participants pair with Claude to program a real board with their own ideas.",
-    "blurb_de": "Praktischer Build-Abend in Berlin: Teilnehmende programmieren mit Claude eine echte Platine mit eigenen Ideen.",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "id": "data-literacy-the-people-in-people-analytics-potentiale-und--online-de-2026",
-    "title": "Data Literacy: The People in People Analytics: Potentiale und Risiken von algorithmischen Systemen in der Personalführun",
-    "date": "2026-12-16",
-    "time": "15:45–17:15",
-    "city": "Online (DE)",
-    "venue": "online (ZOOM)",
-    "format": "Webinar",
-    "topics": [
-      "People analytics",
-      "Algorithmic systems"
-    ],
-    "organiser": "Karlsruher Institut für Technologie (KIT)",
-    "cost": "Not listed",
-    "url": "https://www.kit.edu/kit/veranstaltungskalender.php/event/63015#calendar_top",
-    "source": "kit",
-    "blurb": "An online talk at KIT on the potential and risks of algorithmic people-analytics systems in personnel management.",
-    "blurb_en": "An online talk at KIT on the potential and risks of algorithmic people-analytics systems in personnel management.",
-    "blurb_de": "Online-Vortrag am KIT über Chancen und Risiken algorithmischer People-Analytics-Systeme in der Personalführung.",
-    "firstSeen": "2026-12-09"
-  },
-  {
-    "id": "hands-on-workshop-build-your-first-ai-app-on-aws-berlin-2026",
-    "title": "Hands-on Workshop: Build Your First AI App on AWS",
-    "date": "2026-12-16",
-    "time": "18:00–20:00",
-    "city": "Berlin",
-    "format": "Workshop",
-    "topics": [
-      "Generative AI",
-      "Amazon Bedrock"
-    ],
-    "organiser": "AWS SBG at Gisma University of Applied Sciences - Berlin",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/aws-sbg-at-gisma-uni-of-appl-sci-berlin-campus/events/317657845/",
-    "source": "Meetup",
-    "blurb": "Hands-on workshop in Berlin where students build and deploy a first AI app on AWS, starting with Amazon Bedrock; no cloud experience is needed.",
-    "blurb_en": "Hands-on workshop in Berlin where students build and deploy a first AI app on AWS, starting with Amazon Bedrock; no cloud experience is needed.",
-    "blurb_de": "Praktischer Workshop in Berlin, in dem Studierende gemeinsam eine erste KI-App auf AWS bauen und veröffentlichen; Cloud-Vorkenntnisse sind nicht nötig.",
-    "firstSeen": "2026-12-05"
-  },
-  {
-    "id": "ki-mensch-bremen-2026",
-    "title": "KI & Mensch",
-    "date": "2026-12-16",
-    "time": "15:00–18:00",
-    "city": "Bremen",
-    "venue": "DIGITAL HUB INDUSTRY Bremen, Konrad-Zuse-Straße 6a, 28359 Bremen",
-    "format": "Workshop",
-    "topics": [
-      "AI basics",
-      "Applied AI"
-    ],
-    "organiser": "Not listed",
-    "cost": "Free",
-    "url": "https://www.eventbrite.de/e/ki-mensch-tickets-1997565129074",
-    "source": "Brainberg",
-    "blurb": "A session in Bremen on the basics for using AI successfully.",
-    "blurb_en": "A session in Bremen on the basics for using AI successfully.",
-    "blurb_de": "Ein Termin in Bremen zu den Grundlagen für den erfolgreichen Einsatz von KI.",
-    "firstSeen": "2026-12-09"
-  },
-  {
-    "id": "ki-transformation-zwischen-cloud-architektur-und-unternehmen-hanover-2026",
-    "title": "KI-Transformation zwischen Cloud-Architektur und Unternehmenskultur",
-    "date": "2026-12-16",
-    "city": "Hanover",
-    "format": "Meetup",
-    "topics": [
-      "AI transformation",
-      "Cloud architecture"
-    ],
-    "organiser": "Not listed",
-    "cost": "Not listed",
-    "url": "https://dev.events/conferences/ki-transformation-zwischen-cloud-architektur-und-unternehmenskultur-317736470",
-    "source": "dev.events",
-    "blurb": "Meetup in Hanover on AI transformation, covering cloud architecture and corporate culture.",
-    "blurb_en": "Meetup in Hanover on AI transformation, covering cloud architecture and corporate culture.",
-    "blurb_de": "Meetup in Hannover zur KI-Transformation zwischen Cloud-Architektur und Unternehmenskultur.",
-    "firstSeen": "2026-12-08"
-  },
-  {
-    "id": "pydata-berlin-2026-december-meetup-berlin-2026",
-    "title": "PyData Berlin 2026 December Meetup",
-    "date": "2026-12-16",
-    "time": "18:00–21:00",
-    "city": "Berlin",
-    "format": "Meetup",
-    "topics": [
-      "Python",
-      "Data science",
-      "PyData"
-    ],
-    "organiser": "PyData Berlin",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/pydata-berlin/events/317605292/",
-    "source": "Meetup",
-    "blurb": "The December meetup of the PyData Berlin community on Python tools for data and data science.",
-    "blurb_en": "The December meetup of the PyData Berlin community on Python tools for data and data science.",
-    "blurb_de": "Das Dezember-Treffen der PyData-Berlin-Community zu Python-Werkzeugen für Daten und Data Science.",
-    "firstSeen": "2026-11-27"
-  },
-  {
-    "id": "select-gift-from-under-the-tree-where-behaviour-good-berlin-2026",
-    "title": "Select gift from under_the_tree where behaviour = 'good'",
-    "date": "2026-12-16",
-    "time": "18:30–21:30",
-    "city": "Berlin",
-    "venue": "Bonial International GmbH, Berlin",
-    "format": "Meetup",
-    "topics": [
-      "Data community",
-      "Networking"
-    ],
-    "organiser": "Francesco Mucio",
-    "cost": "Not listed",
-    "url": "https://luma.com/y45df8rh",
-    "source": "hackevents.net",
-    "blurb": "Data Berlin Meetup at Bonial in Berlin, with talks, insights and networking for the local data community.",
-    "blurb_en": "Data Berlin Meetup at Bonial in Berlin, with talks, insights and networking for the local data community.",
-    "blurb_de": "Data Berlin Meetup bei Bonial in Berlin mit Vorträgen, Einblicken und Networking für die lokale Data-Community.",
-    "firstSeen": "2026-11-26"
-  },
-  {
-    "id": "why-your-dark-factory-will-fail-coding-is-dead-or-is-it-munich-2026",
-    "title": "Why Your Dark Factory (Will) Fail & Coding is dead. Or is it?",
-    "date": "2026-12-16",
-    "time": "18:00–21:00",
-    "city": "Munich",
-    "venue": "SQUER Munich, August-Everding-Straße 25, 81671 München, Germany",
-    "format": "Meetup",
-    "topics": [
-      "AI in software engineering",
-      "Software engineering"
-    ],
-    "organiser": "Microservices Meetup Munich",
-    "cost": "Free",
-    "url": "https://www.meetup.com/microservices-meetup-munich/events/317643887/",
-    "source": "Meetup",
-    "blurb": "Microservices meetup in Munich with two talks on how AI is changing software engineering, followed by drinks and networking.",
-    "blurb_en": "Microservices meetup in Munich with two talks on how AI is changing software engineering, followed by drinks and networking.",
-    "blurb_de": "Microservices-Meetup in München mit zwei Vorträgen darüber, wie KI die Softwareentwicklung verändert, danach Getränke und Austausch.",
-    "firstSeen": "2026-12-03"
   },
   {
     "id": "12-save-the-date-leipzig-2026",
@@ -1498,6 +1291,27 @@
     "firstSeen": "2026-12-19"
   },
   {
+    "id": "bergtreffen-generative-ki-fur-den-mittelstand-berlin-2027",
+    "title": "Bergtreffen: Generative KI für den Mittelstand",
+    "date": "2027-01-19",
+    "time": "13:30–17:00",
+    "city": "Berlin",
+    "venue": "Salzufer 15-16, Berlin-Bezirk Charlottenburg-Wilmersdorf",
+    "format": "Meetup",
+    "topics": [
+      "Generative AI",
+      "SMEs"
+    ],
+    "organiser": "Generative KI für den Mittelstand",
+    "cost": "Not listed",
+    "url": "https://luma.com/eqnr98lc",
+    "source": "Luma",
+    "blurb": "Meetup on generative AI for small and medium-sized businesses in Berlin, hosted by Nadezhda Filina.",
+    "blurb_en": "Meetup on generative AI for small and medium-sized businesses in Berlin, hosted by Nadezhda Filina.",
+    "blurb_de": "Treffen zu generativer KI für den Mittelstand in Berlin, veranstaltet von Nadezhda Filina.",
+    "firstSeen": "2026-12-20"
+  },
+  {
     "id": "industrial-ai-mit-ki-eigene-software-entwickeln-und-unterneh-online-de-2027",
     "title": "Industrial AI – Mit KI eigene Software entwickeln und Unternehmensprozesse automatisieren",
     "date": "2027-01-19",
@@ -1668,6 +1482,26 @@
     "firstSeen": "2026-12-16"
   },
   {
+    "id": "ki-im-unternehmen-einstieg-und-praxisbeispiele-berlin-2027",
+    "title": "KI im Unternehmen: Einstieg und Praxisbeispiele",
+    "date": "2027-01-20",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "SMEs"
+    ],
+    "organiser": "wfc Wirtschaftsförderung Kreis Coesfeld GmbH",
+    "cost": "Not listed",
+    "url": "https://event.bevent.eu/event/4154550-DE-ki-im-unternehmen-einstieg-und-praxisbeispiele/",
+    "source": "hackevents.net",
+    "blurb": "Workshop on how mid-sized companies can start with AI, with practical examples, presented by Andreas Bell of Actimento GmbH.",
+    "blurb_en": "Workshop on how mid-sized companies can start with AI, with practical examples, presented by Andreas Bell of Actimento GmbH.",
+    "blurb_de": "Workshop dazu, wie mittelständische Unternehmen mit KI beginnen können, mit Praxisbeispielen von Andreas Bell von der Actimento GmbH.",
+    "firstSeen": "2026-12-20"
+  },
+  {
     "id": "no-silver-bullet-to-ai-stuttgart-2027",
     "title": "No Silver Bullet to AI",
     "date": "2027-01-20",
@@ -1729,6 +1563,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "The ninth KI Stammtisch in Bonn, an informal evening at Aktion Mensch where AI-interested people discuss practical cases, challenges and trends.",
     "blurb_de": "Der neunte KI-Stammtisch in Bonn, ein ungezwungener Abend bei Aktion Mensch, an dem KI-Interessierte praktische Fälle, Herausforderungen und Trends diskutieren."
+  },
+  {
+    "id": "ai-safety-lunch-coworking-cic-berlin-2027-2027-01-21",
+    "title": "AI Safety Lunch + Coworking @ CIC",
+    "date": "2027-01-21",
+    "time": "10:00–18:00",
+    "city": "Berlin",
+    "venue": "CIC Berlin, Berlin",
+    "format": "Networking",
+    "topics": [
+      "AI safety",
+      "AI governance"
+    ],
+    "organiser": "Trevor Lohrbeer",
+    "cost": "Free",
+    "url": "https://luma.com/3dudqz7k",
+    "source": "hackevents.net",
+    "blurb": "Lunch and coworking for people working on AI safety at CIC Berlin; the lunch is self-paid and a talk is still to be confirmed.",
+    "blurb_en": "Lunch and coworking for people working on AI safety at CIC Berlin; the lunch is self-paid and a talk is still to be confirmed.",
+    "blurb_de": "Mittagessen und Coworking für Menschen, die an KI-Sicherheit arbeiten, im CIC Berlin; das Mittagessen wird selbst bezahlt, ein Vortrag ist noch offen.",
+    "firstSeen": "2026-12-20"
   },
   {
     "id": "aidive-ai-champion-munich-21-january-munich-2027",
@@ -2184,6 +2039,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "An after-work tech evening in Nuremberg for developers and AI enthusiasts, with a deep dive into AI, code and community.",
     "blurb_de": "Feierabend-Techabend in Nürnberg für Entwickler und KI-Begeisterte mit einem tiefen Einblick in KI, Code und Community."
+  },
+  {
+    "id": "ai-native-value-architect-munich-28-january-munich-2027",
+    "title": "AI-Native Value Architect | Munich · 28 January",
+    "date": "2027-01-28",
+    "endDate": "2027-01-29",
+    "time": "09:00",
+    "city": "Munich",
+    "format": "Workshop",
+    "topics": [
+      "Applied AI",
+      "Business value"
+    ],
+    "organiser": "AI & Chill",
+    "cost": "EUR 2090",
+    "url": "https://www.meetup.com/ai-chill/events/317642989/",
+    "source": "Meetup",
+    "blurb": "Two-day practical training in English in Munich on turning AI opportunities into measurable business results.",
+    "blurb_en": "Two-day practical training in English in Munich on turning AI opportunities into measurable business results.",
+    "blurb_de": "Zweitägiges praktisches Training auf Englisch in München, wie sich KI-Chancen in messbare geschäftliche Ergebnisse umsetzen lassen.",
+    "firstSeen": "2026-12-20"
   },
   {
     "id": "appliedai-developers-meetup-7-9-ai-agent-security-guardrails-munich-2027",
@@ -4413,5 +4289,28 @@
     "blurb_en": "Data science hackathon in Mannheim.",
     "blurb_de": "Data-Science-Hackathon in Mannheim.",
     "firstSeen": "2026-12-18"
+  },
+  {
+    "id": "pycon-de-2027-heidelberg-2027",
+    "title": "PyCon DE 2027",
+    "date": "2027-04-19",
+    "endDate": "2027-04-24",
+    "time": "02:00",
+    "city": "Heidelberg",
+    "venue": "Heidelberg",
+    "format": "Conference",
+    "topics": [
+      "Applied AI",
+      "Open source",
+      "Data science"
+    ],
+    "organiser": "pycon.de",
+    "cost": "Free",
+    "url": "https://2027.pycon.de/",
+    "source": "DeutschlandKI (CC BY 4.0)",
+    "blurb": "Conference on applied AI, data science and production AI systems with open source, with masterclasses and hackathons, in Heidelberg.",
+    "blurb_en": "Conference on applied AI, data science and production AI systems with open source, with masterclasses and hackathons, in Heidelberg.",
+    "blurb_de": "Konferenz zu angewandter KI, Data Science und produktiven KI-Systemen mit Open Source, mit Masterclasses und Hackathons in Heidelberg.",
+    "firstSeen": "2026-12-20"
   }
 ]
