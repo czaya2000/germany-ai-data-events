@@ -1,6 +1,24 @@
 {
 	"dedupeMerges": [
 		{
+			"kept": "DATA festival 2027",
+			"merged": "DATA festival Munich 2027 | Data & AI Event",
+			"date": "2027-03-17",
+			"sources": [
+				"deutschlandki",
+				"agentconfs"
+			]
+		},
+		{
+			"kept": "PyCon DE 2027",
+			"merged": "PyCon DE & PyData 2027",
+			"date": "2027-04-19",
+			"sources": [
+				"deutschlandki",
+				"agentconfs"
+			]
+		},
+		{
 			"kept": "AI Series: UCL - Robert McCarthy",
 			"merged": "BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety - Robert McCarthy",
 			"date": "2027-01-12",
@@ -28,20 +46,20 @@
 			]
 		},
 		{
-			"kept": "DATA festival Munich 2027 | Data & AI Event",
+			"kept": "DATA festival 2027",
 			"merged": "Data Festival 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"hackevents-ai"
 			]
 		},
 		{
-			"kept": "DATA festival Munich 2027 | Data & AI Event",
+			"kept": "DATA festival 2027",
 			"merged": "Data Festival 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"hackevents-data"
 			]
 		},
@@ -61,6 +79,33 @@
 			"sources": [
 				"meetup:bliss-speaker-series",
 				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "AI Series: UCL - Robert McCarthy",
+			"merged": "BLISS AI Speaker Series: Robert McCarthy (UCL) — Model Specs and Constitutions for AI Safety",
+			"date": "2027-01-12",
+			"sources": [
+				"meetup:bliss-speaker-series",
+				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "appliedAI Developers Meetup #7/9: AI Agent Security: Guardrails and Attack Surfaces",
+			"merged": "appliedAI Developers Meetup #7 — AI Agent Security: Guardrails and Attack Surfaces",
+			"date": "2027-01-28",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-munich"
+			]
+		},
+		{
+			"kept": "LEARNTEC 2027",
+			"merged": "LearnTec 2027",
+			"date": "2027-02-02",
+			"sources": [
+				"deutschlandki",
+				"hackevents-ai"
 			]
 		},
 		{
@@ -109,11 +154,20 @@
 			]
 		},
 		{
-			"kept": "DATA festival Munich 2027 | Data & AI Event",
+			"kept": "KI-X PR 2027",
+			"merged": "KI-X PR 2027 — Die KI-Konferenz für Kommunikation",
+			"date": "2027-03-02",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"aieventlist-munich"
 			]
 		},
@@ -124,6 +178,15 @@
 			"sources": [
 				"luma-hamburg",
 				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "AI Day 2027",
+			"merged": "AI Day 2027 Frankfurt",
+			"date": "2027-04-14",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-frankfurt"
 			]
 		},
 		{
@@ -154,12 +217,30 @@
 			]
 		},
 		{
-			"kept": "DATA festival Munich 2027 | Data & AI Event",
+			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "AI Day 2027",
+			"merged": "AI Day 2027 Frankfurt",
+			"date": "2027-04-14",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "DATE 2027",
+			"merged": "Date",
+			"date": "2027-03-22",
+			"sources": [
+				"deutschlandki",
+				"brainberg"
 			]
 		},
 		{

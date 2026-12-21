@@ -5730,5 +5730,275 @@
     "blurb_en": "Microservices meetup in Munich with two talks on how AI is changing software engineering, followed by drinks and networking.",
     "blurb_de": "Microservices-Meetup in München mit zwei Vorträgen darüber, wie KI die Softwareentwicklung verändert, danach Getränke und Austausch.",
     "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "12-save-the-date-leipzig-2026",
+    "title": "#12 - Save the Date",
+    "date": "2026-12-17",
+    "time": "17:30–20:30",
+    "city": "Leipzig",
+    "venue": "Smart City Lab, Leipzig",
+    "format": "Meetup",
+    "topics": [
+      "AI learning",
+      "Use cases"
+    ],
+    "organiser": "AI School Leipzig - KI gemeinsam lernen",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-school-leipzig/events/315900940/",
+    "source": "Meetup",
+    "blurb": "A pre-Christmas evening at Smart City Lab in Leipzig that looks back on a year of AI School Leipzig and works on participants' use cases.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A pre-Christmas evening at Smart City Lab in Leipzig that looks back on a year of AI School Leipzig and works on participants' use cases.",
+    "blurb_de": "Ein Abend vor Weihnachten im Smart City Lab in Leipzig, an dem AI School Leipzig auf ein Jahr zurückblickt und an den Anwendungsfällen der Teilnehmenden arbeitet."
+  },
+  {
+    "id": "40-ccdd-tdd-mit-ki-dortmund-2026",
+    "title": "40. CCDD: TDD mit KI",
+    "date": "2026-12-17",
+    "time": "18:00–20:00",
+    "city": "Dortmund",
+    "venue": "Conciso GmbH, Pariser Bogen 7, 44269",
+    "format": "Workshop",
+    "topics": [
+      "TDD",
+      "AI-assisted coding"
+    ],
+    "organiser": "CCDD - Conciso Coding Dojo Dortmund",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ccdd-conciso-coding-dojo-dortmund/events/317466671/",
+    "source": "Meetup",
+    "blurb": "A Dortmund coding dojo session that shifts from practising test-driven development alone to using tests to guide AI coding tools.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Dortmund coding dojo session that shifts from practising test-driven development alone to using tests to guide AI coding tools.",
+    "blurb_de": "Ein Coding-Dojo-Treffen in Dortmund, das vom reinen Üben der testgetriebenen Entwicklung zum Einsatz von Tests zur Steuerung von KI-Coding-Werkzeugen übergeht."
+  },
+  {
+    "id": "ai-automation-for-beginners-christmas-special-berlin-2026",
+    "title": "AI Automation for Beginners: Christmas Special!",
+    "date": "2026-12-17",
+    "time": "18:00–21:00",
+    "city": "Berlin",
+    "format": "Workshop",
+    "topics": [
+      "AI automation",
+      "Beginners"
+    ],
+    "organiser": "Co-Learning Club",
+    "cost": "Not listed",
+    "url": "https://luma.com/l8n2fcng",
+    "source": "Luma",
+    "blurb": "Beginner-friendly AI automation session in Berlin, run by Co-Learning Club as a Christmas special.",
+    "blurb_en": "Beginner-friendly AI automation session in Berlin, run by Co-Learning Club as a Christmas special.",
+    "blurb_de": "Einsteigerfreundliche Veranstaltung zu KI-Automatisierung in Berlin, vom Co-Learning Club als Weihnachtsspecial.",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "build-x-agents-advanced-workflow-exchange-claude-codex-gemin-berlin-2026",
+    "title": "Build x Agents [ADVANCED]: Workflow Exchange — Claude, Codex, Gemini, +",
+    "date": "2026-12-17",
+    "time": "18:30–21:00",
+    "city": "Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Agent workflows"
+    ],
+    "organiser": "Personal",
+    "cost": "Not listed",
+    "url": "https://luma.com/keackvig",
+    "source": "Luma",
+    "blurb": "Advanced-level Berlin session on agent workflows with Claude, Codex, Gemini and others, hosted by Build X AI.",
+    "blurb_en": "Advanced-level Berlin session on agent workflows with Claude, Codex, Gemini and others, hosted by Build X AI.",
+    "blurb_de": "Fortgeschrittenen-Treffen in Berlin zum Austausch über Agent-Workflows mit Claude, Codex, Gemini und weiteren, veranstaltet von Build X AI.",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "bwcon-ki-pioniere-von-der-ki-nutzung-zur-echten-entlastung-i-berlin-2026",
+    "title": "bwcon KI-Pioniere: Von der KI-Nutzung zur echten Entlastung in Ihren Fachabteilungen",
+    "date": "2026-12-17",
+    "time": "09:30–15:00",
+    "city": "Berlin",
+    "venue": "Innovationscampus Sigmaringen, Marie-Curie-Str. 20–22 , Sigmaringen , 72488 , Deutschland",
+    "format": "Workshop",
+    "topics": [
+      "AI adoption",
+      "SME",
+      "Applied AI"
+    ],
+    "organiser": "bwcon",
+    "cost": "Not listed",
+    "url": "https://events.bwcon.de/events/bwcon-ki-pioniere-von-der-ki-nutzung-zur-echten-entlastung-in-ihren-fachabteilungen/",
+    "source": "bwcon",
+    "blurb": "A practical programme for small and medium-sized companies that want to use AI as a fixed part of their departments' daily work, hosted at Innovationscampus Sigmaringen.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A practical programme for small and medium-sized companies that want to use AI as a fixed part of their departments' daily work, hosted at Innovationscampus Sigmaringen.",
+    "blurb_de": "Ein praxisnahes Programm für kleine und mittlere Unternehmen, die KI fest in die tägliche Arbeit ihrer Fachabteilungen einbinden wollen; Gastgeber ist der Innovationscampus Sigmaringen."
+  },
+  {
+    "id": "funf-wege-dein-team-zu-ruinieren-fuhrung-in-zeiten-von-agent-dortmund-2026",
+    "title": "Fünf Wege, dein Team zu ruinieren: Führung in Zeiten von Agentic Coding",
+    "date": "2026-12-17",
+    "time": "19:00–21:00",
+    "city": "Dortmund",
+    "venue": "codecentric AG, Silberstraße 21, 44137 Dortmund, Germany",
+    "format": "Meetup",
+    "topics": [
+      "Agentic coding",
+      "Leadership"
+    ],
+    "organiser": "Rethinking AI @ Work",
+    "cost": "Free",
+    "url": "https://www.meetup.com/rethinking-ai-at-work/events/317452363/",
+    "source": "Meetup",
+    "blurb": "A Dortmund meetup on leadership when AI agents write code and take on software tasks, built around the talk Five Ways to Ruin Your Team.",
+    "blurb_en": "A Dortmund meetup on leadership when AI agents write code and take on software tasks, built around the talk Five Ways to Ruin Your Team.",
+    "blurb_de": "Ein Dortmunder Meetup zur Führung, wenn KI-Agenten Code schreiben und Aufgaben in der Softwareentwicklung übernehmen, mit dem Vortrag „Fünf Wege, dein Team zu ruinieren“.",
+    "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "ki-club-hannover-e-v-unsere-erste-club-weihnachtsfeier-hanover-2026",
+    "title": "KI.club Hannover e.V. - Unsere erste Club-Weihnachtsfeier!",
+    "date": "2026-12-17",
+    "time": "19:00–22:00",
+    "city": "Hanover",
+    "venue": "Hannover",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Networking"
+    ],
+    "organiser": "Hafven Hannover",
+    "cost": "Not listed",
+    "url": "https://www.hafven.de/event/unsere-erste-club-weihnachten-cp5p_kllaz/",
+    "source": "hackevents.net",
+    "blurb": "First Christmas party of KI.club Hannover e.V., organised by Hafven Hannover.",
+    "blurb_en": "First Christmas party of KI.club Hannover e.V., organised by Hafven Hannover.",
+    "blurb_de": "Erste Weihnachtsfeier des KI.club Hannover e.V., veranstaltet von Hafven Hannover.",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "id": "ki-party-100-events-betreute-intelligenz-nuremberg-2026",
+    "title": "KI-Party: 100 Events Betreute Intelligenz",
+    "date": "2026-12-17",
+    "time": "17:00–21:00",
+    "city": "Nuremberg",
+    "venue": "Möbelkollektiv GmbH, Nuremberg",
+    "format": "Networking",
+    "topics": [
+      "AI community",
+      "Networking"
+    ],
+    "organiser": "KI-Community Betreute Intelligenz",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/betreute-intelligenz/events/317087714/",
+    "source": "Meetup",
+    "blurb": "A party to celebrate the hundredth event of the Betreute Intelligenz AI community, with drinks, snacks and a start at 17:00 and an open end.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A party to celebrate the hundredth event of the Betreute Intelligenz AI community, with drinks, snacks and a start at 17:00 and an open end.",
+    "blurb_de": "Eine Party zum hundertsten Event der KI-Community Betreute Intelligenz mit Getränken und Snacks; Beginn um 17:00 Uhr, das Ende ist offen."
+  },
+  {
+    "id": "munich-ai-lecture-forecasting-actions-videos-and-weather-ext-munich-2026",
+    "title": "Munich AI Lecture: Forecasting – Actions, Videos, and Weather Extremes",
+    "date": "2026-12-17",
+    "city": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "Computer vision",
+      "Generative AI",
+      "Machine learning"
+    ],
+    "organiser": "Munich Center for Machine Learning",
+    "cost": "Not listed",
+    "url": "https://mcml.ai/events/2026-12-17-munich-ai-lecture-gall/",
+    "source": "mcml.ai",
+    "blurb": "A public Munich AI Lecture by Juergen Gall on forecasting human actions, generating videos and predicting weather extremes.",
+    "blurb_en": "A public Munich AI Lecture by Juergen Gall on forecasting human actions, generating videos and predicting weather extremes.",
+    "blurb_de": "Öffentlicher Vortrag der Munich AI Lecture von Juergen Gall über die Vorhersage menschlicher Handlungen, die Erzeugung von Videos und die Vorhersage von Wetterextremen.",
+    "firstSeen": "2026-12-14"
+  },
+  {
+    "id": "munich-datageeks-december-edition-munich-2026",
+    "title": "Munich Datageeks December Edition",
+    "date": "2026-12-17",
+    "time": "19:00–21:00",
+    "city": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "Mixture of Experts"
+    ],
+    "organiser": "Munich Datageeks",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/munich-datageeks/events/317732703/",
+    "source": "Meetup",
+    "blurb": "Munich Datageeks December meetup on 17 December 2026 at TNG Technology Consulting, with a talk on extending Mixture-of-Experts models with new domain expertise.",
+    "blurb_en": "Munich Datageeks December meetup on 17 December 2026 at TNG Technology Consulting, with a talk on extending Mixture-of-Experts models with new domain expertise.",
+    "blurb_de": "Dezember-Treffen der Munich Datageeks am 17. Dezember 2026 mit einem Vortrag zur Erweiterung von Mixture-of-Experts-Modellen um neues Fachwissen.",
+    "firstSeen": "2026-12-07"
+  },
+  {
+    "id": "research-check-in-keeping-your-ai-safety-research-relevant-i-berlin-2026",
+    "title": "Research Check-in: Keeping Your AI Safety Research Relevant in a Fast-Moving Field",
+    "date": "2026-12-17",
+    "time": "11:30–13:00",
+    "city": "Berlin",
+    "venue": "CIC Berlin, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI safety",
+      "AI research"
+    ],
+    "organiser": "Trevor Lohrbeer",
+    "cost": "Not listed",
+    "url": "https://luma.com/7d128x11",
+    "source": "hackevents.net",
+    "blurb": "A recurring informal check-in in Berlin where participants discuss recent AI safety research and developments.",
+    "blurb_en": "A recurring informal check-in in Berlin where participants discuss recent AI safety research and developments.",
+    "blurb_de": "Ein regelmäßiges, informelles Treffen in Berlin, bei dem aktuelle Forschung und Entwicklungen zur KI-Sicherheit besprochen werden.",
+    "firstSeen": "2026-12-09"
+  },
+  {
+    "id": "upgrade-auf-ai-unter-kubernetes-das-jahresabschluss-experime-frankfurt-2026",
+    "title": "Upgrade auf AI unter Kubernetes – das Jahresabschluss-Experiment",
+    "date": "2026-12-17",
+    "time": "18:00–21:00",
+    "city": "Frankfurt",
+    "venue": "codecentric AG, Frankfurt",
+    "format": "Workshop",
+    "topics": [
+      "LLM inference",
+      "Kubernetes",
+      "KServe"
+    ],
+    "organiser": "Kubernetes Frankfurt",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/frankfurt-am-main-kubernetes-meetup/events/317780974/",
+    "source": "Meetup",
+    "blurb": "Hands-on session at codecentric in Frankfurt on running LLM inference on Kubernetes and working towards KServe.",
+    "blurb_en": "Hands-on session at codecentric in Frankfurt on running LLM inference on Kubernetes and working towards KServe.",
+    "blurb_de": "Praxisnahe Session bei codecentric in Frankfurt: LLM-Inferenz auf Kubernetes ausprobieren und sich an KServe herantasten.",
+    "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "wie-ich-agentische-softwareentwicklung-lieben-lernte-hamburg-2026",
+    "title": "Wie ich agentische Softwareentwicklung lieben lernte",
+    "date": "2026-12-17",
+    "time": "18:00–19:30",
+    "city": "Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "Software development"
+    ],
+    "organiser": "Java User Group Hamburg",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/jug-hamburg/events/317629029/",
+    "source": "Meetup",
+    "blurb": "A talk on agentic software development, in which an AI agent works on a Quarkus microservice application and the question is how far such tasks can be handed over.",
+    "blurb_en": "A talk on agentic software development, in which an AI agent works on a Quarkus microservice application and the question is how far such tasks can be handed over.",
+    "blurb_de": "Vortrag über agentische Softwareentwicklung: Ein KI-Agent arbeitet an einer Anwendung aus Quarkus-Microservices, und es geht darum, wie weit sich solche Aufgaben übergeben lassen.",
+    "firstSeen": "2026-11-30"
   }
 ]

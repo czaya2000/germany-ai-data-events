@@ -2029,6 +2029,48 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-19"
+		},
+		"meetup-group-ovjmddnq": {
+			"firstSeen": "2026-12-21",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-21"
+		},
+		"leipziger-bitcoin-stammtisch": {
+			"firstSeen": "2026-12-21",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-21"
+		},
+		"meetup-group-pfvxoaqr": {
+			"firstSeen": "2026-12-21",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-21"
+		},
+		"strategy-circle": {
+			"firstSeen": "2026-12-21",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-21"
+		},
+		"gdg-stuttgart": {
+			"firstSeen": "2026-12-21",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-21"
+		},
+		"berlin-software-infrastructure-meetup": {
+			"firstSeen": "2026-12-21",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-21"
 		}
 	}
 }
