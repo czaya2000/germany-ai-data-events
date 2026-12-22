@@ -46,6 +46,15 @@
 			]
 		},
 		{
+			"kept": "KI-Summit Germany 2027",
+			"merged": "KI Summit Stuttgart — Wandel durch Agentic Development",
+			"date": "2027-01-29",
+			"sources": [
+				"agentconfs",
+				"aieventlist-europe"
+			]
+		},
+		{
 			"kept": "DATA festival 2027",
 			"merged": "Data Festival 2027",
 			"date": "2027-03-17",
@@ -61,15 +70,6 @@
 			"sources": [
 				"deutschlandki",
 				"hackevents-data"
-			]
-		},
-		{
-			"kept": "KI-Summit Germany 2027",
-			"merged": "KI Summit Stuttgart — Wandel durch Agentic Development",
-			"date": "2027-01-29",
-			"sources": [
-				"agentconfs",
-				"aieventlist-europe"
 			]
 		},
 		{
@@ -100,21 +100,21 @@
 			]
 		},
 		{
-			"kept": "LEARNTEC 2027",
-			"merged": "LearnTec 2027",
-			"date": "2027-02-02",
-			"sources": [
-				"deutschlandki",
-				"hackevents-ai"
-			]
-		},
-		{
 			"kept": "Claude Meetup Januar",
 			"merged": "Claude-Meetup Frankfurt — Januar 2027",
 			"date": "2027-01-05",
 			"sources": [
 				"meetup:claude-meetup-frankfurt",
 				"aieventlist-frankfurt"
+			]
+		},
+		{
+			"kept": "LEARNTEC 2027",
+			"merged": "LearnTec 2027",
+			"date": "2027-02-02",
+			"sources": [
+				"deutschlandki",
+				"hackevents-ai"
 			]
 		},
 		{
@@ -208,21 +208,21 @@
 			]
 		},
 		{
-			"kept": "AI Friday Köln — KI-Community & Networking (März 2027)",
-			"merged": "AI Friday Köln: KI-Community & Networking",
-			"date": "2027-03-05",
-			"sources": [
-				"aieventlist-cologne",
-				"hackevents-ai"
-			]
-		},
-		{
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027",
 			"date": "2027-03-17",
 			"sources": [
 				"deutschlandki",
 				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "AI Friday Köln — KI-Community & Networking (März 2027)",
+			"merged": "AI Friday Köln: KI-Community & Networking",
+			"date": "2027-03-05",
+			"sources": [
+				"aieventlist-cologne",
+				"hackevents-ai"
 			]
 		},
 		{

@@ -5567,6 +5567,29 @@
     "firstSeen": "2026-12-07"
   },
   {
+    "id": "aidive-ai-transformation-strategist-munich-16-december-munich-2026",
+    "title": "AIDIVE AI Transformation Strategist | Munich · 16 December",
+    "date": "2026-12-16",
+    "endDate": "2026-12-18",
+    "time": "09:30",
+    "city": "Munich",
+    "venue": "Munich, Munich, Germany",
+    "format": "Workshop",
+    "topics": [
+      "AI transformation",
+      "AI strategy",
+      "AI maturity"
+    ],
+    "organiser": "AI & Chill",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ai-chill/events/317642930/",
+    "source": "Meetup",
+    "blurb": "A three-day in-person certification programme in Munich from 16 to 18 December 2026 on assessing enterprise AI maturity and building a transformation roadmap, with one online session.",
+    "blurb_en": "A three-day in-person certification programme in Munich from 16 to 18 December 2026 on assessing enterprise AI maturity and building a transformation roadmap, with one online session.",
+    "blurb_de": "Dreitägiges Präsenz-Zertifikatsprogramm in München vom 16. bis 18. Dezember 2026 zur Bewertung der KI-Reife von Unternehmen und zum Aufbau einer Transformations-Roadmap, mit einer Online-Sitzung.",
+    "firstSeen": "2026-12-07"
+  },
+  {
     "id": "build-night-2-claude-and-hardware-berlin-2026",
     "title": "Build Night #2: Claude and Hardware",
     "date": "2026-12-16",
@@ -6000,5 +6023,47 @@
     "blurb_en": "A talk on agentic software development, in which an AI agent works on a Quarkus microservice application and the question is how far such tasks can be handed over.",
     "blurb_de": "Vortrag über agentische Softwareentwicklung: Ein KI-Agent arbeitet an einer Anwendung aus Quarkus-Microservices, und es geht darum, wie weit sich solche Aufgaben übergeben lassen.",
     "firstSeen": "2026-11-30"
+  },
+  {
+    "id": "from-shadow-ai-to-governed-innovation-munich-2026",
+    "title": "From Shadow AI to Governed Innovation",
+    "date": "2026-12-18",
+    "time": "18:00–21:00",
+    "city": "Munich",
+    "venue": "Clinovate NET, Pettenkoferstr. 30",
+    "format": "Meetup",
+    "topics": [
+      "AI governance",
+      "EU AI Act"
+    ],
+    "organiser": "Health AI Munich",
+    "cost": "Free",
+    "url": "https://www.meetup.com/health-ai-munich/events/317525356/",
+    "source": "Meetup",
+    "blurb": "Health AI Munich event with Jessica Cordes on using AI in healthcare and clinical research while managing risks, data protection and EU AI Act obligations, on 18 December.",
+    "blurb_en": "Health AI Munich event with Jessica Cordes on using AI in healthcare and clinical research while managing risks, data protection and EU AI Act obligations, on 18 December.",
+    "blurb_de": "Veranstaltung von Health AI Munich mit Jessica Cordes zu KI im Gesundheitswesen und in der klinischen Forschung, mit Blick auf Risiken, Datenschutz und den EU AI Act, am 18. Dezember.",
+    "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "hands-on-with-amazon-ergo-on-aws-bedrock-paderborn-2026",
+    "title": "Hands on with Amazon Ergo on AWS Bedrock",
+    "date": "2026-12-18",
+    "time": "18:00–20:00",
+    "city": "Paderborn",
+    "venue": "Vogeliusweg 23a, Vogeliusweg 23a, 33100 Paderborn, Germany",
+    "format": "Workshop",
+    "topics": [
+      "Amazon Bedrock",
+      "Generative AI"
+    ],
+    "organiser": "AWS SBG Paderborn",
+    "cost": "Free",
+    "url": "https://www.meetup.com/aws-sbg-at-paderborn-university-warburger-strasse-campus/events/317752145/",
+    "source": "Meetup",
+    "blurb": "Beginner-friendly hands-on workshop by AWS Student Builder Group Paderborn on the Amazon Ergo model via AWS Bedrock.",
+    "blurb_en": "Beginner-friendly hands-on workshop by AWS Student Builder Group Paderborn on the Amazon Ergo model via AWS Bedrock.",
+    "blurb_de": "Praxisworkshop für Einsteiger der AWS Student Builder Group Paderborn zum Modell Amazon Ergo über AWS Bedrock.",
+    "firstSeen": "2026-12-11"
   }
 ]

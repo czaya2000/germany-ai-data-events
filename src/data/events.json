@@ -1,70 +1,5 @@
 [
   {
-    "id": "aidive-ai-transformation-strategist-munich-16-december-munich-2026",
-    "title": "AIDIVE AI Transformation Strategist | Munich · 16 December",
-    "date": "2026-12-16",
-    "endDate": "2026-12-18",
-    "time": "09:30",
-    "city": "Munich",
-    "venue": "Munich, Munich, Germany",
-    "format": "Workshop",
-    "topics": [
-      "AI transformation",
-      "AI strategy",
-      "AI maturity"
-    ],
-    "organiser": "AI & Chill",
-    "cost": "Free",
-    "url": "https://www.meetup.com/ai-chill/events/317642930/",
-    "source": "Meetup",
-    "blurb": "A three-day in-person certification programme in Munich from 16 to 18 December 2026 on assessing enterprise AI maturity and building a transformation roadmap, with one online session.",
-    "blurb_en": "A three-day in-person certification programme in Munich from 16 to 18 December 2026 on assessing enterprise AI maturity and building a transformation roadmap, with one online session.",
-    "blurb_de": "Dreitägiges Präsenz-Zertifikatsprogramm in München vom 16. bis 18. Dezember 2026 zur Bewertung der KI-Reife von Unternehmen und zum Aufbau einer Transformations-Roadmap, mit einer Online-Sitzung.",
-    "firstSeen": "2026-12-07"
-  },
-  {
-    "id": "from-shadow-ai-to-governed-innovation-munich-2026",
-    "title": "From Shadow AI to Governed Innovation",
-    "date": "2026-12-18",
-    "time": "18:00–21:00",
-    "city": "Munich",
-    "venue": "Clinovate NET, Pettenkoferstr. 30",
-    "format": "Meetup",
-    "topics": [
-      "AI governance",
-      "EU AI Act"
-    ],
-    "organiser": "Health AI Munich",
-    "cost": "Free",
-    "url": "https://www.meetup.com/health-ai-munich/events/317525356/",
-    "source": "Meetup",
-    "blurb": "Health AI Munich event with Jessica Cordes on using AI in healthcare and clinical research while managing risks, data protection and EU AI Act obligations, on 18 December.",
-    "blurb_en": "Health AI Munich event with Jessica Cordes on using AI in healthcare and clinical research while managing risks, data protection and EU AI Act obligations, on 18 December.",
-    "blurb_de": "Veranstaltung von Health AI Munich mit Jessica Cordes zu KI im Gesundheitswesen und in der klinischen Forschung, mit Blick auf Risiken, Datenschutz und den EU AI Act, am 18. Dezember.",
-    "firstSeen": "2026-11-23"
-  },
-  {
-    "id": "hands-on-with-amazon-ergo-on-aws-bedrock-paderborn-2026",
-    "title": "Hands on with Amazon Ergo on AWS Bedrock",
-    "date": "2026-12-18",
-    "time": "18:00–20:00",
-    "city": "Paderborn",
-    "venue": "Vogeliusweg 23a, Vogeliusweg 23a, 33100 Paderborn, Germany",
-    "format": "Workshop",
-    "topics": [
-      "Amazon Bedrock",
-      "Generative AI"
-    ],
-    "organiser": "AWS SBG Paderborn",
-    "cost": "Free",
-    "url": "https://www.meetup.com/aws-sbg-at-paderborn-university-warburger-strasse-campus/events/317752145/",
-    "source": "Meetup",
-    "blurb": "Beginner-friendly hands-on workshop by AWS Student Builder Group Paderborn on the Amazon Ergo model via AWS Bedrock.",
-    "blurb_en": "Beginner-friendly hands-on workshop by AWS Student Builder Group Paderborn on the Amazon Ergo model via AWS Bedrock.",
-    "blurb_de": "Praxisworkshop für Einsteiger der AWS Student Builder Group Paderborn zum Modell Amazon Ergo über AWS Bedrock.",
-    "firstSeen": "2026-12-11"
-  },
-  {
     "id": "agentic-coding-studio-hamburg-2026-2026-12-19",
     "title": "agentic coding studio",
     "date": "2026-12-19",
@@ -146,6 +81,25 @@
     "blurb_en": "Event by KI Klub Werder e.V. reviewing 2026's AI developments in technology, business and society, with an outlook on 2027, on 21 December.",
     "blurb_de": "Veranstaltung des KI Klub Werder e.V. zu den KI-Entwicklungen 2026 in Technik, Wirtschaft und Gesellschaft mit Ausblick auf 2027, am 21. Dezember.",
     "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "free-3-hour-agentic-ai-workshop-online-de-2026",
+    "title": "FREE 3-Hour Agentic AI Workshop",
+    "date": "2026-12-22",
+    "time": "11:00–14:00",
+    "city": "Online (DE)",
+    "format": "Workshop",
+    "topics": [
+      "Agentic AI"
+    ],
+    "organiser": "KSUG.AI India",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ksug-in/events/317918289/",
+    "source": "Meetup",
+    "blurb": "Free three-hour online workshop on agentic AI, listed by KSUG.AI India.",
+    "blurb_en": "Free three-hour online workshop on agentic AI, listed by KSUG.AI India.",
+    "blurb_de": "Kostenloser dreistündiger Online-Workshop zu agentischer KI, angeboten von KSUG.AI India.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "agentic-coding-studio-hamburg-2027",
@@ -1209,6 +1163,26 @@
     "blurb_de": "Zweitägiger Hackathon in Hamburg, bei dem interdisziplinäre Teams KI-Agenten für Logistik und Handel entwickeln; veranstaltet von cargonerds im Digital Hub Logistics & Commerce."
   },
   {
+    "id": "ai-colloquium-with-davide-chicco-dortmund-2027",
+    "title": "AI Colloquium with Davide Chicco",
+    "date": "2027-01-20",
+    "city": "Dortmund",
+    "venue": "Conference Room 303 (3rd floor)",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "Model evaluation"
+    ],
+    "organiser": "Lamarr Institute",
+    "cost": "Not listed",
+    "url": "https://lamarr-institute.org/events/ai-colloquium-with-davide-chicco-on-how-to-assess-my-results-evaluation-metrics-for-supervised-and-unsupervised-machine-learning-outcomes/",
+    "source": "lamarr",
+    "blurb": "AI colloquium talk by Davide Chicco in Dortmund on evaluation metrics for supervised and unsupervised machine learning.",
+    "blurb_en": "AI colloquium talk by Davide Chicco in Dortmund on evaluation metrics for supervised and unsupervised machine learning.",
+    "blurb_de": "KI-Kolloquium in Dortmund mit Davide Chicco zu Bewertungsmetriken für überwachtes und unüberwachtes maschinelles Lernen.",
+    "firstSeen": "2026-12-22"
+  },
+  {
     "id": "ai-for-non-techies-let-s-go-vibe-coding-deine-eigene-app-mit-berlin-2027",
     "title": "AI for Non-Techies · Let's go Vibe Coding! Deine eigene App mit Claude & ChatGPT",
     "date": "2027-01-20",
@@ -1314,6 +1288,26 @@
     "firstSeen": "2026-12-20"
   },
   {
+    "id": "nlp-colloquium-with-astha-anand-bonn-2027",
+    "title": "NLP Colloquium with Astha Anand",
+    "date": "2027-01-20",
+    "city": "Bonn",
+    "venue": "University of Bonn & Online",
+    "format": "Webinar",
+    "topics": [
+      "NLP",
+      "AI in medicine"
+    ],
+    "organiser": "Lamarr Institute",
+    "cost": "Not listed",
+    "url": "https://lamarr-institute.org/events/nlp-colloquium-with-astha-anand-on-bridging-biological-mechanisms-and-clinical-evidence-enforcing-realism-in-ai-driven-multimorbidity-research/",
+    "source": "lamarr",
+    "blurb": "NLP colloquium talk at the University of Bonn, also online, on AI-driven multimorbidity research.",
+    "blurb_en": "NLP colloquium talk at the University of Bonn, also online, on AI-driven multimorbidity research.",
+    "blurb_de": "NLP-Kolloquium an der Universität Bonn, auch online, mit einem Vortrag zu KI-gestützter Multimorbiditätsforschung.",
+    "firstSeen": "2026-12-22"
+  },
+  {
     "id": "no-silver-bullet-to-ai-stuttgart-2027",
     "title": "No Silver Bullet to AI",
     "date": "2027-01-20",
@@ -1354,6 +1348,27 @@
     "blurb_en": "Show & Tell event by House of AI Hamburg in Hamburg.",
     "blurb_de": "Show & Tell von House of AI Hamburg in Hamburg.",
     "firstSeen": "2026-12-16"
+  },
+  {
+    "id": "was-agentische-arbeit-in-der-produktentwicklung-fur-teams-un-cologne-2027",
+    "title": "Was agentische Arbeit in der Produktentwicklung für Teams und Organisationen...",
+    "date": "2027-01-20",
+    "time": "17:45–20:30",
+    "city": "Cologne",
+    "venue": "andrena objects, Cologne",
+    "format": "Meetup",
+    "topics": [
+      "Agentic AI",
+      "AI transformation"
+    ],
+    "organiser": "ObjektForum Köln",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/objektforum-koeln/events/317905554/",
+    "source": "Meetup",
+    "blurb": "ObjektForum Köln event at andrena objects in Cologne on what agentic work means for product development in teams and organisations.",
+    "blurb_en": "ObjektForum Köln event at andrena objects in Cologne on what agentic work means for product development in teams and organisations.",
+    "blurb_de": "Veranstaltung des ObjektForum Köln bei andrena objects in Köln zu agentischer Arbeit in der Produktentwicklung für Teams und Organisationen.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "9-ki-stammtisch-bonn-bonn-2027",
@@ -1438,6 +1453,26 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "A relaxed lunch in Hamburg for data and AI people to share their work, with no agenda and no sales pitches.",
     "blurb_de": "Ein entspanntes Mittagessen in Hamburg für Menschen aus Daten und KI, um ihre Arbeit zu teilen; ohne Agenda und ohne Verkaufsgespräche."
+  },
+  {
+    "id": "hacker-room-demo-day-berlin-2027",
+    "title": "Hacker Room Demo Day",
+    "date": "2027-01-21",
+    "time": "18:00–21:00",
+    "city": "Berlin",
+    "venue": "Max-Urich-Straße 3, Berlin",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI"
+    ],
+    "organiser": "Merantix AI Campus",
+    "cost": "Not listed",
+    "url": "https://luma.com/hacker-room-demo-day-4",
+    "source": "Luma",
+    "blurb": "Demo day hosted by the Merantix AI Campus in Berlin.",
+    "blurb_en": "Demo day hosted by the Merantix AI Campus in Berlin.",
+    "blurb_de": "Demo-Day, veranstaltet vom Merantix AI Campus in Berlin.",
+    "firstSeen": "2026-12-22"
   },
   {
     "id": "jan-21-ai-ml-and-computer-vision-meetup-online-de-2027",
@@ -3678,6 +3713,27 @@
     "firstSeen": "2026-11-22"
   },
   {
+    "id": "ki-und-gesellschaft-01-ki-und-wahlen-house-of-ai-jung-von-ma-hamburg-2027",
+    "title": "KI und Gesellschaft #01: KI und Wahlen (House of AI × Jung von Matt)",
+    "date": "2027-03-24",
+    "time": "18:00–22:00",
+    "city": "Hamburg",
+    "venue": "House of AI Hamburg, Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "AI and society",
+      "AI and elections"
+    ],
+    "organiser": "House of AI Hamburg",
+    "cost": "Not listed",
+    "url": "https://luma.com/23qhkpvi",
+    "source": "hackevents.net",
+    "blurb": "First edition of a new series on AI and society by House of AI Hamburg and Jung von Matt, on how AI changes election campaigns, opinion-forming and democracy. Programme to follow.",
+    "blurb_en": "First edition of a new series on AI and society by House of AI Hamburg and Jung von Matt, on how AI changes election campaigns, opinion-forming and democracy. Programme to follow.",
+    "blurb_de": "Auftakt einer neuen Reihe zu KI und Gesellschaft von House of AI Hamburg und Jung von Matt: Wie verändert KI Wahlkämpfe, Meinungsbildung und Demokratie? Programm folgt.",
+    "firstSeen": "2026-12-22"
+  },
+  {
     "id": "show-tell-hamburg-2027-2027-03-24",
     "title": "Show & Tell",
     "date": "2027-03-24",
@@ -4208,5 +4264,47 @@
     "blurb_en": "Conference on applied AI, data science and production AI systems with open source, with masterclasses and hackathons, in Heidelberg.",
     "blurb_de": "Konferenz zu angewandter KI, Data Science und produktiven KI-Systemen mit Open Source, mit Masterclasses und Hackathons in Heidelberg.",
     "firstSeen": "2026-12-20"
+  },
+  {
+    "id": "eva-berlin-conference-2027-berlin-2027",
+    "title": "EVA Berlin Conference 2027",
+    "date": "2027-04-21",
+    "endDate": "2027-04-23",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Conference",
+    "topics": [
+      "Generative AI",
+      "AI ethics"
+    ],
+    "organiser": "eva-berlin-conference.de",
+    "cost": "Not listed",
+    "url": "https://eva-berlin-conference.de/",
+    "source": "DeutschlandKI (CC BY 4.0)",
+    "blurb": "Research, culture and technology conference in Berlin on generative AI, computational creativity, intelligent agents and AI ethics.",
+    "blurb_en": "Research, culture and technology conference in Berlin on generative AI, computational creativity, intelligent agents and AI ethics.",
+    "blurb_de": "Konferenz für Forschung, Kultur und Technologie in Berlin zu generativer KI, computergestützter Kreativität, intelligenten Agenten und KI-Ethik.",
+    "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "gitex-ai-europe-2027-berlin-2027",
+    "title": "GITEX AI Europe 2027",
+    "date": "2027-04-21",
+    "endDate": "2027-04-22",
+    "city": "Berlin",
+    "venue": "Berlin",
+    "format": "Conference",
+    "topics": [
+      "Sovereign AI",
+      "AI infrastructure"
+    ],
+    "organiser": "gitexeurope.com",
+    "cost": "Not listed",
+    "url": "https://www.gitexeurope.com/",
+    "source": "DeutschlandKI (CC BY 4.0)",
+    "blurb": "AI conference and technology trade fair in Berlin covering sovereign AI, compute and AI stack, cybersecurity, deep tech and industrial innovation.",
+    "blurb_en": "AI conference and technology trade fair in Berlin covering sovereign AI, compute and AI stack, cybersecurity, deep tech and industrial innovation.",
+    "blurb_de": "KI-Konferenz und Technologiemesse in Berlin zu souveräner KI, Compute- und AI-Stack, Cybersicherheit, Deep Tech und industrieller Innovation.",
+    "firstSeen": "2026-12-22"
   }
 ]
