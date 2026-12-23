@@ -37,6 +37,15 @@
 			]
 		},
 		{
+			"kept": "// Workshop „Wissensmanagement mit generativer KI“",
+			"merged": "Workshop „Wissensmanagement mit generativer KI“",
+			"date": "2027-01-27",
+			"sources": [
+				"gfw-warendorf",
+				"hackevents-ai"
+			]
+		},
+		{
 			"kept": "NAICE 27",
 			"merged": "NAICE 27 — Next Level AI Conference Europe",
 			"date": "2027-02-23",
@@ -88,6 +97,15 @@
 			"sources": [
 				"meetup:bliss-speaker-series",
 				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "Die virtuelle Marketingabteilung - KI Agenten im Marketing",
+			"merged": "Die virtuelle Marketingabteilung – KI-Agenten im Marketing",
+			"date": "2027-01-14",
+			"sources": [
+				"meetup:rosenheimer-new-work-meetup",
+				"hackevents-ai"
 			]
 		},
 		{

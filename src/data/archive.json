@@ -6065,5 +6065,67 @@
     "blurb_en": "Beginner-friendly hands-on workshop by AWS Student Builder Group Paderborn on the Amazon Ergo model via AWS Bedrock.",
     "blurb_de": "Praxisworkshop für Einsteiger der AWS Student Builder Group Paderborn zum Modell Amazon Ergo über AWS Bedrock.",
     "firstSeen": "2026-12-11"
+  },
+  {
+    "id": "agentic-coding-studio-hamburg-2026-2026-12-19",
+    "title": "agentic coding studio",
+    "date": "2026-12-19",
+    "time": "09:30–13:00",
+    "city": "Hamburg",
+    "format": "Meetup",
+    "topics": [
+      "Agentic coding",
+      "AI tools"
+    ],
+    "organiser": "AI BEAVERS | HAMBURG",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-beavers/events/316398207/",
+    "source": "Meetup",
+    "blurb": "A Hamburg meetup for advanced AI practitioners covering new AI tools, models and workflows, with feedback on real engineering projects.",
+    "firstSeen": "2026-11-20",
+    "blurb_en": "A Hamburg meetup for advanced AI practitioners covering new AI tools, models and workflows, with feedback on real engineering projects.",
+    "blurb_de": "Ein Hamburger Meetup für fortgeschrittene KI-Praktikerinnen und -Praktiker zu neuen KI-Werkzeugen, Modellen und Workflows, mit Feedback zu echten Engineering-Projekten."
+  },
+  {
+    "id": "agentic-talks-before-christmas-munich-2026",
+    "title": "Agentic talks before Christmas",
+    "date": "2026-12-19",
+    "time": "10:00–12:00",
+    "city": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "Community"
+    ],
+    "organiser": "AI Agents Munich",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-agents-munich/events/317669629/",
+    "source": "Meetup",
+    "blurb": "Relaxed Christmas meetup of AI Agents Munich with a few talks, a look back at the year and networking.",
+    "blurb_en": "Relaxed Christmas meetup of AI Agents Munich with a few talks, a look back at the year and networking.",
+    "blurb_de": "Entspanntes Weihnachtstreffen von AI Agents Munich mit einigen Vorträgen, einem Jahresrückblick und Networking.",
+    "firstSeen": "2026-12-03"
+  },
+  {
+    "id": "ai-agenten-frankfurt-christmas-market-walk-frankfurt-2026",
+    "title": "AI Agenten Frankfurt - Christmas Market Walk",
+    "date": "2026-12-19",
+    "time": "16:00–18:00",
+    "city": "Frankfurt",
+    "venue": "Märchenbrunnen, Frankfurt",
+    "format": "Networking",
+    "topics": [
+      "Applied AI",
+      "Networking",
+      "Community"
+    ],
+    "organiser": "AI Agenten Frankfurt - Practical AI for Everyday Life",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ai-agenten-frankfurt/events/317714712/",
+    "source": "Meetup",
+    "blurb": "A Christmas market walk with the AI Agenten Frankfurt group on 19 December 2026 from 16:00 to 18:00, from the Märchenbrunnen along the Main to the Römerberg.",
+    "blurb_en": "A Christmas market walk with the AI Agenten Frankfurt group on 19 December 2026 from 16:00 to 18:00, from the Märchenbrunnen along the Main to the Römerberg.",
+    "blurb_de": "Ein Weihnachtsmarkt-Spaziergang mit der Gruppe AI Agenten Frankfurt am 19. Dezember 2026 von 16:00 bis 18:00 Uhr, vom Märchenbrunnen am Main entlang bis zum Römerberg.",
+    "firstSeen": "2026-12-06"
   }
 ]

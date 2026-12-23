@@ -1,67 +1,5 @@
 [
   {
-    "id": "agentic-coding-studio-hamburg-2026-2026-12-19",
-    "title": "agentic coding studio",
-    "date": "2026-12-19",
-    "time": "09:30–13:00",
-    "city": "Hamburg",
-    "format": "Meetup",
-    "topics": [
-      "Agentic coding",
-      "AI tools"
-    ],
-    "organiser": "AI BEAVERS | HAMBURG",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ai-beavers/events/316398207/",
-    "source": "Meetup",
-    "blurb": "A Hamburg meetup for advanced AI practitioners covering new AI tools, models and workflows, with feedback on real engineering projects.",
-    "firstSeen": "2026-11-20",
-    "blurb_en": "A Hamburg meetup for advanced AI practitioners covering new AI tools, models and workflows, with feedback on real engineering projects.",
-    "blurb_de": "Ein Hamburger Meetup für fortgeschrittene KI-Praktikerinnen und -Praktiker zu neuen KI-Werkzeugen, Modellen und Workflows, mit Feedback zu echten Engineering-Projekten."
-  },
-  {
-    "id": "agentic-talks-before-christmas-munich-2026",
-    "title": "Agentic talks before Christmas",
-    "date": "2026-12-19",
-    "time": "10:00–12:00",
-    "city": "Munich",
-    "format": "Meetup",
-    "topics": [
-      "AI agents",
-      "Community"
-    ],
-    "organiser": "AI Agents Munich",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ai-agents-munich/events/317669629/",
-    "source": "Meetup",
-    "blurb": "Relaxed Christmas meetup of AI Agents Munich with a few talks, a look back at the year and networking.",
-    "blurb_en": "Relaxed Christmas meetup of AI Agents Munich with a few talks, a look back at the year and networking.",
-    "blurb_de": "Entspanntes Weihnachtstreffen von AI Agents Munich mit einigen Vorträgen, einem Jahresrückblick und Networking.",
-    "firstSeen": "2026-12-03"
-  },
-  {
-    "id": "ai-agenten-frankfurt-christmas-market-walk-frankfurt-2026",
-    "title": "AI Agenten Frankfurt - Christmas Market Walk",
-    "date": "2026-12-19",
-    "time": "16:00–18:00",
-    "city": "Frankfurt",
-    "venue": "Märchenbrunnen, Frankfurt",
-    "format": "Networking",
-    "topics": [
-      "Applied AI",
-      "Networking",
-      "Community"
-    ],
-    "organiser": "AI Agenten Frankfurt - Practical AI for Everyday Life",
-    "cost": "Not listed",
-    "url": "https://www.meetup.com/ai-agenten-frankfurt/events/317714712/",
-    "source": "Meetup",
-    "blurb": "A Christmas market walk with the AI Agenten Frankfurt group on 19 December 2026 from 16:00 to 18:00, from the Märchenbrunnen along the Main to the Römerberg.",
-    "blurb_en": "A Christmas market walk with the AI Agenten Frankfurt group on 19 December 2026 from 16:00 to 18:00, from the Märchenbrunnen along the Main to the Römerberg.",
-    "blurb_de": "Ein Weihnachtsmarkt-Spaziergang mit der Gruppe AI Agenten Frankfurt am 19. Dezember 2026 von 16:00 bis 18:00 Uhr, vom Märchenbrunnen am Main entlang bis zum Römerberg.",
-    "firstSeen": "2026-12-06"
-  },
-  {
     "id": "ki-2026-zwischen-hype-und-realitat-was-erwartet-uns-2027-halle-2026",
     "title": "KI 2026: Zwischen Hype und Realität – was erwartet uns 2027?",
     "date": "2026-12-21",
@@ -704,6 +642,27 @@
     "blurb_en": "First AI Tinkerers Munich meetup of 2027 on 14 January, 18:30–22:00, with OpenAI as sponsor: live demos without slides on frontier models, agents and production use, plus Q&A and networking.",
     "blurb_de": "Erstes AI-Tinkerers-Treffen in München 2027 am 14. Januar, 18:30–22 Uhr, mit OpenAI als Sponsor: Live-Demos ohne Folien zu Frontier-Modellen, Agenten und Produktionseinsatz, mit Q&A und Networking.",
     "firstSeen": "2026-12-21"
+  },
+  {
+    "id": "aus-deinen-gedanken-wird-etwas-eigenes-vibe-coding-mit-deine-leipzig-2027",
+    "title": "Aus deinen Gedanken wird etwas Eigenes - Vibe Coding mit deiner Stimme",
+    "date": "2027-01-14",
+    "time": "15:00–16:30",
+    "city": "Leipzig",
+    "venue": "Capri by Fraser Hotel, Brühl 76, 04109 Leipzig, Germany",
+    "format": "Workshop",
+    "topics": [
+      "Vibe coding",
+      "Generative AI"
+    ],
+    "organiser": "Vibe Coding mit Deiner Stimme und Rückgrat",
+    "cost": "Free",
+    "url": "https://www.meetup.com/vibe-coding-mit-deiner-stimme-und-ruckgrat/events/317895714/",
+    "source": "Meetup",
+    "blurb": "A hands-on evening in Leipzig on turning spoken ideas into websites, with Gemini sorting thoughts and Claude Code building the pages.",
+    "blurb_en": "A hands-on evening in Leipzig on turning spoken ideas into websites, with Gemini sorting thoughts and Claude Code building the pages.",
+    "blurb_de": "Ein praktischer Abend in Leipzig, an dem Ideen per Sprache zu Webseiten werden: Gemini ordnet die Gedanken, Claude Code baut die Seiten.",
+    "firstSeen": "2026-12-23"
   },
   {
     "id": "beer-pizza-and-aiot-concept-reply-talks-by-huditech-and-pent-munich-2027",
@@ -1371,6 +1330,27 @@
     "firstSeen": "2026-12-22"
   },
   {
+    "id": "18-ki-meetup-pb-paderborn-2027",
+    "title": "18. KI-Meetup PB",
+    "date": "2027-01-21",
+    "time": "17:00–18:30",
+    "city": "Paderborn",
+    "venue": "Balhorner Feld 11, Balhorner Feld 11, 33106 Paderborn, Germany",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Community"
+    ],
+    "organiser": "KI-Meetup Paderborn",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ki-meetup-paderborn/events/317450492/",
+    "source": "Meetup",
+    "blurb": "18th KI meetup in Paderborn with short talks on AI and discussion groups formed by how people use AI.",
+    "blurb_en": "18th KI meetup in Paderborn with short talks on AI and discussion groups formed by how people use AI.",
+    "blurb_de": "18. KI-Meetup in Paderborn mit Impulsvorträgen zu KI und Diskussionsgruppen, gebildet nach Art der KI-Nutzung.",
+    "firstSeen": "2026-12-23"
+  },
+  {
     "id": "9-ki-stammtisch-bonn-bonn-2027",
     "title": "9. KI Stammtisch Bonn",
     "date": "2027-01-21",
@@ -1743,6 +1723,27 @@
     "firstSeen": "2026-12-02"
   },
   {
+    "id": "aaif-community-munich-31-hosted-by-aws-munich-2027",
+    "title": "AAIF Community Munich #31 hosted by AWS",
+    "date": "2027-01-27",
+    "time": "18:30–21:30",
+    "city": "Munich",
+    "venue": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "MLOps"
+    ],
+    "organiser": "Marina Bevacqua",
+    "cost": "Not listed",
+    "url": "https://luma.com/ulpl8uz5",
+    "source": "hackevents.net",
+    "blurb": "Munich meetup for MLOps engineers and ML enthusiasts on AI agents in production: what works, what breaks and what remains open.",
+    "blurb_en": "Munich meetup for MLOps engineers and ML enthusiasts on AI agents in production: what works, what breaks and what remains open.",
+    "blurb_de": "Meetup in München für MLOps-Engineers und ML-Interessierte zu KI-Agenten im Produktivbetrieb: was funktioniert, was scheitert und was offen ist.",
+    "firstSeen": "2026-12-23"
+  },
+  {
     "id": "ai-community-day-2027-frankfurt-2027",
     "title": "AI Community Day 2027",
     "date": "2027-01-27",
@@ -1804,6 +1805,27 @@
     "blurb_en": "Meetup in Hanover on AI agents and generative apps, with a talk by Omar Ezzat on the future of app development with OmniDraw.",
     "blurb_de": "Meetup in Hannover zu KI-Agenten und generativen Apps, mit einem Vortrag von Omar Ezzat über die Zukunft der App-Entwicklung mit OmniDraw.",
     "firstSeen": "2026-12-10"
+  },
+  {
+    "id": "data-literacy-hydrology-in-the-digital-age-machine-learning--karlsruhe-2027",
+    "title": "Data Literacy: Hydrology in the Digital Age: Machine Learning as a Key Technology for Flood Forecasting",
+    "date": "2027-01-27",
+    "time": "15:45–17:15",
+    "city": "Karlsruhe",
+    "venue": "Geb. 50.28 InformatiKOM II, R 010 (SR 2)",
+    "format": "Meetup",
+    "topics": [
+      "Machine learning",
+      "Flood forecasting"
+    ],
+    "organiser": "KIT, Institute for Water and Environment – Hydrology",
+    "cost": "Not listed",
+    "url": "https://www.kit.edu/kit/veranstaltungskalender.php/event/63018#calendar_top",
+    "source": "kit",
+    "blurb": "Talk by Dr Ralf Loritz on how machine learning is used in hydrology, for example in a Germany-wide flood forecasting system built with the German Weather Service.",
+    "blurb_en": "Talk by Dr Ralf Loritz on how machine learning is used in hydrology, for example in a Germany-wide flood forecasting system built with the German Weather Service.",
+    "blurb_de": "Vortrag von Dr. Ralf Loritz über Machine Learning in der Hydrologie, etwa für ein deutschlandweites Hochwasservorhersagesystem in Zusammenarbeit mit dem Deutschen Wetterdienst.",
+    "firstSeen": "2026-12-23"
   },
   {
     "id": "jan-27-physical-ai-ml-and-computer-vision-meetup-purpose-bui-online-de-2027",
@@ -2573,6 +2595,27 @@
     "firstSeen": "2026-12-19"
   },
   {
+    "id": "infrastructure-to-keep-ai-running-6-from-weights-to-watts-berlin-2027",
+    "title": "Infrastructure to keep AI running #6 - From Weights to Watts",
+    "date": "2027-02-17",
+    "time": "13:00–17:00",
+    "city": "Berlin",
+    "venue": "KI Park e.V., Berlin",
+    "format": "Meetup",
+    "topics": [
+      "AI infrastructure",
+      "Applied AI"
+    ],
+    "organiser": "KI Park Expert Groups",
+    "cost": "Not listed",
+    "url": "https://luma.com/ucpkys2u",
+    "source": "hackevents.net",
+    "blurb": "Quarterly expert group session for people who build and run AI infrastructure in Germany and Europe, with short inputs from practitioners.",
+    "blurb_en": "Quarterly expert group session for people who build and run AI infrastructure in Germany and Europe, with short inputs from practitioners.",
+    "blurb_de": "Sitzung der Expertengruppe zu KI-Infrastruktur für Betreiber und Anbieter in Deutschland und Europa, mit kurzen Impulsen aus der Praxis.",
+    "firstSeen": "2026-12-23"
+  },
+  {
     "id": "show-tell-hamburg-2027-2027-02-17",
     "title": "Show & Tell",
     "date": "2027-02-17",
@@ -2656,6 +2699,27 @@
     "blurb_en": "Relaxed lunch meetup in Hamburg for open conversation about data and AI, with no agenda and no sales pitches.",
     "blurb_de": "Entspannter Mittagstisch in Hamburg für den offenen Austausch über Daten und KI, ohne Agenda und ohne Verkaufsgespräche.",
     "firstSeen": "2026-12-08"
+  },
+  {
+    "id": "human-led-ai-transformation-von-menschen-gesteuerte-ki-trans-munich-2027",
+    "title": "Human-led AI Transformation – Von Menschen gesteuerte KI-Transformation",
+    "date": "2027-02-18",
+    "time": "10:00–12:00",
+    "city": "Munich",
+    "venue": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "Open-weight models",
+      "Applied AI"
+    ],
+    "organiser": "appliedAI",
+    "cost": "Not listed",
+    "url": "https://www.appliedai.de/unternehmen/events/",
+    "source": "hackevents.net",
+    "blurb": "appliedAI lunch session in Munich comparing open-weight models such as Qwen, DeepSeek, Kimi and Mistral on quality, cost, hosting and licences.",
+    "blurb_en": "appliedAI lunch session in Munich comparing open-weight models such as Qwen, DeepSeek, Kimi and Mistral on quality, cost, hosting and licences.",
+    "blurb_de": "Learn@Lunch von appliedAI in München zu Open-Weight-Modellen wie Qwen, DeepSeek, Kimi und Mistral: Qualität, Kosten, Eigenbetrieb und Lizenzen.",
+    "firstSeen": "2026-12-23"
   },
   {
     "id": "ki-stammtisch-nord-ki-ethik-hamburg-2027",
@@ -2779,6 +2843,27 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Conference on the Microsoft data platform with expert sessions and community talks, plus full-day pre-conference workshops on 22 February.",
     "blurb_de": "Konferenz zur Microsoft-Datenplattform mit Expertenvorträgen und Community-Talks sowie ganztägigen Workshops vor der Konferenz am 22. Februar."
+  },
+  {
+    "id": "aaif-community-munich-32-hosted-by-sap-munich-2027",
+    "title": "AAIF Community Munich #32 hosted by SAP",
+    "date": "2027-02-23",
+    "time": "18:30–21:30",
+    "city": "Munich",
+    "venue": "Munich",
+    "format": "Meetup",
+    "topics": [
+      "AI agents",
+      "MLOps"
+    ],
+    "organiser": "Marina Bevacqua",
+    "cost": "Not listed",
+    "url": "https://luma.com/yj4obtxh",
+    "source": "hackevents.net",
+    "blurb": "Munich meetup for MLOps engineers and ML enthusiasts on AI agents in production, hosted by SAP.",
+    "blurb_en": "Munich meetup for MLOps engineers and ML enthusiasts on AI agents in production, hosted by SAP.",
+    "blurb_de": "Meetup in München für MLOps-Engineers und ML-Interessierte zu KI-Agenten im Produktivbetrieb, diesmal bei SAP.",
+    "firstSeen": "2026-12-23"
   },
   {
     "id": "agentic-ai-dach-2027-berlin-2027",
@@ -3296,6 +3381,26 @@
     "firstSeen": "2026-11-20",
     "blurb_en": "Evening in Cologne where founders, product managers, marketers and developers learn to build with AI-assisted coding.",
     "blurb_de": "Abend in Köln, an dem Gründer, Product Manager, Marketingleute und Entwickler lernen, mit KI-gestütztem Programmieren zu bauen."
+  },
+  {
+    "id": "19-ki-meetup-pb-online-online-de-2027",
+    "title": "19. KI-Meetup PB (online)",
+    "date": "2027-03-04",
+    "time": "17:00–18:30",
+    "city": "Online (DE)",
+    "format": "Meetup",
+    "topics": [
+      "Applied AI",
+      "Community"
+    ],
+    "organiser": "KI-Meetup Paderborn",
+    "cost": "Not listed",
+    "url": "https://www.meetup.com/ki-meetup-paderborn/events/317548765/",
+    "source": "Meetup",
+    "blurb": "Online edition of the Paderborn KI meetup with planned AI talks and small-group discussions; the talk topics are still to come.",
+    "blurb_en": "Online edition of the Paderborn KI meetup with planned AI talks and small-group discussions; the talk topics are still to come.",
+    "blurb_de": "Online-Ausgabe des KI-Meetups Paderborn mit geplanten Impulsvorträgen zu KI und Diskussionsgruppen in Kleingruppen; die Themen folgen.",
+    "firstSeen": "2026-12-23"
   },
   {
     "id": "march-10-physical-ai-meetup-robotic-data-quality-and-evaluat-online-de-2027",
@@ -4306,5 +4411,24 @@
     "blurb_en": "AI conference and technology trade fair in Berlin covering sovereign AI, compute and AI stack, cybersecurity, deep tech and industrial innovation.",
     "blurb_de": "KI-Konferenz und Technologiemesse in Berlin zu souveräner KI, Compute- und AI-Stack, Cybersicherheit, Deep Tech und industrieller Innovation.",
     "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "axdn-27-nuremberg-2027",
+    "title": "AXDN//27",
+    "date": "2027-04-22",
+    "city": "Nuremberg",
+    "venue": "Nuremberg, Germany",
+    "format": "Conference",
+    "topics": [
+      "AI agents"
+    ],
+    "organiser": "Not listed",
+    "cost": "Not listed",
+    "url": "https://agentconfs.com/events/axdn-27-2027",
+    "source": "agentconfs.com",
+    "blurb": "Event listed for Nuremberg; the source gives only the title and links, so no programme is described.",
+    "blurb_en": "Event listed for Nuremberg; the source gives only the title and links, so no programme is described.",
+    "blurb_de": "Veranstaltung in Nürnberg; die Quelle nennt nur Titel und Links, ein Programm wird nicht beschrieben.",
+    "firstSeen": "2026-12-23"
   }
 ]
