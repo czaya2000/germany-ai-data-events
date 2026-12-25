@@ -2120,6 +2120,34 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-23"
+		},
+		"berlin-nixos-meetup": {
+			"firstSeen": "2026-12-25",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-25"
+		},
+		"code-review": {
+			"firstSeen": "2026-12-25",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-25"
+		},
+		"logisticstech-meetup-hamburg": {
+			"firstSeen": "2026-12-25",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-25"
+		},
+		"munich-software-craft-community": {
+			"firstSeen": "2026-12-25",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-25"
 		}
 	}
 }

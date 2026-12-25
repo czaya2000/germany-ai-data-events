@@ -6127,5 +6127,26 @@
     "blurb_en": "A Christmas market walk with the AI Agenten Frankfurt group on 19 December 2026 from 16:00 to 18:00, from the Märchenbrunnen along the Main to the Römerberg.",
     "blurb_de": "Ein Weihnachtsmarkt-Spaziergang mit der Gruppe AI Agenten Frankfurt am 19. Dezember 2026 von 16:00 bis 18:00 Uhr, vom Märchenbrunnen am Main entlang bis zum Römerberg.",
     "firstSeen": "2026-12-06"
+  },
+  {
+    "id": "ki-2026-zwischen-hype-und-realitat-was-erwartet-uns-2027-halle-2026",
+    "title": "KI 2026: Zwischen Hype und Realität – was erwartet uns 2027?",
+    "date": "2026-12-21",
+    "time": "19:00–22:00",
+    "city": "Halle",
+    "venue": "Klimawerkstatt Werder, Halle 36, Luisenstraße 16, 14542 Werder (Havel), Germany",
+    "format": "Meetup",
+    "topics": [
+      "AI trends",
+      "AI agents"
+    ],
+    "organiser": "KI Klub Werder e.V.",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ki-klub-werder-havel/events/317467476/",
+    "source": "Meetup",
+    "blurb": "Event by KI Klub Werder e.V. reviewing 2026's AI developments in technology, business and society, with an outlook on 2027, on 21 December.",
+    "blurb_en": "Event by KI Klub Werder e.V. reviewing 2026's AI developments in technology, business and society, with an outlook on 2027, on 21 December.",
+    "blurb_de": "Veranstaltung des KI Klub Werder e.V. zu den KI-Entwicklungen 2026 in Technik, Wirtschaft und Gesellschaft mit Ausblick auf 2027, am 21. Dezember.",
+    "firstSeen": "2026-11-23"
   }
 ]
