@@ -1,24 +1,5 @@
 [
   {
-    "id": "free-3-hour-agentic-ai-workshop-online-de-2026",
-    "title": "FREE 3-Hour Agentic AI Workshop",
-    "date": "2026-12-22",
-    "time": "11:00–14:00",
-    "city": "Online (DE)",
-    "format": "Workshop",
-    "topics": [
-      "Agentic AI"
-    ],
-    "organiser": "KSUG.AI India",
-    "cost": "Free",
-    "url": "https://www.meetup.com/ksug-in/events/317918289/",
-    "source": "Meetup",
-    "blurb": "Free three-hour online workshop on agentic AI, listed by KSUG.AI India.",
-    "blurb_en": "Free three-hour online workshop on agentic AI, listed by KSUG.AI India.",
-    "blurb_de": "Kostenloser dreistündiger Online-Workshop zu agentischer KI, angeboten von KSUG.AI India.",
-    "firstSeen": "2026-12-22"
-  },
-  {
     "id": "free-3-hour-genai-workshop-online-de-2026",
     "title": "FREE 3-Hour GenAI Workshop",
     "date": "2026-12-24",
@@ -37,6 +18,25 @@
     "blurb_en": "A free three-hour online generative AI workshop hosted by KSUG.AI India on 24 December 2026.",
     "blurb_de": "Ein kostenloser dreistündiger Online-Workshop zu generativer KI, veranstaltet von KSUG.AI India am 24. Dezember 2026.",
     "firstSeen": "2026-12-24"
+  },
+  {
+    "id": "free-4-hour-generative-ai-training-online-de-2026",
+    "title": "FREE 4-Hour Generative AI Training",
+    "date": "2026-12-26",
+    "time": "16:00–19:40",
+    "city": "Online (DE)",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI"
+    ],
+    "organiser": "KSUG.AI India",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ksug-in/events/317963866/",
+    "source": "Meetup",
+    "blurb": "A free four-hour online generative AI training run by KSUG.AI, listed for 26 December 2026.",
+    "blurb_en": "A free four-hour online generative AI training run by KSUG.AI, listed for 26 December 2026.",
+    "blurb_de": "Ein kostenloses vierstündiges Online-Training zu generativer KI, angeboten von KSUG.AI, am 26. Dezember 2026.",
+    "firstSeen": "2026-12-26"
   },
   {
     "id": "agentic-coding-studio-hamburg-2027",

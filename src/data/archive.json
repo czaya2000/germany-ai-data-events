@@ -6148,5 +6148,24 @@
     "blurb_en": "Event by KI Klub Werder e.V. reviewing 2026's AI developments in technology, business and society, with an outlook on 2027, on 21 December.",
     "blurb_de": "Veranstaltung des KI Klub Werder e.V. zu den KI-Entwicklungen 2026 in Technik, Wirtschaft und Gesellschaft mit Ausblick auf 2027, am 21. Dezember.",
     "firstSeen": "2026-11-23"
+  },
+  {
+    "id": "free-3-hour-agentic-ai-workshop-online-de-2026",
+    "title": "FREE 3-Hour Agentic AI Workshop",
+    "date": "2026-12-22",
+    "time": "11:00–14:00",
+    "city": "Online (DE)",
+    "format": "Workshop",
+    "topics": [
+      "Agentic AI"
+    ],
+    "organiser": "KSUG.AI India",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ksug-in/events/317918289/",
+    "source": "Meetup",
+    "blurb": "Free three-hour online workshop on agentic AI, listed by KSUG.AI India.",
+    "blurb_en": "Free three-hour online workshop on agentic AI, listed by KSUG.AI India.",
+    "blurb_de": "Kostenloser dreistündiger Online-Workshop zu agentischer KI, angeboten von KSUG.AI India.",
+    "firstSeen": "2026-12-22"
   }
 ]
