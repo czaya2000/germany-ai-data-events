@@ -571,7 +571,8 @@
 			"lastSeen": "2026-12-27",
 			"end": "2027-01-26",
 			"sources": [
-				"hackevents-ai"
+				"hackevents-ai",
+				"luma-berlin"
 			],
 			"missingDays": 0
 		},

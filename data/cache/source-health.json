@@ -961,7 +961,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-27",
-			"lastCount": 34,
+			"lastCount": 33,
 			"lastCountDate": "2026-12-27"
 		},
 		"luma-munich": {
@@ -1005,7 +1005,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-27",
-			"lastCount": 8,
+			"lastCount": 9,
 			"lastCountDate": "2026-12-27"
 		},
 		"luma-frankfurt": {
@@ -1111,7 +1111,7 @@
 				2,
 				2
 			],
-			"consecutiveFailures": 14,
+			"consecutiveFailures": 15,
 			"lastSuccess": "2026-12-14",
 			"lastCount": 1,
 			"lastCountDate": "2026-12-14",
@@ -3446,7 +3446,7 @@
 			],
 			"consecutiveFailures": 0,
 			"lastSuccess": "2026-12-27",
-			"lastCount": 0,
+			"lastCount": 1,
 			"lastCountDate": "2026-12-27"
 		},
 		"meetup:audio-developer-meetup-berlin": {
@@ -8020,8 +8020,8 @@
 	},
 	"etags": {
 		"https://mcml.ai/events/index.xml": {
-			"etag": "\"137b-6639bc13e1db5-gzip\"",
-			"lastModified": "Sun, 27 Dec 2026 11:21:13 GMT"
+			"etag": "\"137b-663a422a78151-gzip\"",
+			"lastModified": "Sun, 27 Dec 2026 21:21:07 GMT"
 		},
 		"https://www.lmu.de/de/newsroom/rss-feed-events.xml": {
 			"etag": "\"2e43-66392448e5f73-gzip\"",
@@ -8072,7 +8072,7 @@
 			"etag": "W/\"73f2fae2aa80ad3ac4e69d78c24e9dd10c503f4db49d2b4f7fdd14268db93c09\""
 		},
 		"https://dev.events/rss.xml": {
-			"lastModified": "Sun, 27 Dec 2026 11:17:03 GMT"
+			"lastModified": "Sun, 27 Dec 2026 21:28:49 GMT"
 		}
 	},
 	"pageHashes": {
