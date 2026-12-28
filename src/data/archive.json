@@ -6167,5 +6167,25 @@
     "blurb_en": "Free three-hour online workshop on agentic AI, listed by KSUG.AI India.",
     "blurb_de": "Kostenloser dreistündiger Online-Workshop zu agentischer KI, angeboten von KSUG.AI India.",
     "firstSeen": "2026-12-22"
+  },
+  {
+    "id": "free-3-hour-genai-workshop-online-de-2026",
+    "title": "FREE 3-Hour GenAI Workshop",
+    "date": "2026-12-24",
+    "time": "11:00–14:00",
+    "city": "Online (DE)",
+    "format": "Workshop",
+    "topics": [
+      "Generative AI",
+      "Hands-on"
+    ],
+    "organiser": "KSUG.AI India",
+    "cost": "Free",
+    "url": "https://www.meetup.com/ksug-in/events/317943704/",
+    "source": "Meetup",
+    "blurb": "A free three-hour online generative AI workshop hosted by KSUG.AI India on 24 December 2026.",
+    "blurb_en": "A free three-hour online generative AI workshop hosted by KSUG.AI India on 24 December 2026.",
+    "blurb_de": "Ein kostenloser dreistündiger Online-Workshop zu generativer KI, veranstaltet von KSUG.AI India am 24. Dezember 2026.",
+    "firstSeen": "2026-12-24"
   }
 ]

@@ -1,9 +1,27 @@
 {
 	"dedupeMerges": [
 		{
+			"kept": "Graphtron: Physical AI Hackathon Berlin",
+			"merged": "Graphtron – Physical AI Hackathon",
+			"date": "2027-01-29",
+			"sources": [
+				"meetup:berlin-microsoft-azure-meetup",
+				"meetup:graphdb-dach"
+			]
+		},
+		{
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027 | Data & AI Event",
 			"date": "2027-03-17",
+			"sources": [
+				"deutschlandki",
+				"agentconfs"
+			]
+		},
+		{
+			"kept": "CDAO Germany 2027",
+			"merged": "CDAO Germany",
+			"date": "2027-04-27",
 			"sources": [
 				"deutschlandki",
 				"agentconfs"
@@ -25,6 +43,24 @@
 			"sources": [
 				"meetup:bliss-speaker-series",
 				"hackevents-ai"
+			]
+		},
+		{
+			"kept": "Graphtron: Physical AI Hackathon Berlin",
+			"merged": "Graphtron – Physical AI Hackathon",
+			"date": "2027-01-29",
+			"sources": [
+				"meetup:berlin-microsoft-azure-meetup",
+				"hackevents-ai"
+			]
+		},
+		{
+			"kept": "Graphtron: Physical AI Hackathon Berlin",
+			"merged": "Graphtron – Physical AI Hackathon",
+			"date": "2027-01-29",
+			"sources": [
+				"meetup:berlin-microsoft-azure-meetup",
+				"hackevents-data"
 			]
 		},
 		{
