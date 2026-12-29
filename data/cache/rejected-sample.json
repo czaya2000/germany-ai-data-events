@@ -10,9 +10,27 @@
 			]
 		},
 		{
+			"kept": "BLISS AI Speaker Series: Agentic Web: Opportunities and Challenges - Nenad Tomasev",
+			"merged": "BLISS Speaker Series: Nenad Tomašev",
+			"date": "2027-01-26",
+			"sources": [
+				"luma-berlin",
+				"deutschlandki"
+			]
+		},
+		{
 			"kept": "DATA festival 2027",
 			"merged": "DATA festival Munich 2027 | Data & AI Event",
 			"date": "2027-03-17",
+			"sources": [
+				"deutschlandki",
+				"agentconfs"
+			]
+		},
+		{
+			"kept": "Agentiq World & Chatbot Summit Berlin 2027",
+			"merged": "Chatbot Summit Berlin 2027",
+			"date": "2027-04-07",
 			"sources": [
 				"deutschlandki",
 				"agentconfs"
@@ -28,21 +46,21 @@
 			]
 		},
 		{
-			"kept": "PyCon DE 2027",
-			"merged": "PyCon DE & PyData 2027",
-			"date": "2027-04-19",
+			"kept": "Agentiq World & Chatbot Summit Berlin 2027",
+			"merged": "Agentiq World Berlin 2027",
+			"date": "2027-04-07",
 			"sources": [
 				"deutschlandki",
 				"agentconfs"
 			]
 		},
 		{
-			"kept": "AI Series: UCL - Robert McCarthy",
-			"merged": "BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety - Robert McCarthy",
-			"date": "2027-01-12",
+			"kept": "PyCon DE 2027",
+			"merged": "PyCon DE & PyData 2027",
+			"date": "2027-04-19",
 			"sources": [
-				"meetup:bliss-speaker-series",
-				"hackevents-ai"
+				"deutschlandki",
+				"agentconfs"
 			]
 		},
 		{
@@ -64,12 +82,48 @@
 			]
 		},
 		{
+			"kept": "AI Convention 2027",
+			"merged": "AI Convention #6 — Augsburg 2027",
+			"date": "2027-04-06",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "AI Series: UCL - Robert McCarthy",
+			"merged": "BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety - Robert McCarthy",
+			"date": "2027-01-12",
+			"sources": [
+				"meetup:bliss-speaker-series",
+				"hackevents-ai"
+			]
+		},
+		{
 			"kept": "KI-Summit Germany 2027",
 			"merged": "KI Summit Stuttgart — Wandel durch Agentic Development",
 			"date": "2027-01-29",
 			"sources": [
 				"agentconfs",
 				"aieventlist-stuttgart"
+			]
+		},
+		{
+			"kept": "Wearables Hackathon",
+			"merged": "Wearables Hackathon Berlin 2027",
+			"date": "2027-02-06",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "AI Coding Hackathon Köln Februar 2027",
+			"merged": "AI Coding Hackathon Februar 2027 — STARTPLATZ Köln",
+			"date": "2027-02-26",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-cologne"
 			]
 		},
 		{
@@ -86,7 +140,7 @@
 			"merged": "NAICE 27 — Next Level AI Conference Europe",
 			"date": "2027-02-23",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"aieventlist-munich"
 			]
 		},
@@ -118,6 +172,15 @@
 			]
 		},
 		{
+			"kept": "Wearables Hackathon",
+			"merged": "Wearables Hackathon Berlin 2027",
+			"date": "2027-02-06",
+			"sources": [
+				"hackevents-ai",
+				"aieventlist-europe"
+			]
+		},
+		{
 			"kept": "AI Series: Google DeepMind - Nenad Tomasev",
 			"merged": "BLISS AI Speaker Series: Nenad Tomasev (Google DeepMind) — Agentic Web",
 			"date": "2027-01-26",
@@ -133,6 +196,24 @@
 			"sources": [
 				"meetup:bliss-speaker-series",
 				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "Agentiq World & Chatbot Summit Berlin 2027",
+			"merged": "Agentiq World Berlin 2027",
+			"date": "2027-04-07",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "AI Coding Hackathon Köln Februar 2027",
+			"merged": "AI Coding Hackathon Februar 2027 — STARTPLATZ Köln",
+			"date": "2027-02-26",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-europe"
 			]
 		},
 		{
@@ -158,7 +239,7 @@
 			"merged": "Claude-Meetup Frankfurt — Januar 2027",
 			"date": "2027-01-05",
 			"sources": [
-				"meetup:claude-meetup-frankfurt",
+				"hackevents-ai",
 				"aieventlist-frankfurt"
 			]
 		},
@@ -172,6 +253,24 @@
 			]
 		},
 		{
+			"kept": "KI-Ringvorlesung Nürnberg: KI und die Arbeitswelt von morgen",
+			"merged": "KI-Ringvorlesung Nürnberg #06 — KI und die Arbeitswelt von morgen",
+			"date": "2027-01-11",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "Agentiq World & Chatbot Summit Berlin 2027",
+			"merged": "Agentiq World Berlin 2027",
+			"date": "2027-04-07",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-europe"
+			]
+		},
+		{
 			"kept": "Agentic Coding Meetup Hamburg #10 @ WPS",
 			"merged": "Agentic Hamburg — Agentic Coding Meetup #10",
 			"date": "2027-01-12",
@@ -181,11 +280,20 @@
 			]
 		},
 		{
+			"kept": "Agentiq World & Chatbot Summit Berlin 2027",
+			"merged": "Chatbot Summit Berlin 2027",
+			"date": "2027-04-07",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-berlin"
+			]
+		},
+		{
 			"kept": "prompt:UX 2027",
 			"merged": "prompt:UX Conference 2027",
 			"date": "2027-02-24",
 			"sources": [
-				"agentconfs",
+				"deutschlandki",
 				"aieventlist-berlin"
 			]
 		},
@@ -194,7 +302,16 @@
 			"merged": "AI Agents Summit Berlin 2027",
 			"date": "2027-03-11",
 			"sources": [
-				"hackevents-ai",
+				"deutschlandki",
+				"aieventlist-berlin"
+			]
+		},
+		{
+			"kept": "case 2027: Conference on Agentic Software Engineering",
+			"merged": "case 2027 — The Conference on Agentic Software Engineering",
+			"date": "2027-02-24",
+			"sources": [
+				"deutschlandki",
 				"aieventlist-berlin"
 			]
 		},
@@ -203,7 +320,7 @@
 			"merged": "Claude-Meetup Frankfurt — Januar 2027",
 			"date": "2027-01-05",
 			"sources": [
-				"meetup:claude-meetup-frankfurt",
+				"hackevents-ai",
 				"aieventlist-europe"
 			]
 		},
@@ -223,6 +340,15 @@
 			"sources": [
 				"deutschlandki",
 				"aieventlist-munich"
+			]
+		},
+		{
+			"kept": "Agentiq World & Chatbot Summit Berlin 2027",
+			"merged": "Chatbot Summit Berlin 2027",
+			"date": "2027-04-07",
+			"sources": [
+				"deutschlandki",
+				"aieventlist-europe"
 			]
 		},
 		{
@@ -248,7 +374,7 @@
 			"merged": "AI Agents Summit Berlin 2027",
 			"date": "2027-03-11",
 			"sources": [
-				"hackevents-ai",
+				"deutschlandki",
 				"aieventlist-europe"
 			]
 		},

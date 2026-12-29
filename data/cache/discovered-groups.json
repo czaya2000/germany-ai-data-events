@@ -2148,6 +2148,27 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-25"
+		},
+		"entra-user-group-germany": {
+			"firstSeen": "2026-12-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-29"
+		},
+		"azure-infra-entra-id-suddeutschland": {
+			"firstSeen": "2026-12-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-29"
+		},
+		"cologne-ai-and-machine-learning-meetup": {
+			"firstSeen": "2026-12-29",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-29"
 		}
 	}
 }
