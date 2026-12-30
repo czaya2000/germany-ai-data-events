@@ -64,6 +64,15 @@
 			]
 		},
 		{
+			"kept": "WTM Berlin X Teclead Ventures : You Shape AI. AI Shapes You",
+			"merged": "WTM Berlin X Teclead Ventures: You Shape AI. AI Shapes You",
+			"date": "2027-01-26",
+			"sources": [
+				"meetup:wtm-berlin",
+				"hackevents-ai"
+			]
+		},
+		{
 			"kept": "Graphtron: Physical AI Hackathon Berlin",
 			"merged": "Graphtron – Physical AI Hackathon",
 			"date": "2027-01-29",
@@ -239,7 +248,7 @@
 			"merged": "Claude-Meetup Frankfurt — Januar 2027",
 			"date": "2027-01-05",
 			"sources": [
-				"hackevents-ai",
+				"brainberg",
 				"aieventlist-frankfurt"
 			]
 		},
@@ -320,7 +329,7 @@
 			"merged": "Claude-Meetup Frankfurt — Januar 2027",
 			"date": "2027-01-05",
 			"sources": [
-				"hackevents-ai",
+				"brainberg",
 				"aieventlist-europe"
 			]
 		},
