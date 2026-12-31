@@ -64,15 +64,6 @@
 			]
 		},
 		{
-			"kept": "WTM Berlin X Teclead Ventures : You Shape AI. AI Shapes You",
-			"merged": "WTM Berlin X Teclead Ventures: You Shape AI. AI Shapes You",
-			"date": "2027-01-26",
-			"sources": [
-				"meetup:wtm-berlin",
-				"hackevents-ai"
-			]
-		},
-		{
 			"kept": "Graphtron: Physical AI Hackathon Berlin",
 			"merged": "Graphtron – Physical AI Hackathon",
 			"date": "2027-01-29",
@@ -244,15 +235,6 @@
 			]
 		},
 		{
-			"kept": "Claude Meetup Januar",
-			"merged": "Claude-Meetup Frankfurt — Januar 2027",
-			"date": "2027-01-05",
-			"sources": [
-				"brainberg",
-				"aieventlist-frankfurt"
-			]
-		},
-		{
 			"kept": "LEARNTEC 2027",
 			"merged": "LearnTec 2027",
 			"date": "2027-02-02",
@@ -322,15 +304,6 @@
 			"sources": [
 				"deutschlandki",
 				"aieventlist-berlin"
-			]
-		},
-		{
-			"kept": "Claude Meetup Januar",
-			"merged": "Claude-Meetup Frankfurt — Januar 2027",
-			"date": "2027-01-05",
-			"sources": [
-				"brainberg",
-				"aieventlist-europe"
 			]
 		},
 		{
@@ -439,6 +412,15 @@
 			"sources": [
 				"meetup:ai-nights-nurnberg",
 				"aieventlist-europe"
+			]
+		},
+		{
+			"kept": "NexAI KI Stammtisch #5",
+			"merged": "NexAI KI Stammtisch #5 mit Miele, Dr. Oetker, Liebherr & Westfalen AG",
+			"date": "2027-03-03",
+			"sources": [
+				"brainberg",
+				"brainberg"
 			]
 		},
 		{

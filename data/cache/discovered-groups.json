@@ -2169,6 +2169,48 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-29"
+		},
+		"ktt-ol": {
+			"firstSeen": "2026-12-31",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-31"
+		},
+		"stuttgarter-ki-summit": {
+			"firstSeen": "2026-12-31",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-31"
+		},
+		"stackit-user-group": {
+			"firstSeen": "2026-12-31",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-31"
+		},
+		"heidelberg-artificial-intelligence-meetup": {
+			"firstSeen": "2026-12-31",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-31"
+		},
+		"opensearch-project-munchen": {
+			"firstSeen": "2026-12-31",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-31"
+		},
+		"stuttgart-game-developer-meetup": {
+			"firstSeen": "2026-12-31",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2026-12-31"
 		}
 	}
 }
