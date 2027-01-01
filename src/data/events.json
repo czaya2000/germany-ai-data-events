@@ -1425,6 +1425,28 @@
 		"firstSeen": "2026-12-16"
 	},
 	{
+		"id": "designing-in-code-hamburg-2027",
+		"title": "Designing in code",
+		"date": "2027-01-20",
+		"time": "18:00–19:00",
+		"city": "Hamburg",
+		"venue": "House of AI Hamburg, Hamburg",
+		"format": "Meetup",
+		"topics": [
+			"Applied AI",
+			"Design systems",
+			"AI code generation"
+		],
+		"organiser": "Not listed",
+		"cost": "Free",
+		"url": "https://luma.com/yipunswi",
+		"source": "hackevents.net",
+		"blurb": "Free event at House of AI Hamburg on designing in code with AI, and how generated code can drift away from the design system.",
+		"blurb_en": "Free event at House of AI Hamburg on designing in code with AI, and how generated code can drift away from the design system.",
+		"blurb_de": "Kostenloses Event „Designing in code“ im House of AI Hamburg über Design in Code mit KI und darüber, wie generierter Code vom Designsystem abweichen kann.",
+		"firstSeen": "2027-01-01"
+	},
+	{
 		"id": "hamburg-open-2027-hamburg-2027",
 		"title": "HAMBURG OPEN 2027",
 		"date": "2027-01-20",
