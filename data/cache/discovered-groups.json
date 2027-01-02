@@ -2211,6 +2211,20 @@
 			"trust": "noisy",
 			"icsOk": true,
 			"checked": "2026-12-31"
+		},
+		"ki-praktiker": {
+			"firstSeen": "2027-01-02",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2027-01-02"
+		},
+		"global-ai-berlin": {
+			"firstSeen": "2027-01-02",
+			"via": "brainberg",
+			"trust": "noisy",
+			"icsOk": true,
+			"checked": "2027-01-02"
 		}
 	}
 }

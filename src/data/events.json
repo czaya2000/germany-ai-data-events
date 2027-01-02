@@ -165,6 +165,26 @@
 		"firstSeen": "2026-12-18"
 	},
 	{
+		"id": "unlaunched-berlin-ai-night-berlin-2027",
+		"title": "Unlaunched: Berlin AI Night",
+		"date": "2027-01-09",
+		"time": "17:00–19:00",
+		"city": "Berlin",
+		"venue": "Streustraße 42, Berlin-Bezirk Pankow",
+		"format": "Meetup",
+		"topics": [
+			"AI"
+		],
+		"organiser": "neocomputing",
+		"cost": "Not listed",
+		"url": "https://luma.com/jez80bkc",
+		"source": "Luma",
+		"blurb": "An AI evening in Berlin titled Unlaunched, hosted by neocomputing with Leopold Jofer as host.",
+		"blurb_en": "An AI evening in Berlin titled Unlaunched, hosted by neocomputing with Leopold Jofer as host.",
+		"blurb_de": "Ein KI-Abend in Berlin mit dem Titel „Unlaunched“, veranstaltet von neocomputing, Gastgeber ist Leopold Jofer.",
+		"firstSeen": "2027-01-02"
+	},
+	{
 		"id": "agentic-engineering-meetup-v4-0-0-munster-2027",
 		"title": "Agentic Engineering Meetup v4.0.0",
 		"date": "2027-01-11",
@@ -2479,6 +2499,27 @@
 		"firstSeen": "2026-11-20",
 		"blurb_en": "Station 6 of the KI-Journey through the Warendorf district, on AI in cybersecurity, held at Restaurant Einklang in Ostbevern.",
 		"blurb_de": "Station 6 der KI-Journey durch den Kreis Warendorf zu KI in der Cybersicherheit, im Restaurant Einklang in Ostbevern."
+	},
+	{
+		"id": "ki-praktiker-3-ki-agenten-in-freier-wildbahn-sicherheit-und--furth-2027",
+		"title": "KI-Praktiker #3: KI-Agenten in freier Wildbahn: Sicherheit und Praxisregeln",
+		"date": "2027-01-28",
+		"time": "18:00–20:00",
+		"city": "Fürth",
+		"venue": "BRANDAD Group AG, Gebhardtstraße 5, 90762 Fürth, Germany",
+		"format": "Meetup",
+		"topics": [
+			"AI agents",
+			"AI safety"
+		],
+		"organiser": "KI-Praktiker Nürnberg/Fürth/Erlangen - KI für die Praxis",
+		"cost": "Free",
+		"url": "https://www.meetup.com/ki-praktiker/events/318021166/",
+		"source": "Meetup",
+		"blurb": "Third meetup of the KI-Praktiker group in Fürth on safety and practical rules for AI agents, linking cases from 2026 to the technology behind them.",
+		"blurb_en": "Third meetup of the KI-Praktiker group in Fürth on safety and practical rules for AI agents, linking cases from 2026 to the technology behind them.",
+		"blurb_de": "Drittes Treffen der KI-Praktiker in Fürth zu Sicherheit und Praxisregeln für KI-Agenten, mit Fällen aus dem Jahr 2026 und der dahinterliegenden Technik.",
+		"firstSeen": "2027-01-02"
 	},
 	{
 		"id": "ki-sprechstunde-in-45-minuten-orientierung-fur-den-erfolgrei-online-de-2027",
